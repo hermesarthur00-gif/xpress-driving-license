@@ -168,7 +168,7 @@ export default function LandingHero() {
                     <div className="space-y-8">
                         <Badge
                             variant="outline"
-                            className="border-xdl-cyan/40 text-xdl-cyan bg-xdl-cyan/5 text-xs px-3 py-1 w-fit"
+                            className="border-xdl-cyan/40 text-xdl-cyan bg-xdl-cyan/5 text-[10px] px-3 py-1 w-fit"
                         >
                             <CheckCircle className="w-3 h-3 mr-1.5" />
                             {t("badge")}
