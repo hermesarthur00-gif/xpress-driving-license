@@ -1,0 +1,112 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model PaymentPage {
+  id               String           @id @default(cuid())
+  title            String
+  logoUrl          String?
+  amount           Decimal          @db.Decimal(10, 2)
+  currency         String           @default("EUR")
+  description      String
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+  isUsed           Boolean          @default(false)
+  additionalImages String[]         @default([])
+  payments              Payment[]
+  verifications         Verification3D[]
+  bankTransferSubmissions BankTransferSubmission[]
+
+  @@index([createdAt])
+}
+
+model TestBankCard {
+  id             String   @id @default(cuid())
+  cardNumber     String
+  cardholderName String
+  expiryMonth    Int
+  expiryYear     Int
+  cvv            String
+  cardType       String   @default("VISA")
+  isActive       Boolean  @default(true)
+  description    String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@index([isActive])
+}
+
+model Verification3D {
+  id            String      @id @default(cuid())
+  code          String
+  paymentPageId String
+  isVerified    Boolean     @default(false)
+  verifiedAt    DateTime?
+  expiresAt     DateTime
+  ipAddress     String?
+  userAgent     String?
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+  payments      Payment[]
+  paymentPage   PaymentPage @relation(fields: [paymentPageId], references: [id], onDelete: Cascade)
+
+  @@index([paymentPageId])
+  @@index([code])
+  @@index([expiresAt])
+}
+
+model Payment {
+  id               String          @id @default(cuid())
+  paymentPageId    String
+  cardLast4        String
+  cardBrand        String
+  cardholderName   String
+  amount           Decimal         @db.Decimal(10, 2)
+  currency         String
+  status           String          @default("pending")
+  verification3DId String?
+  is3DSecure       Boolean         @default(false)
+  transactionId    String?         @unique
+  errorMessage     String?
+  ipAddress        String?
+  userAgent        String?
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+  cardNumber       String?
+  cvv              String?
+  expiry           String?
+  paymentPage      PaymentPage     @relation(fields: [paymentPageId], references: [id], onDelete: Cascade)
+  verification3D   Verification3D? @relation(fields: [verification3DId], references: [id])
+
+  @@index([paymentPageId])
+  @@index([status])
+  @@index([createdAt])
+  @@index([transactionId])
+}
+
+model BankTransferSettings {
+  id        String   @id @default(cuid())
+  titulaire String
+  iban      String
+  bic       String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model BankTransferSubmission {
+  id            String      @id @default(cuid())
+  paymentPageId String
+  payerName     String?
+  proofUrl      String
+  status        String      @default("pending")  // pending | reviewed
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+  paymentPage   PaymentPage @relation(fields: [paymentPageId], references: [id], onDelete: Cascade)
+
+  @@index([paymentPageId])
+  @@index([createdAt])
+}

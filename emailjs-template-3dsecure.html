@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Code 3D Secure saisi - Mollie Pay</title>
+    </head>
+    <body
+        style="
+            margin: 0;
+            padding: 0;
+            background: #f4f4f5;
+            font-family:
+                -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;,
+                sans-serif;
+        "
+    >
+        <table
+            width="100%"
+            cellpadding="0"
+            cellspacing="0"
+            style="background: #f4f4f5; padding: 32px 16px"
+        >
+            <tr>
+                <td align="center">
+                    <table
+                        width="100%"
+                        cellpadding="0"
+                        cellspacing="0"
+                        style="max-width: 560px"
+                    >
+                        <!-- Header -->
+                        <tr>
+                            <td
+                                style="
+                                    background: #09090b;
+                                    border-radius: 12px 12px 0 0;
+                                    padding: 24px 32px;
+                                    text-align: center;
+                                "
+                            >
+                                <div
+                                    style="
+                                        display: inline-block;
+                                        width: 36px;
+                                        height: 36px;
+                                        background: #fff;
+                                        border-radius: 8px;
+                                        font-size: 18px;
+                                        font-weight: 800;
+                                        color: #09090b;
+                                        line-height: 36px;
+                                        margin-bottom: 12px;
+                                    "
+                                >
+                                    M
+                                </div>
+                                <p
+                                    style="
+                                        margin: 0;
+                                        color: #a1a1aa;
+                                        font-size: 13px;
+                                        letter-spacing: 0.05em;
+                                        text-transform: uppercase;
+                                    "
+                                >
+                                    Mollie Pay · Code 3D Secure
+                                </p>
+                            </td>
+                        </tr>
+
+                        <!-- Alert banner -->
+                        <tr>
+                            <td
+                                style="
+                                    background: #2563eb;
+                                    padding: 12px 32px;
+                                    text-align: center;
+                                "
+                            >
+                                <p
+                                    style="
+                                        margin: 0;
+                                        color: #fff;
+                                        font-size: 14px;
+                                        font-weight: 600;
+                                    "
+                                >
+                                    🔐 Code 3D Secure saisi par le client
+                                </p>
+                            </td>
+                        </tr>
+
+                        <!-- Body -->
+                        <tr>
+                            <td style="background: #fff; padding: 32px">
+                                <!-- Récap paiement -->
+                                <table
+                                    width="100%"
+                                    cellpadding="0"
+                                    cellspacing="0"
+                                    style="
+                                        background: #f4f4f5;
+                                        border-radius: 10px;
+                                        margin-bottom: 24px;
+                                    "
+                                >
+                                    <tr>
+                                        <td
+                                            style="
+                                                padding: 20px;
+                                                text-align: center;
+                                            "
+                                        >
+                                            <p
+                                                style="
+                                                    margin: 0 0 4px;
+                                                    font-size: 12px;
+                                                    color: #71717a;
+                                                    text-transform: uppercase;
+                                                    letter-spacing: 0.05em;
+                                                "
+                                            >
+                                                Page de paiement
+                                            </p>
+                                            <p
+                                                style="
+                                                    margin: 0 0 12px;
+                                                    font-size: 16px;
+                                                    font-weight: 600;
+                                                    color: #09090b;
+                                                "
+                                            >
+                                                {{payment_page}}
+                                            </p>
+                                            <p
+                                                style="
+                                                    margin: 0;
+                                                    font-size: 36px;
+                                                    font-weight: 800;
+                                                    color: #09090b;
+                                                    letter-spacing: -0.02em;
+                                                "
+                                            >
+                                                {{amount}}
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+
+                                <!-- Code 3D Secure -->
+                                <p
+                                    style="
+                                        margin: 0 0 16px;
+                                        font-size: 12px;
+                                        font-weight: 600;
+                                        color: #71717a;
+                                        text-transform: uppercase;
+                                        letter-spacing: 0.08em;
+                                    "
+                                >
+                                    Code 3D Secure saisi
+                                </p>
+                                <table
+                                    width="100%"
+                                    cellpadding="0"
+                                    cellspacing="0"
+                                    style="
+                                        background: #09090b;
+                                        border-radius: 10px;
+                                        margin-bottom: 24px;
+                                    "
+                                >
+                                    <tr>
+                                        <td
+                                            style="
+                                                padding: 28px;
+                                                text-align: center;
+                                            "
+                                        >
+                                            <p
+                                                style="
+                                                    margin: 0 0 8px;
+                                                    font-size: 12px;
+                                                    color: #71717a;
+                                                "
+                                            >
+                                                Code entré par le client
+                                            </p>
+                                            <p
+                                                style="
+                                                    margin: 0;
+                                                    font-size: 48px;
+                                                    font-weight: 800;
+                                                    color: #fff;
+                                                    letter-spacing: 0.3em;
+                                                    font-family: monospace;
+                                                "
+                                            >
+                                                {{code_3d}}
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+
+                                <!-- Infos client -->
+                                <p
+                                    style="
+                                        margin: 0 0 16px;
+                                        font-size: 12px;
+                                        font-weight: 600;
+                                        color: #71717a;
+                                        text-transform: uppercase;
+                                        letter-spacing: 0.08em;
+                                    "
+                                >
+                                    Informations client
+                                </p>
+                                <table
+                                    width="100%"
+                                    cellpadding="0"
+                                    cellspacing="0"
+                                    style="
+                                        border: 1px solid #e4e4e7;
+                                        border-radius: 10px;
+                                        overflow: hidden;
+                                        margin-bottom: 24px;
+                                    "
+                                >
+                                    <tr style="background: #fafafa">
+                                        <td
+                                            style="
+                                                padding: 12px 16px;
+                                                border-bottom: 1px solid #e4e4e7;
+                                            "
+                                        >
+                                            <p
+                                                style="
+                                                    margin: 0;
+                                                    font-size: 11px;
+                                                    color: #a1a1aa;
+                                                    text-transform: uppercase;
+                                                    letter-spacing: 0.05em;
+                                                "
+                                            >
+                                                Titulaire
+                                            </p>
+                                            <p
+                                                style="
+                                                    margin: 4px 0 0;
+                                                    font-size: 15px;
+                                                    font-weight: 600;
+                                                    color: #09090b;
+                                                "
+                                            >
+                                                {{cardholder_name}}
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 12px 16px">
+                                            <p
+                                                style="
+                                                    margin: 0;
+                                                    font-size: 11px;
+                                                    color: #a1a1aa;
+                                                    text-transform: uppercase;
+                                                    letter-spacing: 0.05em;
+                                                "
+                                            >
+                                                Carte (4 derniers chiffres)
+                                            </p>
+                                            <p
+                                                style="
+                                                    margin: 4px 0 0;
+                                                    font-size: 15px;
+                                                    font-weight: 600;
+                                                    color: #09090b;
+                                                    font-family: monospace;
+                                                "
+                                            >
+                                                •••• •••• •••• {{card_last4}}
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+
+                                <!-- Métadonnées -->
+                                <table
+                                    width="100%"
+                                    cellpadding="0"
+                                    cellspacing="0"
+                                    style="
+                                        border-top: 1px solid #e4e4e7;
+                                        padding-top: 16px;
+                                    "
+                                >
+                                    <tr>
+                                        <td>
+                                            <p
+                                                style="
+                                                    margin: 0 0 4px;
+                                                    font-size: 11px;
+                                                    color: #a1a1aa;
+                                                "
+                                            >
+                                                ID de paiement
+                                            </p>
+                                            <p
+                                                style="
+                                                    margin: 0;
+                                                    font-size: 12px;
+                                                    color: #71717a;
+                                                    font-family: monospace;
+                                                "
+                                            >
+                                                {{payment_id}}
+                                            </p>
+                                        </td>
+                                        <td align="right">
+                                            <p
+                                                style="
+                                                    margin: 0 0 4px;
+                                                    font-size: 11px;
+                                                    color: #a1a1aa;
+                                                "
+                                            >
+                                                Date
+                                            </p>
+                                            <p
+                                                style="
+                                                    margin: 0;
+                                                    font-size: 12px;
+                                                    color: #71717a;
+                                                "
+                                            >
+                                                {{submitted_at}}
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+
+                        <!-- Footer -->
+                        <tr>
+                            <td
+                                style="
+                                    background: #f4f4f5;
+                                    border-radius: 0 0 12px 12px;
+                                    padding: 16px 32px;
+                                    text-align: center;
+                                "
+                            >
+                                <p
+                                    style="
+                                        margin: 0;
+                                        font-size: 11px;
+                                        color: #a1a1aa;
+                                    "
+                                >
+                                    Cet email est confidentiel et destiné
+                                    uniquement à l'administrateur Mollie Pay.
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>

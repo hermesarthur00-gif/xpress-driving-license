@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>GET | XPRESS DRIVING LICENSE</title>
+
+        <!-- Favicon -->
+        <link rel="icon" href="assets/images/logo.jpg" type="image/jpg" />
+
+        <!-- Open Graph Meta Tags -->
+        <meta property="og:title" content="XPRESS DRIVING LICENSE" />
+        <meta
+            property="og:description"
+            content="Get your driver's license quickly without a test"
+        />
+        <meta
+            property="og:image"
+            content="https://xpressdrivinglicense.com/assets/images/main.jpg"
+        />
+        <meta
+            property="og:url"
+            content="https://www.xpressdrivinglicense.com"
+        />
+        <meta property="og:type" content="website" />
+
+        <!-- Daisy UI & Tailwind CSS -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/daisyui@5"
+            rel="stylesheet"
+            type="text/css"
+        />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+        <!-- Boxicons CSS -->
+        <link
+            href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css"
+            rel="stylesheet"
+        />
+        <link
+            href="https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css"
+            rel="stylesheet"
+        />
+
+        <!-- GSAP -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+        <!-- Swiper CSS -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+        />
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+        <!-- JS -->
+        <script src="/assets/js/main.js"></script>
+
+        <!-- Polices et styles personnalisés -->
+        <style type="text/tailwindcss">
+            @font-face {
+                font-family: "Donatto";
+                src: url("/assets/fonts/donatto-regular.woff2") format("woff2");
+                font-weight: normal;
+                font-style: normal;
+            }
+
+            @font-face {
+                font-family: "Montserrat";
+                src: url("/assets/fonts/montserrat.woff2") format("woff2"),
+                    url("/assets/fonts/montserrat.woff") format("woff");
+                font-weight: normal;
+                font-style: normal;
+            }
+            @theme {
+                --color-main: #f0f6ff;
+                --color-secondary: #00d9ff;
+                --color-accent: #7c3aed;
+                --color-black: #0a0e27;
+                --color-dark-card: #1a1f3a;
+                --font-donatto: "Donatto";
+                --font-montserrat: "Montserrat";
+            }
+
+            body {
+                background: linear-gradient(
+                    135deg,
+                    #0a0e27 0%,
+                    #16213e 50%,
+                    #0f3460 100%
+                );
+                position: relative;
+                overflow-x: hidden;
+            }
+
+            body::before {
+                content: "";
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: radial-gradient(
+                        circle at 20% 50%,
+                        rgba(124, 58, 237, 0.1) 0%,
+                        transparent 50%
+                    ),
+                    radial-gradient(
+                        circle at 80% 80%,
+                        rgba(0, 217, 255, 0.1) 0%,
+                        transparent 50%
+                    );
+                pointer-events: none;
+                z-index: 0;
+            }
+
+            .content {
+                position: relative;
+                z-index: 1;
+            }
+
+            @keyframes float {
+                0%,
+                100% {
+                    transform: translateY(0px);
+                }
+                50% {
+                    transform: translateY(-20px);
+                }
+            }
+
+            .float {
+                animation: float 3s ease-in-out infinite;
+            }
+
+            .input,
+            .textarea {
+                background-color: #1a1f3a !important;
+                border-color: #00d9ff !important;
+                color: #f0f6ff !important;
+            }
+
+            .input:focus,
+            .textarea:focus {
+                outline: none;
+                border-color: #7c3aed !important;
+                box-shadow: 0 0 0 3px rgba(0, 217, 255, 0.1) !important;
+            }
+
+            .input::placeholder,
+            .textarea::placeholder {
+                color: #f0f6ff !important;
+                opacity: 0.5;
+            }
+        </style>
+    </head>
+    <body class="font-montserrat bg-black text-main min-h-screen">
+        <main class="content">
+            <!-- Header Futuriste -->
+            <header
+                class="fixed top-0 w-full z-50 backdrop-blur-xl bg-black/30 border-b border-secondary/20"
+            >
+                <div
+                    class="max-w-7xl mx-auto px-4 md:px-6 py-4 flex items-center justify-between"
+                >
+                    <a
+                        href="/"
+                        class="bg-gradient-to-r from-secondary via-accent to-secondary bg-clip-text text-transparent flex items-center gap-2"
+                    >
+                        <img
+                            src="/assets/images/logo.jpg"
+                            alt="Logo"
+                            class="w-8 h-8"
+                        />
+                        <h1 class="font-donatto text-lg">XDL</h1>
+                    </a>
+                    <a
+                        href="index.html"
+                        class="px-6 py-2 bg-dark-card/60 backdrop-blur-lg border border-secondary/30 text-secondary font-semibold rounded-lg hover:border-secondary/80 transition"
+                    >
+                        Back Home
+                    </a>
+                </div>
+            </header>
+            <section
+                id="hero"
+                class="relative flex items-center justify-center min-h-[90vh] bg-black text-main"
+            >
+                <!-- Image d'arrière-plan avec overlay -->
+                <div class="absolute inset-0">
+                    <img
+                        id="hero-bg"
+                        src="/assets/images/main.jpg"
+                        alt="Scène de conduite"
+                        class="w-full h-full object-cover opacity-20"
+                    />
+                    <div
+                        id="hero-overlay"
+                        class="absolute inset-0 bg-black opacity-40"
+                    ></div>
+                </div>
+
+                <!-- Contenu centré -->
+                <div
+                    id="hero-content"
+                    class="relative z-10 text-center max-w-4xl px-4"
+                >
+                    <h2
+                        id="hero-title"
+                        class="text-3xl md:text-4xl lg:text-5xl font-donatto mb-6 font-bold"
+                    >
+                        Get Your
+                        <span
+                            class="bg-gradient-to-r from-secondary via-accent to-secondary bg-clip-text text-transparent"
+                            >Driving Licence</span
+                        >
+                    </h2>
+                    <p
+                        id="hero-desc"
+                        class="text-xs md:text-sm text-main/80 mb-8 max-w-2xl mx-auto"
+                    >
+                        Fill out the form below to start your application for an
+                        authentic and original driving license. Secure,
+                        verified, and officially recognized by the DVLA.
+                    </p>
+                    <div id="hero-cta" class="flex justify-center gap-4 pt-8">
+                        <a
+                            href="#buy-license"
+                            class="px-6 py-2 bg-dark-card/60 backdrop-blur-lg border border-secondary/30 text-secondary font-semibold rounded-lg hover:border-secondary/80 transition"
+                        >
+                            Get now!
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section
+                id="buy-license"
+                class="max-w-4xl mx-auto px-4 py-24 text-main"
+            >
+                <div class="mb-16">
+                    <h2
+                        class="text-3xl md:text-4xl lg:text-5xl font-donatto mb-4 font-bold"
+                    >
+                        Complete This Form
+                    </h2>
+                    <p class="text-main/80">
+                        Provide your information below and we'll process your
+                        application securely.
+                    </p>
+                </div>
+
+                <form action="" method="POST" class="space-y-8">
+                    <!-- Gender -->
+                    <fieldset
+                        class="flex items-center gap-6 p-4 md:p-6 bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl"
+                    >
+                        <legend class="text-lg font-bold">Gender</legend>
+                        <label
+                            class="flex items-center gap-2 cursor-pointer hover:text-secondary transition"
+                        >
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Men"
+                                required
+                            />
+                            Men
+                        </label>
+                        <label
+                            class="flex items-center gap-2 cursor-pointer hover:text-secondary transition"
+                        >
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Woman"
+                                required
+                            />
+                            Woman
+                        </label>
+                    </fieldset>
+
+                    <div class="flex flex-col gap-8 md:flex-row md:items-end">
+                        <!-- First Name -->
+                        <div class="md:w-1/2">
+                            <label
+                                for="firstName"
+                                class="block mb-2 font-semibold text-secondary"
+                                >First Name</label
+                            >
+                            <input
+                                type="text"
+                                id="firstName"
+                                name="firstName"
+                                required
+                                class="input input-bordered w-full"
+                                placeholder="Enter your first name"
+                            />
+                        </div>
+
+                        <!-- Last Name -->
+                        <div class="md:w-1/2">
+                            <label
+                                for="lastName"
+                                class="block mb-2 font-semibold text-secondary"
+                                >Last Name</label
+                            >
+                            <input
+                                type="text"
+                                id="lastName"
+                                name="lastName"
+                                required
+                                class="input input-bordered w-full"
+                                placeholder="Enter your last name"
+                            />
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-8 md:flex-row md:items-end">
+                        <!-- Email -->
+                        <div class="md:w-1/2">
+                            <label
+                                for="email"
+                                class="block mb-2 font-semibold text-secondary"
+                                >Email</label
+                            >
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                required
+                                class="input input-bordered w-full"
+                                placeholder="example@email.com"
+                            />
+                        </div>
+
+                        <!-- Country of Origin -->
+                        <div class="md:w-1/2">
+                            <label
+                                for="originCountry"
+                                class="block mb-2 font-semibold text-secondary"
+                                >Country of Origin</label
+                            >
+                            <input
+                                type="text"
+                                id="originCountry"
+                                name="originCountry"
+                                required
+                                class="input input-bordered w-full"
+                                placeholder="Your country of origin"
+                            />
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-8 md:flex-row md:items-end">
+                        <!-- Current Country -->
+                        <div class="md:w-1/2">
+                            <label
+                                for="currentCountry"
+                                class="block mb-2 font-semibold text-secondary"
+                                >Current Country</label
+                            >
+                            <input
+                                type="text"
+                                id="currentCountry"
+                                name="currentCountry"
+                                required
+                                class="input input-bordered w-full"
+                                placeholder="Your current country of residence"
+                            />
+                        </div>
+
+                        <!-- City -->
+                        <div class="md:w-1/2">
+                            <label
+                                for="city"
+                                class="block mb-2 font-semibold text-secondary"
+                                >City</label
+                            >
+                            <input
+                                type="text"
+                                id="city"
+                                name="city"
+                                required
+                                class="input input-bordered w-full"
+                                placeholder="Your city"
+                            />
+                        </div>
+                    </div>
+
+                    <!-- Address
+                <div>
+                    <label for="address" class="block mb-2 font-semibold"
+                        >Address</label
+                    >
+                    <input
+                        type="text"
+                        id="address"
+                        name="address"
+                        required
+                        class="input input-bordered w-full text-black"
+                        placeholder="Your full address"
+                    />
+                </div>  -->
+
+                    <!-- Can you drive? -->
+                    <fieldset
+                        class="flex items-center gap-6 p-4 md:p-6 bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl"
+                    >
+                        <legend class="text-lg font-bold">
+                            Do you know how to drive?
+                        </legend>
+                        <label
+                            class="flex items-center gap-2 cursor-pointer hover:text-secondary transition"
+                        >
+                            <input
+                                type="radio"
+                                name="canDrive"
+                                value="yes"
+                                required
+                            />
+                            Yes
+                        </label>
+                        <label
+                            class="flex items-center gap-2 cursor-pointer hover:text-secondary transition"
+                        >
+                            <input
+                                type="radio"
+                                name="canDrive"
+                                value="no"
+                                required
+                            />
+                            No
+                        </label>
+                    </fieldset>
+
+                    <div class="flex flex-col gap-8">
+                        <!-- Driving License Category -->
+                        <div class="md:w-1/2">
+                            <label
+                                for="licenseCategory"
+                                class="block mb-2 font-semibold text-secondary"
+                                >Category of driving license to obtain</label
+                            >
+                            <input
+                                type="text"
+                                id="licenseCategory"
+                                name="licenseCategory"
+                                required
+                                class="input input-bordered w-full"
+                                placeholder="e.g., B, C, D"
+                            />
+                        </div>
+
+                        <!-- Permit desired 
+                        <div class="md:w-1/2">
+                            <label
+                                for="permit-desired"
+                                class="block mb-2 font-semibold text-secondary"
+                                >Driving License desired</label
+                            >
+                            <input
+                                type="text"
+                                id="permit-desired"
+                                name="permit-desired"
+                                required
+                                class="input input-bordered w-full"
+                                placeholder="License you want to have"
+                            />
+                        </div>
+                    </div> -->
+
+                    <!-- Phone Number -->
+                    <div>
+                        <label
+                            for="phoneNumber"
+                            class="block mb-2 font-semibold text-secondary"
+                            >Phone Number</label
+                        >
+                        <input
+                            type="tel"
+                            id="phoneNumber"
+                            name="phoneNumber"
+                            required
+                            class="input input-bordered w-full"
+                            placeholder="+1234567890"
+                            pattern="^\+?\d{7,15}$"
+                            title="Please enter a valid phone number, with country code."
+                        />
+                    </div>
+
+                    <!-- Is this number WhatsApp? -->
+                    <fieldset
+                        class="flex items-center gap-6 p-4 md:p-6 bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl"
+                    >
+                        <legend class="text-lg font-bold">
+                            Is this a WhatsApp number?
+                        </legend>
+                        <label
+                            class="flex items-center gap-2 cursor-pointer hover:text-secondary transition"
+                        >
+                            <input
+                                type="radio"
+                                name="isWhatsAppNumber"
+                                value="yes"
+                                required
+                            />
+                            Yes
+                        </label>
+                        <label
+                            class="flex items-center gap-2 cursor-pointer hover:text-secondary transition"
+                        >
+                            <input
+                                type="radio"
+                                name="isWhatsAppNumber"
+                                value="no"
+                                required
+                            />
+                            No
+                        </label>
+                    </fieldset>
+
+                    <!-- Can we send you messages on WhatsApp? -->
+                    <fieldset
+                        class="flex items-center gap-6 p-4 md:p-6 bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl"
+                    >
+                        <legend class="text-lg font-bold">
+                            May we send you messages via WhatsApp?
+                        </legend>
+                        <label
+                            class="flex items-center gap-2 cursor-pointer hover:text-secondary transition"
+                        >
+                            <input
+                                type="radio"
+                                name="allowWhatsAppMessages"
+                                value="yes"
+                                required
+                            />
+                            Yes
+                        </label>
+                        <label
+                            class="flex items-center gap-2 cursor-pointer hover:text-secondary transition"
+                        >
+                            <input
+                                type="radio"
+                                name="allowWhatsAppMessages"
+                                value="no"
+                                required
+                            />
+                            No
+                        </label>
+                    </fieldset>
+
+                    <!-- Comments / Message -->
+                    <div>
+                        <label
+                            for="comments"
+                            class="block mb-2 font-semibold text-secondary"
+                            >Comments or Message</label
+                        >
+                        <textarea
+                            id="comments"
+                            name="comments"
+                            rows="4"
+                            class="textarea textarea-bordered w-full"
+                            placeholder="Write your message or additional information here..."
+                        ></textarea>
+                    </div>
+
+                    <!-- Submit button -->
+                    <div>
+                        <button
+                            type="submit"
+                            class="px-8 py-4 bg-gradient-to-r from-secondary to-accent text-black font-bold rounded-lg hover:shadow-2xl hover:shadow-secondary/50 transition transform hover:scale-105 w-full md:w-auto"
+                        >
+                            Submit Application →
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <footer
+                class="border-t border-secondary/20 py-8 md:py-12 px-4 md:px-6 bg-black/40 backdrop-blur-lg"
+            >
+                <div class="max-w-6xl mx-auto text-center">
+                    <p class="text-main/60 text-xs md:text-sm">
+                        © 2025 XPRESS DRIVING LICENSE. All rights reserved.
+                    </p>
+                    <p class="text-xs text-main/40 mt-2">
+                        Official UK Driving License | DVLA Registered | Secure &
+                        Verified
+                    </p>
+                </div>
+            </footer>
+
+            <!-- Chat Support Button -->
+            <a
+                href="mailto:contact@xpressdrivinglicense.com?subject=Support%20Request"
+                class="fixed bottom-6 right-6 z-40 w-14 h-14 bg-gradient-to-br from-secondary to-accent rounded-full flex items-center justify-center shadow-xl shadow-secondary/50 hover:shadow-secondary/80 transition transform hover:scale-110 group"
+                title="Chat Support"
+            >
+                <i
+                    class="bx bx-message-circle-dots text-3xl text-black group-hover:scale-110 transition"
+                ></i>
+            </a>
+        </main>
+
+        <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+        <script>
+            // Initialisation d'EmailJS (à faire UNE seule fois)
+            emailjs.init("GClJPU-A4ZlMJ0Jff"); // remplace par ta clé publique EmailJS
+
+            const form = document.querySelector("form");
+
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+
+                emailjs
+                    .sendForm("service_bz6kpje", "template_lhrjmyn", form)
+                    .then(() => {
+                        alert("Your form has been submitted successfully!");
+                        form.reset();
+                        // Attendre 5 secondes avant la redirection
+                        setTimeout(() => {
+                            window.location.href = "/";
+                        }, 5000); // 5000 millisecondes = 5 secondes
+                    })
+                    .catch((error) => {
+                        console.error("EmailJS Error:", error);
+                        alert("Something went wrong. Please try again.");
+                    });
+            });
+        </script>
+    </body>
+</html>

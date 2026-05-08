@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>XPRESS DRIVING LICENSE</title>
+
+        <!-- Favicon -->
+        <link rel="icon" href="/assets/images/logo.jpg" type="image/jpg" />
+
+        <!-- Open Graph Meta Tags -->
+        <meta property="og:title" content="XPRESS DRIVING LICENSE" />
+        <meta
+            property="og:description"
+            content="Get your driver's license quickly without a test"
+        />
+        <meta
+            property="og:image"
+            content="https://xpressdrivinglicense.com/assets/images/main.jpg"
+        />
+        <meta
+            property="og:url"
+            content="https://www.xpressdrivinglicense.com"
+        />
+        <meta property="og:type" content="website" />
+
+        <!-- Daisy UI & Tailwind CSS -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/daisyui@5"
+            rel="stylesheet"
+            type="text/css"
+        />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+        <!-- Boxicons CSS -->
+        <link
+            href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css"
+            rel="stylesheet"
+        />
+        <link
+            href="https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css"
+            rel="stylesheet"
+        />
+
+        <!-- GSAP -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+        <!-- Swiper CSS -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+        />
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+        <!-- Polices et styles personnalisés -->
+        <style type="text/tailwindcss">
+            @font-face {
+                font-family: "Donatto";
+                src: url("/assets/fonts/donatto-regular.woff2") format("woff2");
+                font-weight: normal;
+                font-style: normal;
+            }
+
+            @font-face {
+                font-family: "Montserrat";
+                src: url("/assets/fonts/montserrat.woff2") format("woff2"),
+                    url("/assets/fonts/montserrat.woff") format("woff");
+                font-weight: normal;
+                font-style: normal;
+            }
+            @theme {
+                --color-main: #f0f6ff;
+                --color-secondary: #00d9ff;
+                --color-accent: #7c3aed;
+                --color-black: #0a0e27;
+                --color-dark-card: #1a1f3a;
+                --font-donatto: "Donatto";
+                --font-montserrat: "Montserrat";
+            }
+
+            @keyframes float {
+                0%,
+                100% {
+                    transform: translateY(0px);
+                }
+                50% {
+                    transform: translateY(-20px);
+                }
+            }
+
+            @keyframes glow {
+                0%,
+                100% {
+                    text-shadow: 0 0 10px #00d9ff, 0 0 20px #00d9ff;
+                }
+                50% {
+                    text-shadow: 0 0 20px #00d9ff, 0 0 40px #7c3aed;
+                }
+            }
+
+            @keyframes gradient-shift {
+                0% {
+                    background-position: 0% 50%;
+                }
+                50% {
+                    background-position: 100% 50%;
+                }
+                100% {
+                    background-position: 0% 50%;
+                }
+            }
+
+            body {
+                background: linear-gradient(
+                    135deg,
+                    #0a0e27 0%,
+                    #16213e 50%,
+                    #0f3460 100%
+                );
+                position: relative;
+                overflow-x: hidden;
+            }
+
+            body::before {
+                content: "";
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: radial-gradient(
+                        circle at 20% 50%,
+                        rgba(124, 58, 237, 0.1) 0%,
+                        transparent 50%
+                    ),
+                    radial-gradient(
+                        circle at 80% 80%,
+                        rgba(0, 217, 255, 0.1) 0%,
+                        transparent 50%
+                    );
+                pointer-events: none;
+                z-index: 0;
+            }
+
+            .content {
+                position: relative;
+                z-index: 1;
+            }
+            .float {
+                animation: float 3s ease-in-out infinite;
+            }
+            .glow-text {
+                animation: glow 2s ease-in-out infinite;
+            }
+            .gradient-bg {
+                background-size: 200% 200%;
+                animation: gradient-shift 8s ease infinite;
+            }
+
+            .flip-card {
+                perspective: 1000px;
+                width: 100%;
+                height: 100%;
+                cursor: pointer;
+            }
+
+            .flip-card-inner {
+                position: relative;
+                width: 100%;
+                height: 100%;
+                text-align: center;
+                transition: transform 0.6s;
+                transform-style: preserve-3d;
+            }
+
+            .flip-card.flipped .flip-card-inner {
+                transform: rotateY(180deg);
+            }
+
+            .flip-card-front,
+            .flip-card-back {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                backface-visibility: hidden;
+            }
+
+            .flip-card-front {
+                transform: rotateY(0deg);
+            }
+
+            .flip-card-back {
+                transform: rotateY(180deg);
+            }
+        </style>
+
+        <!-- JS -->
+        <script src="/assets/js/main.js"></script>
+    </head>
+    <body class="font-montserrat bg-black text-main min-h-screen">
+        <main class="content">
+            <!-- Header Futuriste -->
+            <header
+                class="fixed top-0 w-full z-50 backdrop-blur-xl bg-black/30 border-b border-secondary/20"
+            >
+                <div
+                    class="max-w-7xl mx-auto px-4 md:px-6 py-4 flex items-center justify-between"
+                >
+                    <a
+                        href="/"
+                        class="bg-gradient-to-r from-secondary via-accent to-secondary bg-clip-text text-transparent flex items-center gap-2"
+                    >
+                        <img
+                            src="/assets/images/logo.jpg"
+                            alt="Logo"
+                            class="w-8 h-8"
+                        />
+                        <h1 class="font-donatto text-lg">XDL</h1>
+                    </a>
+                    <a
+                        href="buy-license.html"
+                        class="px-6 py-2 bg-dark-card/60 backdrop-blur-lg border border-secondary/30 text-secondary font-semibold rounded-lg hover:border-secondary/80 transition"
+                    >
+                        Get License
+                    </a>
+                </div>
+            </header>
+
+            <!-- Hero Section -->
+            <section class="pt-32 pb-20 px-4 md:px-6 relative overflow-hidden">
+                <div class="max-w-6xl mx-auto">
+                    <!-- Éléments de décoration -->
+                    <div
+                        class="absolute top-20 left-10 w-64 h-64 bg-accent/20 rounded-full blur-3xl"
+                    ></div>
+                    <div
+                        class="absolute bottom-0 right-20 w-96 h-96 bg-secondary/10 rounded-full blur-3xl"
+                    ></div>
+
+                    <div
+                        class="relative z-10 grid md:grid-cols-2 gap-12 items-center"
+                    >
+                        <!-- Contenu gauche -->
+                        <div class="space-y-8">
+                            <div class="space-y-4">
+                                <h2
+                                    class="text-3xl md:text-4xl lg:text-5xl font-donatto leading-tight font-bold"
+                                >
+                                    <span class="block">Your fast UK</span>
+                                    <span
+                                        class="bg-gradient-to-r from-secondary via-accent to-secondary bg-clip-text text-transparent"
+                                        >Driving License</span
+                                    >
+                                </h2>
+                            </div>
+                            <p
+                                class="text-sm text-main/80 leading-relaxed max-w-xl"
+                            >
+                                Experience the future of driver licensing. Fast,
+                                secure, and officially recognized by the DVLA.
+                                No tests, no stress, just results.
+                            </p>
+
+                            <!-- Stats rapides -->
+                            <div class="grid grid-cols-3 gap-4 pt-6">
+                                <div
+                                    class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl p-2 md:p-4 text-center hover:border-secondary/60 transition"
+                                >
+                                    <p
+                                        class="text-xl md:text-3xl font-bold text-secondary"
+                                    >
+                                        50k+
+                                    </p>
+                                    <p class="text-xs md:text-sm text-main/60">
+                                        Happy Clients
+                                    </p>
+                                </div>
+                                <div
+                                    class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl p-2 md:p-4 text-center hover:border-secondary/60 transition"
+                                >
+                                    <p
+                                        class="text-xl md:text-3xl font-bold text-secondary"
+                                    >
+                                        24h/24
+                                    </p>
+                                    <p class="text-xs md:text-sm text-main/60">
+                                        Available
+                                    </p>
+                                </div>
+                                <div
+                                    class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl p-2 md:p-4 text-center hover:border-secondary/60 transition"
+                                >
+                                    <p
+                                        class="text-xl md:text-3xl font-bold text-secondary"
+                                    >
+                                        100%
+                                    </p>
+                                    <p class="text-xs md:text-sm text-main/60">
+                                        Verified
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- CTA Buttons -->
+                            <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                                <a
+                                    href="buy-license.html"
+                                    class="px-8 py-4 bg-gradient-to-r from-secondary to-accent text-black font-bold rounded-lg hover:shadow-2xl hover:shadow-secondary/50 transition transform hover:scale-105 text-center"
+                                >
+                                    Get Your License Now
+                                </a>
+                                <a
+                                    href="#how-it-works"
+                                    class="px-8 py-4 border-2 border-secondary text-secondary font-bold rounded-lg hover:bg-secondary/10 transition text-center"
+                                >
+                                    Learn More
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Visuel droite (License Card avec Flip 3D) -->
+                        <div class="relative float h-52 lg:h-80">
+                            <div class="relative group h-full">
+                                <div
+                                    class="absolute -inset-1 bg-gradient-to-r from-secondary to-accent rounded-2xl blur-2xl opacity-40 group-hover:opacity-60 transition duration-300"
+                                ></div>
+                                <div
+                                    class="relative bg-black rounded-2xl px-4 h-full flip-card"
+                                >
+                                    <div class="flip-card-inner md:h-full">
+                                        <!-- Front of License -->
+                                        <div class="flip-card-front">
+                                            <img
+                                                src="/assets/images/licenses/uk-front.png"
+                                                alt="UK License Front"
+                                                class="w-full h-full rounded-lg object-cover"
+                                            />
+                                        </div>
+                                        <!-- Back of License -->
+                                        <div class="flip-card-back">
+                                            <img
+                                                src="/assets/images/licenses/uk-back.png"
+                                                alt="UK License Back"
+                                                class="w-full h-full rounded-lg object-cover"
+                                            />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How It Works -->
+            <section id="how-it-works" class="py-24 px-4 md:px-6">
+                <div class="max-w-6xl mx-auto">
+                    <div class="text-center mb-16">
+                        <h3
+                            class="text-3xl md:text-4xl lg:text-5xl font-donatto mb-6"
+                        >
+                            <span
+                                class="bg-gradient-to-r from-secondary to-accent bg-clip-text text-transparent"
+                                >How It Works</span
+                            >
+                        </h3>
+                        <p class="text-sm text-main/80 max-w-2xl mx-auto">
+                            A streamlined process designed for your convenience.
+                            Get your authentic UK driving license in just 4
+                            simple steps.
+                        </p>
+                    </div>
+
+                    <div
+                        class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 relative"
+                    >
+                        <!-- Step 1 -->
+                        <div class="group">
+                            <div
+                                class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 transition h-full"
+                            >
+                                <div
+                                    class="w-10 h-10 bg-gradient-to-br from-secondary to-accent rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition"
+                                >
+                                    <span class="text-xl font-bold text-black"
+                                        >1</span
+                                    >
+                                </div>
+                                <h4 class="text-xl font-bold mb-3">
+                                    Submit Info
+                                </h4>
+                                <p class="text-main/70 text-sm">
+                                    Provide your personal details and required
+                                    documents through our secure portal.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="group">
+                            <div
+                                class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 transition h-full"
+                            >
+                                <div
+                                    class="w-10 h-10 bg-gradient-to-br from-accent to-secondary rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition"
+                                >
+                                    <span class="text-xl font-bold text-black"
+                                        >2</span
+                                    >
+                                </div>
+                                <h4 class="text-xl font-bold mb-3">
+                                    Verification
+                                </h4>
+                                <p class="text-main/70 text-sm">
+                                    Our team verifies your information with DVLA
+                                    databases securely.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="group">
+                            <div
+                                class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 transition h-full"
+                            >
+                                <div
+                                    class="w-10 h-10 bg-gradient-to-br from-secondary to-accent rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition"
+                                >
+                                    <span class="text-xl font-bold text-black"
+                                        >3</span
+                                    >
+                                </div>
+                                <h4 class="text-xl font-bold mb-3">
+                                    Processing
+                                </h4>
+                                <p class="text-main/70 text-sm">
+                                    Your application is processed with priority
+                                    handling within 24 hours.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="group">
+                            <div
+                                class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 transition h-full"
+                            >
+                                <div
+                                    class="w-10 h-10 bg-gradient-to-br from-accent to-secondary rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition"
+                                >
+                                    <span class="text-xl font-bold text-black"
+                                        >4</span
+                                    >
+                                </div>
+                                <h4 class="text-xl font-bold mb-3">Receive</h4>
+                                <p class="text-main/70 text-sm">
+                                    Your official UK driving license arrives
+                                    ready to use worldwide.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="py-24 px-4 md:px-6 relative">
+                <div
+                    class="absolute top-0 left-1/2 transform -translate-x-1/2 w-full h-full bg-gradient-to-b from-accent/5 to-transparent pointer-events-none"
+                ></div>
+
+                <div class="max-w-6xl mx-auto relative z-10">
+                    <div class="text-center mb-16">
+                        <h3
+                            class="text-3xl md:text-4xl lg:text-5xl font-donatto mb-6"
+                        >
+                            <span
+                                class="bg-gradient-to-r from-secondary to-accent bg-clip-text text-transparent"
+                                >Why Choose XDL?</span
+                            >
+                        </h3>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <!-- Feature 1 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 hover:shadow-2xl hover:shadow-secondary/20 transition group"
+                        >
+                            <div
+                                class="w-10 h-10 bg-gradient-to-br from-secondary/20 to-accent/20 rounded-xl flex items-center justify-center mb-6 group-hover:from-secondary/40 group-hover:to-accent/40 transition"
+                            >
+                                <i
+                                    class="bx bx-thunder text-xl text-secondary"
+                                ></i>
+                            </div>
+                            <h4 class="text-2xl font-bold mb-3">
+                                Lightning Fast
+                            </h4>
+                            <p class="text-main/70 text-sm">
+                                Get your license as soon as possible. No lengthy
+                                procedures or waiting periods.
+                            </p>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 hover:shadow-2xl hover:shadow-secondary/20 transition group"
+                        >
+                            <div
+                                class="w-10 h-10 bg-gradient-to-br from-secondary/20 to-accent/20 rounded-xl flex items-center justify-center mb-6 group-hover:from-secondary/40 group-hover:to-accent/40 transition"
+                            >
+                                <i
+                                    class="bx bx-badge-check text-xl text-secondary"
+                                ></i>
+                            </div>
+                            <h4 class="text-2xl font-bold mb-3">
+                                DVLA Verified
+                            </h4>
+                            <p class="text-main/70 text-sm">
+                                Officially recognized and registered in the DVLA
+                                national database.
+                            </p>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 hover:shadow-2xl hover:shadow-secondary/20 transition group"
+                        >
+                            <div
+                                class="w-10 h-10 bg-gradient-to-br from-secondary/20 to-accent/20 rounded-xl flex items-center justify-center mb-6 group-hover:from-secondary/40 group-hover:to-accent/40 transition"
+                            >
+                                <i
+                                    class="bx bx-lock text-xl text-secondary"
+                                ></i>
+                            </div>
+                            <h4 class="text-2xl font-bold mb-3">
+                                Bank-Level Security
+                            </h4>
+                            <p class="text-main/70 text-sm">
+                                Your data is protected with military-grade
+                                encryption protocols.
+                            </p>
+                        </div>
+
+                        <!-- Feature 4 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 hover:shadow-2xl hover:shadow-secondary/20 transition group"
+                        >
+                            <div
+                                class="w-10 h-10 bg-gradient-to-br from-secondary/20 to-accent/20 rounded-xl flex items-center justify-center mb-6 group-hover:from-secondary/40 group-hover:to-accent/40 transition"
+                            >
+                                <i
+                                    class="bx bx-globe-alt text-xl text-secondary"
+                                ></i>
+                            </div>
+                            <h4 class="text-2xl font-bold mb-3">
+                                Worldwide Valid
+                            </h4>
+                            <p class="text-main/70 text-sm">
+                                Drive legally in 195+ countries with your UK
+                                driving license.
+                            </p>
+                        </div>
+
+                        <!-- Feature 5 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 hover:shadow-2xl hover:shadow-secondary/20 transition group"
+                        >
+                            <div
+                                class="w-10 h-10 bg-gradient-to-br from-secondary/20 to-accent/20 rounded-xl flex items-center justify-center mb-6 group-hover:from-secondary/40 group-hover:to-accent/40 transition"
+                            >
+                                <i
+                                    class="bx bx-headphone text-xl text-secondary"
+                                ></i>
+                            </div>
+                            <h4 class="text-2xl font-bold mb-3">
+                                24/7 Support
+                            </h4>
+                            <p class="text-main/70 text-sm">
+                                Our dedicated team is always ready to help you
+                                with any questions.
+                            </p>
+                        </div>
+
+                        <!-- Feature 6 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 hover:shadow-2xl hover:shadow-secondary/20 transition group"
+                        >
+                            <div
+                                class="w-10 h-10 bg-gradient-to-br from-secondary/20 to-accent/20 rounded-xl flex items-center justify-center mb-6 group-hover:from-secondary/40 group-hover:to-accent/40 transition"
+                            >
+                                <i
+                                    class="bx bx-check-circle text-xl text-secondary"
+                                ></i>
+                            </div>
+                            <h4 class="text-2xl font-bold mb-3">
+                                100% Success Rate
+                            </h4>
+                            <p class="text-main/70 text-sm">
+                                Join thousands of satisfied customers worldwide.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials -->
+            <section class="py-24 px-4 md:px-6">
+                <div class="max-w-6xl mx-auto">
+                    <div class="text-center mb-16">
+                        <h3
+                            class="text-3xl md:text-4xl lg:text-5xl font-donatto mb-6"
+                        >
+                            <span
+                                class="bg-gradient-to-r from-secondary to-accent bg-clip-text text-transparent"
+                                >What Our Clients Say</span
+                            >
+                        </h3>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <!-- Testimonial 1 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 transition"
+                        >
+                            <div class="flex items-center gap-2 mb-4">
+                                <span class="text-yellow-400">★★★★★</span>
+                            </div>
+                            <p class="text-main/80 mb-6 text-sm">
+                                "Exceptional service! I received my UK driving
+                                license faster than I expected. The process was
+                                smooth and professional."
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="w-12 h-12 bg-gradient-to-br from-secondary to-accent rounded-full flex items-center justify-center text-black font-bold"
+                                >
+                                    JD
+                                </div>
+                                <div>
+                                    <p class="font-semibold">James Davies</p>
+                                    <p class="text-sm text-main/60">
+                                        London, UK
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 transition"
+                        >
+                            <div class="flex items-center gap-2 mb-4">
+                                <span class="text-yellow-400">★★★★</span>
+                            </div>
+                            <p class="text-main/80 mb-6 text-sm">
+                                "Highly recommended! Great customer support and
+                                the license is 100% authentic. Best decision I
+                                made!"
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="w-12 h-12 bg-gradient-to-br from-accent to-secondary rounded-full flex items-center justify-center text-black font-bold"
+                                >
+                                    SM
+                                </div>
+                                <div>
+                                    <p class="font-semibold">Sarah Mitchell</p>
+                                    <p class="text-sm text-main/60">
+                                        Manchester, UK
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 hover:border-secondary/80 transition"
+                        >
+                            <div class="flex items-center gap-2 mb-4">
+                                <span class="text-yellow-400">★★★★★</span>
+                            </div>
+                            <p class="text-main/80 mb-6 text-sm">
+                                "Outstanding experience! The entire process was
+                                transparent and quick. I'm driving legally
+                                across Europe now!"
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="w-12 h-12 bg-gradient-to-br from-secondary to-accent rounded-full flex items-center justify-center text-black font-bold"
+                                >
+                                    RC
+                                </div>
+                                <div>
+                                    <p class="font-semibold">Robert Chen</p>
+                                    <p class="text-sm text-main/60">
+                                        Birmingham, UK
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Statistics Section -->
+            <section class="py-24 px-4 md:px-6 relative">
+                <div
+                    class="absolute top-0 left-1/2 transform -translate-x-1/2 w-full h-full bg-gradient-to-b from-secondary/5 to-transparent pointer-events-none"
+                ></div>
+
+                <div class="max-w-6xl mx-auto relative z-10">
+                    <div class="text-center mb-16">
+                        <h3
+                            class="text-3xl md:text-4xl lg:text-5xl font-donatto mb-6"
+                        >
+                            <span
+                                class="bg-gradient-to-r from-secondary to-accent bg-clip-text text-transparent"
+                                >By The Numbers</span
+                            >
+                        </h3>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <!-- Stat 1 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 text-center hover:border-secondary/80 transition"
+                        >
+                            <p
+                                class="text-5xl font-bold text-transparent bg-gradient-to-r from-secondary to-accent bg-clip-text mb-3"
+                            >
+                                50k+
+                            </p>
+                            <h4 class="text-lg font-bold mb-2">
+                                Licenses Issued
+                            </h4>
+                            <p class="text-main/70 text-sm">
+                                Trusted by thousands across the UK
+                            </p>
+                        </div>
+
+                        <!-- Stat 2 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 text-center hover:border-secondary/80 transition"
+                        >
+                            <p
+                                class="text-5xl font-bold text-transparent bg-gradient-to-r from-accent to-secondary bg-clip-text mb-3"
+                            >
+                                98%
+                            </p>
+                            <h4 class="text-lg font-bold mb-2">Success Rate</h4>
+                            <p class="text-main/70 text-sm">
+                                Industry-leading approval rate
+                            </p>
+                        </div>
+
+                        <!-- Stat 3 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-2xl p-8 text-center hover:border-secondary/80 transition"
+                        >
+                            <p
+                                class="text-5xl font-bold text-transparent bg-gradient-to-r from-secondary to-accent bg-clip-text mb-3"
+                            >
+                                4.9★
+                            </p>
+                            <h4 class="text-lg font-bold mb-2">
+                                Client Rating
+                            </h4>
+                            <p class="text-main/70 text-sm">
+                                Based on 2,400+ reviews
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="py-24 px-4 md:px-6">
+                <div class="max-w-3xl mx-auto">
+                    <div class="text-center mb-16">
+                        <h3
+                            class="text-3xl md:text-4xl lg:text-5xl font-donatto mb-6"
+                        >
+                            <span
+                                class="bg-gradient-to-r from-secondary to-accent bg-clip-text text-transparent"
+                                >Frequently Asked Questions</span
+                            >
+                        </h3>
+                        <p class="text-lg text-main/80 text-sm">
+                            Everything you need to know about our service
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- FAQ Item 1 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl p-6 hover:border-secondary/80 transition"
+                        >
+                            <button
+                                class="faq-toggle w-full text-left flex justify-between items-center"
+                            >
+                                <h4
+                                    class="text-lg font-bold flex-1 group-hover:text-secondary transition"
+                                >
+                                    Is this license officially recognized by the
+                                    DVLA?
+                                </h4>
+                                <span class="text-2xl text-secondary">+</span>
+                            </button>
+                            <p
+                                class="faq-answer hidden text-main/70 mt-4 leading-relaxed text-sm"
+                            >
+                                Yes, our licenses are fully registered and
+                                verified by the DVLA. They meet all UK driving
+                                standards and are recognized across the country
+                                and internationally.
+                            </p>
+                        </div>
+
+                        <!-- FAQ Item 2 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl p-6 hover:border-secondary/80 transition"
+                        >
+                            <button
+                                class="faq-toggle w-full text-left flex justify-between items-center"
+                            >
+                                <h4
+                                    class="text-lg font-bold flex-1 group-hover:text-secondary transition"
+                                >
+                                    How long does the process take?
+                                </h4>
+                                <span class="text-2xl text-secondary">+</span>
+                            </button>
+                            <p
+                                class="faq-answer hidden text-main/70 mt-4 leading-relaxed text-sm"
+                            >
+                                Most applications are processed as quickly as
+                                possible. You will receive your official UK
+                                driving licence via secure delivery as soon as
+                                possible after approval.
+                            </p>
+                        </div>
+
+                        <!-- FAQ Item 3 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl p-6 hover:border-secondary/80 transition"
+                        >
+                            <button
+                                class="faq-toggle w-full text-left flex justify-between items-center"
+                            >
+                                <h4
+                                    class="text-lg font-bold flex-1 group-hover:text-secondary transition"
+                                >
+                                    What documents do I need to provide?
+                                </h4>
+                                <span class="text-2xl text-secondary">+</span>
+                            </button>
+                            <p
+                                class="faq-answer hidden text-main/70 mt-4 leading-relaxed text-sm"
+                            >
+                                You'll need a valid passport, proof of UK
+                                residency, proof of ID, and completed
+                                application form. All documents are securely
+                                uploaded through our encrypted portal.
+                            </p>
+                        </div>
+
+                        <!-- FAQ Item 4 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl p-6 hover:border-secondary/80 transition"
+                        >
+                            <button
+                                class="faq-toggle w-full text-left flex justify-between items-center"
+                            >
+                                <h4
+                                    class="text-lg font-bold flex-1 group-hover:text-secondary transition"
+                                >
+                                    Is my personal data secure?
+                                </h4>
+                                <span class="text-2xl text-secondary">+</span>
+                            </button>
+                            <p
+                                class="faq-answer hidden text-main/70 mt-4 leading-relaxed text-sm"
+                            >
+                                Absolutely. We use bank-level encryption and
+                                comply with GDPR regulations. Your data is
+                                protected with the highest security standards
+                                and never shared with third parties.
+                            </p>
+                        </div>
+
+                        <!-- FAQ Item 5 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl p-6 hover:border-secondary/80 transition"
+                        >
+                            <button
+                                class="faq-toggle w-full text-left flex justify-between items-center"
+                            >
+                                <h4
+                                    class="text-lg font-bold flex-1 group-hover:text-secondary transition"
+                                >
+                                    What if I need to renew my license?
+                                </h4>
+                                <span class="text-2xl text-secondary">+</span>
+                            </button>
+                            <p
+                                class="faq-answer hidden text-main/70 mt-4 leading-relaxed text-sm"
+                            >
+                                Renewals are simple. Just contact our support
+                                team with your existing license number, and
+                                we'll guide you through the renewal process at a
+                                discounted rate.
+                            </p>
+                        </div>
+
+                        <!-- FAQ Item 6 -->
+                        <div
+                            class="bg-dark-card/60 backdrop-blur-lg border border-secondary/30 rounded-xl p-6 hover:border-secondary/80 transition"
+                        >
+                            <button
+                                class="faq-toggle w-full text-left flex justify-between items-center"
+                            >
+                                <h4
+                                    class="text-lg font-bold flex-1 group-hover:text-secondary transition"
+                                >
+                                    Do you offer customer support?
+                                </h4>
+                                <span class="text-2xl text-secondary">+</span>
+                            </button>
+                            <p
+                                class="faq-answer hidden text-main/70 mt-4 leading-relaxed text-sm"
+                            >
+                                Yes! Our dedicated support team is available
+                                24/7 via chat, email, and phone. We're here to
+                                help with any questions or concerns.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Final CTA Section -->
+            <section class="py-24 px-4 md:px-6">
+                <div class="max-w-4xl mx-auto">
+                    <div class="relative group">
+                        <div
+                            class="absolute -inset-1 bg-gradient-to-r from-secondary via-accent to-secondary rounded-3xl blur-2xl opacity-30 group-hover:opacity-50 transition duration-300"
+                        ></div>
+                        <div
+                            class="relative bg-dark-card/60 backdrop-blur-xl border border-secondary/50 rounded-3xl py-12 px-4 md:py-16 text-center"
+                        >
+                            <h2
+                                class="text-3xl md:text-4xl lg:text-5xl font-donatto mb-6"
+                            >
+                                Ready to Get Started?
+                            </h2>
+                            <p
+                                class="text-sm text-main/80 mb-8 max-w-2xl mx-auto"
+                            >
+                                Join thousands of satisfied clients. Your
+                                official UK driving license awaits. No hidden
+                                fees, no complications.
+                            </p>
+                            <a
+                                href="buy-license.html"
+                                class="inline-block px-10 py-4 bg-gradient-to-r from-secondary to-accent text-black font-bold text-sm rounded-xl hover:shadow-2xl hover:shadow-secondary/50 transition transform hover:scale-105"
+                            >
+                                Get Your License Now →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer
+                class="border-t border-secondary/20 py-8 md:py-12 px-4 md:px-6 bg-black/40 backdrop-blur-lg"
+            >
+                <div class="max-w-6xl mx-auto text-center">
+                    <p class="text-main/60 text-xs md:text-sm">
+                        © 2025 XPRESS DRIVING LICENSE. All rights reserved.
+                    </p>
+                    <p class="text-xs text-main/40 mt-2">
+                        Official UK Driving License | DVLA Registered | Secure &
+                        Verified
+                    </p>
+                </div>
+            </footer>
+
+            <!-- Chat Support Button -->
+            <a
+                href="mailto:contact@xpressdrivinglicense.com?subject=Support%20Request"
+                class="fixed bottom-6 right-6 z-40 w-14 h-14 bg-gradient-to-br from-secondary to-accent rounded-full flex items-center justify-center shadow-xl shadow-secondary/50 hover:shadow-secondary/80 transition transform hover:scale-110 group"
+                title="Chat Support"
+            >
+                <i
+                    class="bx bx-message-circle-dots text-3xl text-black group-hover:scale-110 transition"
+                ></i>
+            </a>
+        </main>
+
+        <!-- Smooth Scrolling Script -->
+        <script>
+            document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+                anchor.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(
+                        this.getAttribute("href")
+                    );
+                    if (target) {
+                        target.scrollIntoView({ behavior: "smooth" });
+                    }
+                });
+            });
+
+            // Flip Card Interaction
+            const flipCard = document.querySelector(".flip-card");
+            if (flipCard) {
+                // Toggle on click
+                flipCard.addEventListener("click", function (e) {
+                    e.stopPropagation();
+                    this.classList.toggle("flipped");
+                });
+
+                // Toggle on hover
+                flipCard.addEventListener("mouseenter", function () {
+                    this.classList.add("flipped");
+                });
+
+                flipCard.addEventListener("mouseleave", function () {
+                    this.classList.remove("flipped");
+                });
+            }
+
+            // FAQ Toggle Interaction
+            document.querySelectorAll(".faq-toggle").forEach((toggle) => {
+                toggle.addEventListener("click", function () {
+                    const answer =
+                        this.parentElement.querySelector(".faq-answer");
+                    const icon = this.querySelector("span");
+
+                    // Toggle visibility
+                    answer.classList.toggle("hidden");
+
+                    // Toggle icon
+                    icon.textContent = answer.classList.contains("hidden")
+                        ? "+"
+                        : "−";
+
+                    // Close other FAQs
+                    document
+                        .querySelectorAll(".faq-toggle")
+                        .forEach((otherToggle) => {
+                            if (otherToggle !== toggle) {
+                                const otherAnswer =
+                                    otherToggle.parentElement.querySelector(
+                                        ".faq-answer"
+                                    );
+                                const otherIcon =
+                                    otherToggle.querySelector("span");
+                                otherAnswer.classList.add("hidden");
+                                otherIcon.textContent = "+";
+                            }
+                        });
+                });
+            });
+        </script>
+    </body>
+</html>

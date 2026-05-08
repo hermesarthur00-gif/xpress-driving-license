@@ -1,0 +1,156 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { cn } from "@/lib/utils";
+import {
+    LayoutDashboard,
+    Link2,
+    Users,
+    CreditCard,
+    Settings,
+    ChevronRight,
+    Menu,
+    Building2,
+} from "lucide-react";
+import { UserButton } from "@clerk/nextjs";
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Button } from "@/components/ui/button";
+import { useState } from "react";
+
+const navItems = [
+    {
+        label: "Dashboard",
+        href: "/admin",
+        icon: LayoutDashboard,
+    },
+    {
+        label: "Pages de paiement",
+        href: "/admin/payment-pages",
+        icon: Link2,
+    },
+    {
+        label: "Virement bancaire",
+        href: "/admin/bank-transfer",
+        icon: Building2,
+    },
+    {
+        label: "Utilisateurs",
+        href: "/sign-up",
+        icon: Users,
+    },
+    /*{
+        label: "Cartes test",
+        href: "/admin/test-cards",
+        icon: CreditCard,
+    },
+    {
+        label: "Paramètres",
+        href: "/admin/settings",
+        icon: Settings,
+    },*/
+];
+
+function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
+    const pathname = usePathname();
+
+    return (
+        <div className="flex h-full flex-col">
+            {/* Logo */}
+            <div className="flex h-16 items-center gap-2 border-b border-zinc-200 dark:border-zinc-800 px-6 shrink-0">
+                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-black dark:bg-white">
+                    <span className="text-sm font-bold text-white dark:text-black">
+                        M
+                    </span>
+                </div>
+                <span className="font-semibold text-lg tracking-tight">
+                    Mollie Pay
+                </span>
+            </div>
+
+            {/* Navigation */}
+            <nav className="flex-1 overflow-y-auto px-3 py-4 space-y-1">
+                {navItems.map((item) => {
+                    const isActive =
+                        item.href === "/admin"
+                            ? pathname === "/admin"
+                            : pathname.startsWith(item.href);
+
+                    return (
+                        <Link
+                            key={item.href}
+                            href={item.href}
+                            onClick={onNavigate}
+                            className={cn(
+                                "group flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-all duration-150",
+                                isActive
+                                    ? "bg-zinc-100 dark:bg-zinc-800 text-zinc-900 dark:text-zinc-50"
+                                    : "text-zinc-600 dark:text-zinc-400 hover:bg-zinc-50 dark:hover:bg-zinc-900 hover:text-zinc-900 dark:hover:text-zinc-50",
+                            )}
+                        >
+                            <item.icon
+                                className={cn(
+                                    "h-4 w-4 shrink-0 transition-colors",
+                                    isActive
+                                        ? "text-zinc-900 dark:text-zinc-50"
+                                        : "text-zinc-500 dark:text-zinc-500 group-hover:text-zinc-900 dark:group-hover:text-zinc-50",
+                                )}
+                            />
+                            <span className="flex-1">{item.label}</span>
+                            {isActive && (
+                                <ChevronRight className="h-3 w-3 text-zinc-400 dark:text-zinc-500" />
+                            )}
+                        </Link>
+                    );
+                })}
+            </nav>
+
+            {/* User */}
+            <div className="border-t border-zinc-200 dark:border-zinc-800 p-4 shrink-0">
+                <div className="flex items-center gap-3">
+                    <UserButton afterSignOutUrl="/" />
+                    <div className="flex-1 min-w-0">
+                        <p className="text-sm font-medium text-zinc-900 dark:text-zinc-50 truncate">
+                            Admin
+                        </p>
+                        <p className="text-xs text-zinc-500 dark:text-zinc-400 truncate">
+                            Mollie Pay
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+}
+
+// Sidebar desktop (fixe)
+export function AdminSidebar() {
+    return (
+        <aside className="hidden lg:flex h-screen w-64 flex-col border-r border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 shrink-0">
+            <SidebarContent />
+        </aside>
+    );
+}
+
+// Trigger mobile (bouton hamburger + Sheet)
+export function AdminSidebarMobileTrigger() {
+    const [open, setOpen] = useState(false);
+
+    return (
+        <Sheet open={open} onOpenChange={setOpen}>
+            <SheetTrigger asChild>
+                <Button
+                    variant="ghost"
+                    size="icon"
+                    className="lg:hidden"
+                    aria-label="Ouvrir le menu"
+                >
+                    <Menu className="h-5 w-5" />
+                </Button>
+            </SheetTrigger>
+            <SheetContent side="left" className="w-64 p-0">
+                <SidebarContent onNavigate={() => setOpen(false)} />
+            </SheetContent>
+        </Sheet>
+    );
+}
