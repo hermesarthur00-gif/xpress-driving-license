@@ -5,7 +5,12 @@ import { useTranslations } from "next-intl";
 import NextLink from "next/link";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ArrowRight, CheckCircle, ChevronDown, ShieldCheck } from "lucide-react";
+import {
+    ArrowRight,
+    CheckCircle,
+    ChevronDown,
+    ShieldCheck,
+} from "lucide-react";
 
 function LicenseCard() {
     const [flipped, setFlipped] = useState(false);
@@ -17,42 +22,72 @@ function LicenseCard() {
             onMouseEnter={() => setFlipped(true)}
             onMouseLeave={() => setFlipped(false)}
         >
-            <div className="xdl-flip-inner" data-flipped={flipped ? "true" : "false"}>
+            <div
+                className="xdl-flip-inner"
+                data-flipped={flipped ? "true" : "false"}
+            >
                 {/* Front */}
                 <div className="xdl-flip-front rounded-2xl overflow-hidden border border-xdl-cyan/30 bg-linear-to-br from-xdl-card to-xdl-deeper shadow-2xl shadow-xdl-cyan/10">
                     <div className="h-10 bg-linear-to-r from-xdl-cyan to-xdl-violet flex items-center justify-between px-4">
-                        <span className="text-xs font-bold text-black tracking-widest uppercase">Driving Licence</span>
-                        <span className="text-xs font-bold text-black">🇬🇧 UK</span>
+                        <span className="text-xs font-bold text-black tracking-widest uppercase">
+                            Driving Licence
+                        </span>
+                        <span className="text-xs font-bold text-black">
+                            🇬🇧 UK
+                        </span>
                     </div>
                     <div className="p-4 space-y-3">
                         <div className="flex justify-between items-start">
                             <div>
-                                <p className="text-[10px] text-xdl-text/40 uppercase tracking-wider">Surname</p>
-                                <p className="text-sm font-bold text-xdl-text">MITCHELL</p>
+                                <p className="text-[10px] text-xdl-text/40 uppercase tracking-wider">
+                                    Surname
+                                </p>
+                                <p className="text-sm font-bold text-xdl-text">
+                                    MITCHELL
+                                </p>
                             </div>
                             <div className="text-right">
-                                <p className="text-[10px] text-xdl-text/40 uppercase tracking-wider">Given Names</p>
-                                <p className="text-sm font-bold text-xdl-text">James Edward</p>
+                                <p className="text-[10px] text-xdl-text/40 uppercase tracking-wider">
+                                    Given Names
+                                </p>
+                                <p className="text-sm font-bold text-xdl-text">
+                                    James Edward
+                                </p>
                             </div>
                         </div>
                         <div className="flex gap-6">
                             <div>
-                                <p className="text-[10px] text-xdl-text/40 uppercase tracking-wider">D.O.B.</p>
-                                <p className="text-xs text-xdl-text/80">14.03.1990</p>
+                                <p className="text-[10px] text-xdl-text/40 uppercase tracking-wider">
+                                    D.O.B.
+                                </p>
+                                <p className="text-xs text-xdl-text/80">
+                                    14.03.1990
+                                </p>
                             </div>
                             <div>
-                                <p className="text-[10px] text-xdl-text/40 uppercase tracking-wider">Issued</p>
-                                <p className="text-xs text-xdl-text/80">01.01.2024</p>
+                                <p className="text-[10px] text-xdl-text/40 uppercase tracking-wider">
+                                    Issued
+                                </p>
+                                <p className="text-xs text-xdl-text/80">
+                                    01.01.2024
+                                </p>
                             </div>
                             <div>
-                                <p className="text-[10px] text-xdl-text/40 uppercase tracking-wider">Expires</p>
-                                <p className="text-xs text-xdl-cyan">01.01.2034</p>
+                                <p className="text-[10px] text-xdl-text/40 uppercase tracking-wider">
+                                    Expires
+                                </p>
+                                <p className="text-xs text-xdl-cyan">
+                                    01.01.2034
+                                </p>
                             </div>
                         </div>
                         <div className="flex items-center gap-2 pt-1">
                             <div className="flex gap-1">
                                 {["A", "B", "BE", "C1"].map((cat) => (
-                                    <span key={cat} className="px-1.5 py-0.5 rounded bg-xdl-cyan/10 border border-xdl-cyan/30 text-[10px] font-mono text-xdl-cyan">
+                                    <span
+                                        key={cat}
+                                        className="px-1.5 py-0.5 rounded bg-xdl-cyan/10 border border-xdl-cyan/30 text-[10px] font-mono text-xdl-cyan"
+                                    >
                                         {cat}
                                     </span>
                                 ))}
@@ -71,19 +106,39 @@ function LicenseCard() {
                                 <div
                                     key={i}
                                     className="w-0.5 rounded-full bg-xdl-text/25"
-                                    style={{ height: `${(((i * 7) % 12) + 4)}px` }}
+                                    style={{
+                                        height: `${((i * 7) % 12) + 4}px`,
+                                    }}
                                 />
                             ))}
                         </div>
                         <div className="grid grid-cols-2 gap-2 text-[10px] text-xdl-text/50">
-                            <div><span className="text-xdl-cyan/70">DVLA Ref:</span> DV-2024-MIT-001</div>
-                            <div><span className="text-xdl-cyan/70">Auth:</span> DVLA/UK/SEC</div>
-                            <div><span className="text-xdl-cyan/70">Issuing:</span> DVLA Swansea</div>
-                            <div><span className="text-xdl-cyan/70">Status:</span> <span className="text-green-400">VALID</span></div>
+                            <div>
+                                <span className="text-xdl-cyan/70">
+                                    DVLA Ref:
+                                </span>{" "}
+                                DV-2024-MIT-001
+                            </div>
+                            <div>
+                                <span className="text-xdl-cyan/70">Auth:</span>{" "}
+                                DVLA/UK/SEC
+                            </div>
+                            <div>
+                                <span className="text-xdl-cyan/70">
+                                    Issuing:
+                                </span>{" "}
+                                DVLA Swansea
+                            </div>
+                            <div>
+                                <span className="text-xdl-cyan/70">
+                                    Status:
+                                </span>{" "}
+                                <span className="text-green-400">VALID</span>
+                            </div>
                         </div>
                         <p className="text-[9px] text-xdl-text/30 text-center leading-relaxed">
-                            Valid across the UK and recognised in 28 European countries.
-                            DVLA Registered · Secure · Verified
+                            Valid across the UK and recognised in 28 European
+                            countries. DVLA Registered · Secure · Verified
                         </p>
                     </div>
                 </div>
@@ -97,19 +152,18 @@ export default function LandingHero() {
 
     const quickStats = [
         { value: "50k+", label: "Clients" },
-        { value: "98%",  label: "Success" },
-        { value: "24h",  label: "Processing" },
+        { value: "98%", label: "Success" },
+        { value: "24h", label: "Processing" },
     ];
 
     return (
-        <section className="relative min-h-screen flex items-center pt-16 pb-20 px-4 md:px-6 bg-xdl-dark overflow-hidden">
+        <section className="relative min-h-screen flex items-center pt-20 pb-20 px-4 md:px-6 bg-xdl-dark overflow-hidden">
             {/* Background glows */}
-            <div className="absolute top-1/4 -left-32 w-[500px] h-[500px] bg-xdl-violet/10 rounded-full blur-[120px] pointer-events-none" />
-            <div className="absolute bottom-0 -right-32 w-[600px] h-[600px] bg-xdl-cyan/6 rounded-full blur-[140px] pointer-events-none" />
+            <div className="absolute top-1/4 -left-32 w-125 h-125 bg-xdl-violet/10 rounded-full blur-[120px] pointer-events-none" />
+            <div className="absolute bottom-0 -right-32 w-150 h-150 bg-xdl-cyan/6 rounded-full blur-[140px] pointer-events-none" />
 
             <div className="max-w-6xl mx-auto w-full relative z-10">
                 <div className="grid lg:grid-cols-2 gap-16 items-center">
-
                     {/* Left */}
                     <div className="space-y-8">
                         <Badge
@@ -136,8 +190,12 @@ export default function LandingHero() {
                         <div className="flex gap-8">
                             {quickStats.map((s) => (
                                 <div key={s.label}>
-                                    <p className="text-2xl font-bold text-xdl-cyan">{s.value}</p>
-                                    <p className="text-xs text-xdl-text/45 mt-0.5">{s.label}</p>
+                                    <p className="text-2xl font-bold text-xdl-cyan">
+                                        {s.value}
+                                    </p>
+                                    <p className="text-xs text-xdl-text/45 mt-0.5">
+                                        {s.label}
+                                    </p>
                                 </div>
                             ))}
                         </div>

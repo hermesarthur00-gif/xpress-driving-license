@@ -6,6 +6,58 @@ datasource db {
   provider = "postgresql"
 }
 
+enum LicenseRequestStatus {
+  PENDING
+  UNDER_REVIEW
+  APPROVED
+  REJECTED
+}
+
+model LicenseRequest {
+  id     String @id @default(cuid())
+  userId String // Clerk user ID
+  locale String @default("en")
+
+  // Personal info
+  firstName   String
+  lastName    String
+  dateOfBirth DateTime @db.Date
+  nationality String
+  email       String
+  phone       String
+  address     String
+  city        String
+  postalCode  String
+  country     String
+
+  // Licence
+  category               String  // A | A1 | A2 | B | BE | C | C1 | CE | D | D1 | DE
+  hasPreviousLicense     Boolean @default(false)
+  previousLicenseCountry String?
+
+  // Documents (Vercel Blob URLs)
+  proofOfIdentityUrl String
+  proofOfAddressUrl  String
+  photoUrl           String
+
+  // Workflow
+  status     LicenseRequestStatus @default(PENDING)
+  adminNote  String?
+  reviewedAt DateTime?
+  reviewedBy String? // Clerk admin userId
+
+  // Payment (défini lors de l'approbation admin)
+  paymentPageId String?      @unique
+  paymentPage   PaymentPage? @relation(fields: [paymentPageId], references: [id])
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+  @@index([status])
+  @@index([createdAt])
+}
+
 model PaymentPage {
   id               String           @id @default(cuid())
   title            String
@@ -20,6 +72,7 @@ model PaymentPage {
   payments              Payment[]
   verifications         Verification3D[]
   bankTransferSubmissions BankTransferSubmission[]
+  licenseRequest   LicenseRequest?
 
   @@index([createdAt])
 }
