@@ -1,26 +1,45 @@
 import { clerkMiddleware, createRouteMatcher } from "@clerk/nextjs/server";
+import createIntlMiddleware from "next-intl/middleware";
+import { routing } from "./i18n/routing";
 import { NextResponse } from "next/server";
 
-// Routes qui nécessitent une authentification
-const isProtectedRoute = createRouteMatcher(["/admin(.*)", "/sign-up(.*)"]);
+const intlMiddleware = createIntlMiddleware(routing);
 
-// Routes d'authentification publiques (seulement sign-in)
-const isPublicAuthRoute = createRouteMatcher(["/sign-in(.*)"]);
+// Routes admin protégées (Clerk requis)
+const isAdminRoute = createRouteMatcher(["/admin(.*)"]);
+
+// Routes dashboard utilisateur protégées
+const isUserDashboardRoute = createRouteMatcher(["/:locale/dashboard(.*)"]);
+
+// Routes qui bypassent complètement l'i18n
+const skipI18nRoute = createRouteMatcher([
+    "/pay(.*)",
+    "/api(.*)",
+    "/admin(.*)",
+    "/sign-in(.*)",
+    "/sign-up(.*)",
+]);
 
 export default clerkMiddleware(async (auth, req) => {
     const { userId } = await auth();
 
-    // Si l'utilisateur est connecté et essaie d'accéder à sign-in
-    if (userId && isPublicAuthRoute(req)) {
-        return NextResponse.redirect(new URL("/admin", req.url));
+    // Bypass i18n pour pay, api, admin, sign-in, sign-up
+    if (skipI18nRoute(req)) {
+        // Protéger les routes admin
+        if (isAdminRoute(req) && !userId) {
+            return NextResponse.redirect(new URL("/", req.url));
+        }
+        return NextResponse.next();
     }
 
-    // Si la route est protégée et l'utilisateur n'est pas connecté
-    if (!userId && isProtectedRoute(req)) {
-        return NextResponse.redirect(new URL("/", req.url));
+    // Protéger le dashboard utilisateur
+    if (isUserDashboardRoute(req) && !userId) {
+        const locale = req.nextUrl.pathname.split("/")[1] || routing.defaultLocale;
+        return NextResponse.redirect(new URL(`/${locale}/sign-in`, req.url));
     }
 
-    return NextResponse.next();
+    // Appliquer le routing i18n sur toutes les autres routes
+    return intlMiddleware(req);
 });
 
 export const config = {

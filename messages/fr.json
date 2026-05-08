@@ -1,0 +1,275 @@
+{
+    "metadata": {
+        "title": "Express Driving Licence — Permis de Conduire UK & Européen Express",
+        "description": "Obtenez votre permis de conduire vérifié DVLA rapidement. Faites votre demande en ligne, nous gérons le reste. Disponible dans toute l'Europe."
+    },
+    "common": {
+        "getStarted": "Commencer",
+        "signIn": "Se Connecter",
+        "signUp": "S'inscrire",
+        "signOut": "Se Déconnecter",
+        "loading": "Chargement...",
+        "back": "Retour",
+        "next": "Suivant",
+        "submit": "Envoyer",
+        "cancel": "Annuler",
+        "save": "Enregistrer",
+        "close": "Fermer",
+        "confirm": "Confirmer",
+        "or": "ou",
+        "yes": "Oui",
+        "no": "Non",
+        "copy": "Copier",
+        "copied": "Copié !",
+        "learnMore": "En savoir plus",
+        "viewAll": "Voir tout",
+        "required": "Requis"
+    },
+    "nav": {
+        "home": "Accueil",
+        "howItWorks": "Comment Ça Marche",
+        "features": "Avantages",
+        "testimonials": "Témoignages",
+        "faq": "FAQ",
+        "apply": "Faire une Demande",
+        "dashboard": "Mon Espace",
+        "signIn": "Se Connecter",
+        "signUp": "Commencer"
+    },
+    "landing": {
+        "hero": {
+            "badge": "Vérifié DVLA & Reconnu dans toute l'Europe",
+            "title": "Votre Permis de Conduire,",
+            "titleHighlight": "Rapidement Obtenu.",
+            "subtitle": "Fini les files d'attente. Faites votre demande en ligne en quelques minutes et recevez votre permis de conduire UK vérifié DVLA directement chez vous — partout en Europe.",
+            "ctaPrimary": "Faire une Demande",
+            "ctaSecondary": "Voir Comment Ça Marche",
+            "cardFront": "PERMIS DE CONDUIRE",
+            "cardCountry": "Royaume-Uni de Grande-Bretagne et d'Irlande du Nord",
+            "cardHolder": "Votre Nom Ici",
+            "cardDob": "Date de naissance",
+            "cardIssued": "Délivré le",
+            "cardExpiry": "Expiration",
+            "cardCategories": "Catégories"
+        },
+        "howItWorks": {
+            "title": "Comment Ça Marche",
+            "subtitle": "Quatre étapes simples pour obtenir votre permis vérifié",
+            "steps": {
+                "1": {
+                    "title": "Demande en Ligne",
+                    "desc": "Remplissez notre formulaire numérique sécurisé en moins de 5 minutes. Pas de paperasse, pas de déplacement."
+                },
+                "2": {
+                    "title": "Vérification des Documents",
+                    "desc": "Nos experts vérifient vos documents et votre éligibilité sous 24 à 48 heures."
+                },
+                "3": {
+                    "title": "Traitement DVLA",
+                    "desc": "Nous soumettons votre dossier directement à la DVLA et gérons toute la correspondance officielle."
+                },
+                "4": {
+                    "title": "Réception du Permis",
+                    "desc": "Votre permis de conduire vérifié est livré à votre adresse partout en Europe."
+                }
+            }
+        },
+        "features": {
+            "title": "Pourquoi Choisir Express Driving Licence ?",
+            "subtitle": "Tout ce qu'il vous faut pour une demande de permis simple et sans stress",
+            "items": {
+                "fast": {
+                    "title": "Traitement Ultra-Rapide",
+                    "desc": "Dossiers traités en 24–48 heures. Fini d'attendre des mois pour votre permis."
+                },
+                "verified": {
+                    "title": "Vérifié par la DVLA",
+                    "desc": "Chaque permis est officiellement vérifié par la DVLA. 100 % authentique et juridiquement valide."
+                },
+                "secure": {
+                    "title": "Sécurité Bancaire",
+                    "desc": "Vos données personnelles sont protégées par un chiffrement AES-256 et une stricte conformité RGPD."
+                },
+                "support": {
+                    "title": "Support 24h/7j",
+                    "desc": "Notre équipe multilingue est disponible 24h/24 et 7j/7 pour vous accompagner."
+                },
+                "digital": {
+                    "title": "Processus 100 % Numérique",
+                    "desc": "Téléversez vos documents en ligne. Aucun déplacement physique nécessaire."
+                },
+                "global": {
+                    "title": "Couverture Pan-Européenne",
+                    "desc": "Nous livrons dans 28 pays européens. Où que vous soyez, nous vous faisons parvenir votre permis."
+                }
+            }
+        },
+        "stats": {
+            "licenses": "50 000+",
+            "licensesLabel": "Permis Délivrés",
+            "success": "98 %",
+            "successLabel": "Taux de Réussite",
+            "rating": "4,9/5",
+            "ratingLabel": "Satisfaction Client",
+            "countries": "28",
+            "countriesLabel": "Pays Couverts"
+        },
+        "testimonials": {
+            "title": "Ce Que Disent Nos Clients",
+            "subtitle": "Des milliers de conducteurs satisfaits à travers l'Europe",
+            "items": {
+                "1": {
+                    "name": "James Mitchell",
+                    "location": "Londres, Royaume-Uni",
+                    "text": "J'étais sceptique au départ, mais le processus était incroyablement fluide. J'ai reçu mon permis en moins d'une semaine. Un service absolument remarquable !",
+                    "rating": 5
+                },
+                "2": {
+                    "name": "Sophie Dubois",
+                    "location": "Bruxelles, Belgique",
+                    "text": "En tant que résidente belge, j'avais besoin d'un permis UK en urgence. Express Driving Licence a tout géré de manière très professionnelle. Je recommande vivement !",
+                    "rating": 5
+                },
+                "3": {
+                    "name": "Marco Esposito",
+                    "location": "Milan, Italie",
+                    "text": "Rapide, fiable et transparent. L'équipe m'a tenu informé à chaque étape. Mon permis est arrivé en parfait état. 5 étoiles !",
+                    "rating": 5
+                }
+            }
+        },
+        "faq": {
+            "title": "Questions Fréquentes",
+            "subtitle": "Tout ce que vous devez savoir sur notre service",
+            "items": {
+                "1": {
+                    "q": "Le permis de conduire est-il juridiquement valide ?",
+                    "a": "Oui. Chaque permis délivré par notre service est officiellement traité et vérifié par la DVLA (Driver and Vehicle Licensing Agency), ce qui le rend 100 % juridiquement valide au Royaume-Uni et reconnu dans 28 pays européens."
+                },
+                "2": {
+                    "q": "Combien de temps dure le processus ?",
+                    "a": "Notre délai de traitement standard est de 24 à 48 heures pour la vérification des documents, suivi de 3 à 5 jours ouvrables pour le traitement officiel DVLA. La livraison à votre adresse prend 2 à 5 jours ouvrables supplémentaires selon votre localisation."
+                },
+                "3": {
+                    "q": "Quels documents dois-je fournir ?",
+                    "a": "Vous aurez besoin d'un passeport ou d'une carte d'identité valide, d'un justificatif de domicile récent (facture ou relevé bancaire), d'une photo d'identité et de votre relevé de conduite actuel si applicable."
+                },
+                "4": {
+                    "q": "Puis-je faire une demande si je vis en dehors du Royaume-Uni ?",
+                    "a": "Absolument. Notre service est conçu pour les résidents européens. Nous traitons les demandes des 28 pays que nous couvrons et livrons directement à votre adresse."
+                },
+                "5": {
+                    "q": "Que se passe-t-il si ma demande est refusée ?",
+                    "a": "Dans le rare cas d'un refus, nous vous contacterons immédiatement, vous expliquerons la raison et travaillerons avec vous pour résoudre les problèmes ou procéderons à un remboursement complet si nous ne pouvons pas donner suite."
+                },
+                "6": {
+                    "q": "Comment dois-je payer le service ?",
+                    "a": "Nous acceptons les paiements sécurisés par carte (Visa, Mastercard, Amex) avec vérification 3D Secure, ainsi que les virements bancaires. Le paiement n'est requis qu'après l'examen et l'approbation de votre dossier."
+                }
+            }
+        },
+        "cta": {
+            "title": "Prêt à Obtenir Votre Permis ?",
+            "subtitle": "Rejoignez plus de 50 000 conducteurs qui ont fait confiance à Express Driving Licence. Faites votre demande aujourd'hui et recevez votre permis en quelques jours.",
+            "button": "Commencer ma Demande"
+        },
+        "footer": {
+            "tagline": "Permis de conduire rapides, sécurisés et vérifiés DVLA dans toute l'Europe.",
+            "contact": "Contact",
+            "contactEmail": "support@expressdrivinglicence.com",
+            "links": "Liens Rapides",
+            "legal": "Mentions Légales",
+            "privacy": "Politique de Confidentialité",
+            "terms": "Conditions d'Utilisation",
+            "rights": "© {year} Express Driving Licence. Tous droits réservés."
+        }
+    },
+    "auth": {
+        "signInTitle": "Bon Retour",
+        "signInSubtitle": "Connectez-vous à votre compte Express Driving Licence",
+        "signUpTitle": "Créer votre Compte",
+        "signUpSubtitle": "Commencez votre demande de permis de conduire dès aujourd'hui"
+    },
+    "dashboard": {
+        "title": "Mon Espace",
+        "welcome": "Bon retour, {name}",
+        "myRequests": "Mes Demandes",
+        "newRequest": "Nouvelle Demande",
+        "noRequests": "Vous n'avez pas encore de demande.",
+        "noRequestsCta": "Commencer ma première demande",
+        "requestId": "Demande n°{id}",
+        "submittedOn": "Soumise le {date}",
+        "status": {
+            "pending": "En cours d'examen",
+            "approved": "Approuvée — Paiement Requis",
+            "rejected": "Demande Refusée",
+            "paid": "Paiement Confirmé"
+        },
+        "statusDesc": {
+            "pending": "Votre demande est en cours d'examen par notre équipe. Nous vous contacterons sous 24 à 48 heures.",
+            "approved": "Votre demande a été approuvée. Veuillez procéder au paiement pour continuer.",
+            "rejected": "Malheureusement votre demande n'a pas été approuvée.",
+            "paid": "Votre paiement a été confirmé. Votre permis est en cours de traitement."
+        },
+        "pay": "Procéder au Paiement",
+        "viewDetails": "Voir les Détails"
+    },
+    "apply": {
+        "title": "Demander votre Permis de Conduire",
+        "subtitle": "Remplissez le formulaire ci-dessous. Notre équipe examinera votre dossier sous 24 à 48 heures.",
+        "sections": {
+            "personal": "Informations Personnelles",
+            "contact": "Coordonnées",
+            "licence": "Informations sur le Permis",
+            "additional": "Informations Complémentaires"
+        },
+        "fields": {
+            "gender": "Genre",
+            "genderMale": "Homme",
+            "genderFemale": "Femme",
+            "firstName": "Prénom",
+            "lastName": "Nom de Famille",
+            "email": "Adresse E-mail",
+            "originCountry": "Pays d'Origine",
+            "currentCountry": "Pays de Résidence Actuel",
+            "city": "Ville",
+            "canDrive": "Possédez-vous actuellement un permis de conduire ?",
+            "canDriveYes": "Oui, je possède un permis",
+            "canDriveNo": "Non, je n'ai pas de permis",
+            "licenceCategory": "Catégorie de Permis Souhaitée",
+            "licenceCategoryPlaceholder": "ex. B (Voiture), A (Moto), C (Camion)...",
+            "phone": "Numéro de Téléphone",
+            "phonePlaceholder": "+33 6 00 00 00 00",
+            "hasWhatsapp": "Ce numéro est-il sur WhatsApp ?",
+            "allowWhatsapp": "Pouvons-nous vous contacter via WhatsApp ?",
+            "comments": "Commentaires Supplémentaires",
+            "commentsPlaceholder": "Toute information supplémentaire utile à votre dossier..."
+        },
+        "categories": {
+            "A": "A — Moto",
+            "A1": "A1 — Moto Légère",
+            "A2": "A2 — Moto Intermédiaire",
+            "B": "B — Voiture",
+            "B1": "B1 — Quadricycle Léger",
+            "BE": "BE — Voiture avec remorque",
+            "C": "C — Camion / Poids Lourd",
+            "C1": "C1 — Camion Moyen",
+            "CE": "CE — Camion avec remorque",
+            "D": "D — Bus / Autocar",
+            "D1": "D1 — Minibus",
+            "DE": "DE — Bus avec remorque"
+        },
+        "validation": {
+            "required": "Ce champ est obligatoire",
+            "invalidEmail": "Veuillez saisir une adresse e-mail valide",
+            "invalidPhone": "Veuillez saisir un numéro de téléphone valide",
+            "minLength": "Minimum {min} caractères requis"
+        },
+        "submit": "Soumettre ma Demande",
+        "submitting": "Envoi en cours...",
+        "success": {
+            "title": "Demande Soumise !",
+            "message": "Merci. Votre demande a bien été reçue et est actuellement en cours d'examen. Notre équipe vous contactera sous 24 à 48 heures."
+        }
+    }
+}

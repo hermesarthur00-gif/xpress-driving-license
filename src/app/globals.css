@@ -124,3 +124,58 @@
         @apply bg-background text-foreground;
     }
 }
+
+/* ─── XDL Landing Design Tokens ─────────────────────────── */
+@theme {
+    --color-xdl-cyan:   #00d9ff;
+    --color-xdl-violet: #7c3aed;
+    --color-xdl-dark:   #0a0e27;
+    --color-xdl-deeper: #0f1535;
+    --color-xdl-mid:    #16213e;
+    --color-xdl-card:   #1a1f3a;
+    --color-xdl-text:   #f0f6ff;
+}
+
+/* ─── XDL Animations ──────────────────────────────────────── */
+@keyframes xdl-float {
+    0%, 100% { transform: translateY(0); }
+    50%       { transform: translateY(-14px); }
+}
+@keyframes xdl-glow-pulse {
+    0%, 100% { opacity: 0.35; }
+    50%       { opacity: 0.65; }
+}
+@keyframes xdl-gradient-shift {
+    0%, 100% { background-position: 0% 50%; }
+    50%       { background-position: 100% 50%; }
+}
+
+.xdl-float        { animation: xdl-float 4s ease-in-out infinite; }
+.xdl-glow-pulse   { animation: xdl-glow-pulse 3s ease-in-out infinite; }
+.xdl-gradient-animated {
+    background-size: 200% 200%;
+    animation: xdl-gradient-shift 6s ease infinite;
+}
+
+/* ─── Flip Card ───────────────────────────────────────────── */
+.xdl-flip-card { perspective: 1200px; }
+
+.xdl-flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.65s ease;
+    transform-style: preserve-3d;
+}
+.xdl-flip-card:hover .xdl-flip-inner,
+.xdl-flip-inner[data-flipped="true"] {
+    transform: rotateY(180deg);
+}
+.xdl-flip-front,
+.xdl-flip-back {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+.xdl-flip-back { transform: rotateY(180deg); }

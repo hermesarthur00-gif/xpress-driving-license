@@ -1,0 +1,275 @@
+{
+    "metadata": {
+        "title": "Express Driving Licence — Carné de Conducir UK & Europeo Rápido",
+        "description": "Obtén tu carné de conducir verificado por la DVLA de forma rápida. Solicítalo online, nosotros nos encargamos del resto. Disponible en toda Europa."
+    },
+    "common": {
+        "getStarted": "Comenzar",
+        "signIn": "Iniciar Sesión",
+        "signUp": "Registrarse",
+        "signOut": "Cerrar Sesión",
+        "loading": "Cargando...",
+        "back": "Volver",
+        "next": "Siguiente",
+        "submit": "Enviar",
+        "cancel": "Cancelar",
+        "save": "Guardar",
+        "close": "Cerrar",
+        "confirm": "Confirmar",
+        "or": "o",
+        "yes": "Sí",
+        "no": "No",
+        "copy": "Copiar",
+        "copied": "¡Copiado!",
+        "learnMore": "Saber más",
+        "viewAll": "Ver todo",
+        "required": "Obligatorio"
+    },
+    "nav": {
+        "home": "Inicio",
+        "howItWorks": "Cómo Funciona",
+        "features": "Ventajas",
+        "testimonials": "Testimonios",
+        "faq": "Preguntas Frecuentes",
+        "apply": "Solicitar Ahora",
+        "dashboard": "Mi Panel",
+        "signIn": "Iniciar Sesión",
+        "signUp": "Comenzar"
+    },
+    "landing": {
+        "hero": {
+            "badge": "Verificado por la DVLA & Reconocido en toda Europa",
+            "title": "Tu Carné de Conducir,",
+            "titleHighlight": "En un Tiempo Récord.",
+            "subtitle": "Sin colas. Solicítalo online en minutos y recibe tu carné de conducir UK verificado por la DVLA directamente en tu domicilio — en cualquier lugar de Europa.",
+            "ctaPrimary": "Solicitar Ahora",
+            "ctaSecondary": "Ver Cómo Funciona",
+            "cardFront": "PERMISO DE CONDUCCIÓN",
+            "cardCountry": "Reino Unido de Gran Bretaña e Irlanda del Norte",
+            "cardHolder": "Tu Nombre Aquí",
+            "cardDob": "Fecha de Nacimiento",
+            "cardIssued": "Emitido el",
+            "cardExpiry": "Caducidad",
+            "cardCategories": "Categorías"
+        },
+        "howItWorks": {
+            "title": "Cómo Funciona",
+            "subtitle": "Cuatro sencillos pasos para obtener tu carné verificado",
+            "steps": {
+                "1": {
+                    "title": "Solicitud Online",
+                    "desc": "Rellena nuestro formulario digital seguro en menos de 5 minutos. Sin papeleo, sin desplazamientos."
+                },
+                "2": {
+                    "title": "Revisión de Documentos",
+                    "desc": "Nuestros expertos verifican tus documentos y elegibilidad en 24 a 48 horas."
+                },
+                "3": {
+                    "title": "Tramitación DVLA",
+                    "desc": "Presentamos tu solicitud directamente ante la DVLA y gestionamos toda la correspondencia oficial."
+                },
+                "4": {
+                    "title": "Recibe tu Carné",
+                    "desc": "Tu carné de conducir verificado se entrega en tu domicilio en cualquier lugar de Europa."
+                }
+            }
+        },
+        "features": {
+            "title": "¿Por Qué Elegir Express Driving Licence?",
+            "subtitle": "Todo lo que necesitas para una solicitud de carné sencilla y sin estrés",
+            "items": {
+                "fast": {
+                    "title": "Tramitación Ultrarrápida",
+                    "desc": "Solicitudes tramitadas en 24–48 horas. Sin esperar meses para tu carné."
+                },
+                "verified": {
+                    "title": "Verificado por la DVLA",
+                    "desc": "Cada carné es verificado oficialmente por la DVLA. 100% auténtico y legalmente válido."
+                },
+                "secure": {
+                    "title": "Seguridad Bancaria",
+                    "desc": "Tus datos personales están protegidos con cifrado AES-256 y estricto cumplimiento del RGPD."
+                },
+                "support": {
+                    "title": "Soporte 24/7",
+                    "desc": "Nuestro equipo multilingüe está disponible las 24 horas del día, los 7 días de la semana."
+                },
+                "digital": {
+                    "title": "Proceso 100% Digital",
+                    "desc": "Sube tus documentos digitalmente. Sin necesidad de visitas presenciales."
+                },
+                "global": {
+                    "title": "Cobertura Paneuropea",
+                    "desc": "Hacemos entregas en 28 países europeos. Estés donde estés, te hacemos llegar tu carné."
+                }
+            }
+        },
+        "stats": {
+            "licenses": "+50.000",
+            "licensesLabel": "Carnés Emitidos",
+            "success": "98%",
+            "successLabel": "Tasa de Éxito",
+            "rating": "4,9/5",
+            "ratingLabel": "Valoración de Clientes",
+            "countries": "28",
+            "countriesLabel": "Países Cubiertos"
+        },
+        "testimonials": {
+            "title": "Lo Que Dicen Nuestros Clientes",
+            "subtitle": "Miles de conductores satisfechos en toda Europa",
+            "items": {
+                "1": {
+                    "name": "James Mitchell",
+                    "location": "Londres, Reino Unido",
+                    "text": "Al principio era escéptico, pero el proceso fue increíblemente fluido. Recibí mi carné en menos de una semana. ¡Un servicio absolutamente brillante!",
+                    "rating": 5
+                },
+                "2": {
+                    "name": "Sophie Dubois",
+                    "location": "Bruselas, Bélgica",
+                    "text": "Como residente belga, necesitaba urgentemente un carné UK. Express Driving Licence lo gestionó todo de forma muy profesional. ¡Muy recomendable!",
+                    "rating": 5
+                },
+                "3": {
+                    "name": "Marco Esposito",
+                    "location": "Milán, Italia",
+                    "text": "Rápido, fiable y transparente. El equipo me mantuvo informado en cada paso. Mi carné llegó en perfecto estado. ¡5 estrellas!",
+                    "rating": 5
+                }
+            }
+        },
+        "faq": {
+            "title": "Preguntas Frecuentes",
+            "subtitle": "Todo lo que necesitas saber sobre nuestro servicio",
+            "items": {
+                "1": {
+                    "q": "¿El carné de conducir es legalmente válido?",
+                    "a": "Sí. Cada carné emitido a través de nuestro servicio es procesado y verificado oficialmente por la DVLA (Driver and Vehicle Licensing Agency), lo que lo hace 100% legalmente válido en el Reino Unido y reconocido en 28 países europeos."
+                },
+                "2": {
+                    "q": "¿Cuánto tiempo dura el proceso?",
+                    "a": "Nuestro tiempo de tramitación estándar es de 24 a 48 horas para la verificación de documentos, seguido de 3 a 5 días laborables para el procesamiento oficial de la DVLA. La entrega en tu domicilio tarda entre 2 y 5 días laborables adicionales según tu ubicación."
+                },
+                "3": {
+                    "q": "¿Qué documentos necesito proporcionar?",
+                    "a": "Necesitarás un pasaporte o DNI válido, un justificante de domicilio reciente (factura o extracto bancario), una fotografía tipo carné y tu historial de conducción actual si procede."
+                },
+                "4": {
+                    "q": "¿Puedo solicitar el carné si vivo fuera del Reino Unido?",
+                    "a": "Absolutamente. Nuestro servicio está diseñado para residentes europeos. Tramitamos solicitudes de los 28 países que cubrimos y entregamos directamente en tu domicilio."
+                },
+                "5": {
+                    "q": "¿Qué pasa si mi solicitud es denegada?",
+                    "a": "En el raro caso de una denegación, te contactaremos inmediatamente, te explicaremos el motivo y trabajaremos contigo para resolver los problemas o te haremos un reembolso completo si no podemos continuar."
+                },
+                "6": {
+                    "q": "¿Cómo pago el servicio?",
+                    "a": "Aceptamos pagos seguros con tarjeta (Visa, Mastercard, Amex) con verificación 3D Secure, así como transferencias bancarias. El pago solo se requiere después de que tu solicitud haya sido revisada y aprobada."
+                }
+            }
+        },
+        "cta": {
+            "title": "¿Listo para Obtener tu Carné?",
+            "subtitle": "Únete a más de 50.000 conductores que han confiado en Express Driving Licence. Solicítalo hoy y recibe tu carné en días, no en meses.",
+            "button": "Iniciar mi Solicitud"
+        },
+        "footer": {
+            "tagline": "Carnés de conducir rápidos, seguros y verificados por la DVLA en toda Europa.",
+            "contact": "Contacto",
+            "contactEmail": "support@expressdrivinglicence.com",
+            "links": "Enlaces Rápidos",
+            "legal": "Legal",
+            "privacy": "Política de Privacidad",
+            "terms": "Términos de Servicio",
+            "rights": "© {year} Express Driving Licence. Todos los derechos reservados."
+        }
+    },
+    "auth": {
+        "signInTitle": "Bienvenido de Nuevo",
+        "signInSubtitle": "Accede a tu cuenta de Express Driving Licence",
+        "signUpTitle": "Crear tu Cuenta",
+        "signUpSubtitle": "Empieza hoy tu solicitud de carné de conducir"
+    },
+    "dashboard": {
+        "title": "Mi Panel",
+        "welcome": "Bienvenido de nuevo, {name}",
+        "myRequests": "Mis Solicitudes",
+        "newRequest": "Nueva Solicitud",
+        "noRequests": "Aún no tienes ninguna solicitud.",
+        "noRequestsCta": "Iniciar mi primera solicitud",
+        "requestId": "Solicitud n.º{id}",
+        "submittedOn": "Enviada el {date}",
+        "status": {
+            "pending": "En Revisión",
+            "approved": "Aprobada — Pago Requerido",
+            "rejected": "Solicitud Denegada",
+            "paid": "Pago Confirmado"
+        },
+        "statusDesc": {
+            "pending": "Tu solicitud está siendo revisada por nuestro equipo. Te contactaremos en 24 a 48 horas.",
+            "approved": "Tu solicitud ha sido aprobada. Procede al pago para continuar.",
+            "rejected": "Lamentablemente tu solicitud no ha sido aprobada.",
+            "paid": "Tu pago ha sido confirmado. Tu carné está siendo tramitado."
+        },
+        "pay": "Proceder al Pago",
+        "viewDetails": "Ver Detalles"
+    },
+    "apply": {
+        "title": "Solicitar tu Carné de Conducir",
+        "subtitle": "Rellena el formulario a continuación. Nuestro equipo revisará tu solicitud en 24 a 48 horas.",
+        "sections": {
+            "personal": "Información Personal",
+            "contact": "Datos de Contacto",
+            "licence": "Información del Carné",
+            "additional": "Información Adicional"
+        },
+        "fields": {
+            "gender": "Género",
+            "genderMale": "Hombre",
+            "genderFemale": "Mujer",
+            "firstName": "Nombre",
+            "lastName": "Apellidos",
+            "email": "Dirección de Correo Electrónico",
+            "originCountry": "País de Origen",
+            "currentCountry": "País de Residencia Actual",
+            "city": "Ciudad",
+            "canDrive": "¿Tienes actualmente un carné de conducir?",
+            "canDriveYes": "Sí, tengo carné de conducir",
+            "canDriveNo": "No, no tengo carné de conducir",
+            "licenceCategory": "Categoría de Carné Requerida",
+            "licenceCategoryPlaceholder": "p. ej. B (Coche), A (Moto), C (Camión)...",
+            "phone": "Número de Teléfono",
+            "phonePlaceholder": "+34 600 000 000",
+            "hasWhatsapp": "¿Este número está en WhatsApp?",
+            "allowWhatsapp": "¿Podemos contactarte por WhatsApp?",
+            "comments": "Comentarios Adicionales",
+            "commentsPlaceholder": "Cualquier información adicional relevante para tu solicitud..."
+        },
+        "categories": {
+            "A": "A — Motocicleta",
+            "A1": "A1 — Motocicleta Ligera",
+            "A2": "A2 — Motocicleta Intermedia",
+            "B": "B — Turismo",
+            "B1": "B1 — Cuadriciclo Ligero",
+            "BE": "BE — Turismo con remolque",
+            "C": "C — Camión / Vehículo Pesado",
+            "C1": "C1 — Camión Medio",
+            "CE": "CE — Camión con remolque",
+            "D": "D — Autobús / Autocar",
+            "D1": "D1 — Minibús",
+            "DE": "DE — Autobús con remolque"
+        },
+        "validation": {
+            "required": "Este campo es obligatorio",
+            "invalidEmail": "Por favor, introduce una dirección de correo electrónico válida",
+            "invalidPhone": "Por favor, introduce un número de teléfono válido",
+            "minLength": "Se requieren mínimo {min} caracteres"
+        },
+        "submit": "Enviar mi Solicitud",
+        "submitting": "Enviando...",
+        "success": {
+            "title": "¡Solicitud Enviada!",
+            "message": "Gracias. Tu solicitud ha sido recibida y actualmente está en revisión. Nuestro equipo se pondrá en contacto contigo en 24 a 48 horas."
+        }
+    }
+}
