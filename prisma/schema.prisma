@@ -11,6 +11,7 @@ enum LicenseRequestStatus {
   UNDER_REVIEW
   APPROVED
   REJECTED
+  PAID
 }
 
 model LicenseRequest {

@@ -6,16 +6,19 @@ import { routing } from "@/i18n/routing";
 import prisma from "@/lib/prisma";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Plus, Zap, FileText, ArrowRight, Clock, CheckCircle2, XCircle, CreditCard } from "lucide-react";
+import { Plus, Zap, FileText, Clock, CheckCircle2, XCircle, CreditCard, BadgeCheck } from "lucide-react";
 
 type Props = { params: Promise<{ locale: string }> };
 
 const statusConfig = {
-    PENDING:     { icon: Clock,          color: "text-yellow-400", bg: "bg-yellow-400/10 border-yellow-400/30", key: "pending"   },
-    UNDER_REVIEW:{ icon: Clock,          color: "text-blue-400",   bg: "bg-blue-400/10 border-blue-400/30",     key: "pending"   },
-    APPROVED:    { icon: CheckCircle2,   color: "text-xdl-cyan",   bg: "bg-xdl-cyan/10 border-xdl-cyan/30",    key: "approved"  },
-    REJECTED:    { icon: XCircle,        color: "text-red-400",    bg: "bg-red-400/10 border-red-400/30",       key: "rejected"  },
+    PENDING:      { icon: Clock,        color: "text-yellow-400", bg: "bg-yellow-400/10 border-yellow-400/30", key: "pending"  },
+    UNDER_REVIEW: { icon: Clock,        color: "text-blue-400",   bg: "bg-blue-400/10 border-blue-400/30",     key: "pending"  },
+    APPROVED:     { icon: CheckCircle2, color: "text-xdl-cyan",   bg: "bg-xdl-cyan/10 border-xdl-cyan/30",    key: "approved" },
+    REJECTED:     { icon: XCircle,      color: "text-red-400",    bg: "bg-red-400/10 border-red-400/30",       key: "rejected" },
+    PAID:         { icon: BadgeCheck,   color: "text-green-400",  bg: "bg-green-400/10 border-green-400/30",   key: "paid"     },
 } as const;
+
+type StatusKey = keyof typeof statusConfig;
 
 export default async function DashboardPage({ params }: Props) {
     const { locale } = await params;
@@ -72,10 +75,9 @@ export default async function DashboardPage({ params }: Props) {
                     </div>
                 ) : (
                     <div className="space-y-4">
-                        {requests.map((req) => {
-                            const cfg   = statusConfig[req.status] ?? statusConfig.PENDING;
-                            const Icon  = cfg.icon;
-                            const isPaid = req.status === "APPROVED" && req.paymentPage;
+                        {requests.map((req: { id: string; category: string; status: StatusKey; createdAt: Date; paymentPage: { id: string } | null }) => {
+                            const cfg  = statusConfig[req.status] ?? statusConfig.PENDING;
+                            const Icon = cfg.icon;
 
                             return (
                                 <div

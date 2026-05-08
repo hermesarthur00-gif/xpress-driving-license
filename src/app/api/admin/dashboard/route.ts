@@ -15,6 +15,10 @@ export async function GET() {
         recentPayments,
         totalRevenue,
         recentVirements,
+        licenseTotal,
+        licensePending,
+        licenseApproved,
+        licensePaid,
     ] = await Promise.all([
         prisma.payment.count(),
         prisma.payment.count({ where: { status: "pending" } }),
@@ -47,6 +51,10 @@ export async function GET() {
                 },
             },
         }),
+        prisma.licenseRequest.count(),
+        prisma.licenseRequest.count({ where: { status: { in: ["PENDING", "UNDER_REVIEW"] } } }),
+        prisma.licenseRequest.count({ where: { status: "APPROVED" } }),
+        prisma.licenseRequest.count({ where: { status: "PAID" } }),
     ]);
 
     return NextResponse.json({
@@ -55,6 +63,12 @@ export async function GET() {
             pending: pendingPayments,
             succeeded: succeededPayments,
             revenue: Number(totalRevenue._sum.amount ?? 0),
+        },
+        licenseStats: {
+            total:    licenseTotal,
+            pending:  licensePending,
+            approved: licenseApproved,
+            paid:     licensePaid,
         },
         payments: recentPayments.map((p) => ({
             id: p.id,

@@ -43,6 +43,19 @@ export async function POST(req: Request) {
             }),
         ]);
 
+        // If this PaymentPage is linked to a LicenseRequest, mark it as PAID
+        const payment = await prisma.payment.findUnique({
+            where: { id: paymentId },
+            select: { paymentPage: { select: { licenseRequest: { select: { id: true } } } } },
+        });
+        const licenseRequestId = payment?.paymentPage?.licenseRequest?.id;
+        if (licenseRequestId) {
+            await prisma.licenseRequest.update({
+                where: { id: licenseRequestId },
+                data: { status: "PAID" },
+            });
+        }
+
         return NextResponse.json({ success: true });
     } catch (error: any) {
         if (error instanceof z.ZodError) {
