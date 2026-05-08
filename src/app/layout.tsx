@@ -17,17 +17,25 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-    title: "Mollie - Paiement en ligne",
-    description: "Des paiements simples et rapide en ligne",
+    title: {
+        default: "Express Driving Licence",
+        template: "%s · Express Driving Licence",
+    },
+    description: "Apply for your driving licence online — fast, secure, and recognised across Europe. Processed in 24 hours.",
+    keywords: ["driving licence", "permis de conduire", "DVLA", "driving license application", "express licence"],
+    authors: [{ name: "Express Driving Licence" }],
+    metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000"),
     openGraph: {
-        title: "Mollie - Paiement en ligne",
-        description: "Des paiements simples et rapide en ligne",
+        type: "website",
+        siteName: "Express Driving Licence",
+        title: "Express Driving Licence — Apply Online in Minutes",
+        description: "Apply for your driving licence online — fast, secure, and recognised across Europe. Processed in 24 hours.",
         images: ["/og-img.jpeg"],
     },
     twitter: {
         card: "summary_large_image",
-        title: "Mollie - Paiement en ligne",
-        description: "Des paiements simples et rapide en ligne",
+        title: "Express Driving Licence — Apply Online in Minutes",
+        description: "Apply for your driving licence online — fast, secure, and recognised across Europe. Processed in 24 hours.",
         images: ["/og-img.jpeg"],
     },
 };

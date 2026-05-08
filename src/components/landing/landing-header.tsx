@@ -8,7 +8,6 @@ import { SignedIn, SignedOut, UserButton } from "@clerk/nextjs";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu, Zap } from "lucide-react";
-import LocaleSwitcher from "./locale-switcher";
 
 export default function LandingHeader() {
     const t = useTranslations();
@@ -53,8 +52,6 @@ export default function LandingHeader() {
 
                 {/* Right actions */}
                 <div className="flex items-center gap-2 shrink-0">
-                    <LocaleSwitcher />
-
                     <SignedOut>
                         <NextLink href="/sign-in">
                             <Button
