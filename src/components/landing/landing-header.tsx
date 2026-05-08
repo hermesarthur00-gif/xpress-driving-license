@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import NextLink from "next/link";
 import { SignedIn, SignedOut, UserButton } from "@clerk/nextjs";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
@@ -53,7 +52,7 @@ export default function LandingHeader() {
                 {/* Right actions */}
                 <div className="flex items-center gap-2 shrink-0">
                     <SignedOut>
-                        <NextLink href="/sign-in">
+                        <Link href="/sign-in">
                             <Button
                                 variant="ghost"
                                 size="sm"
@@ -61,15 +60,15 @@ export default function LandingHeader() {
                             >
                                 {t("common.signIn")}
                             </Button>
-                        </NextLink>
-                        <NextLink href="/sign-up">
+                        </Link>
+                        <Link href="/sign-up">
                             <Button
                                 size="sm"
                                 className="bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-semibold hover:opacity-90 transition-opacity"
                             >
                                 {t("nav.apply")}
                             </Button>
-                        </NextLink>
+                        </Link>
                     </SignedOut>
 
                     <SignedIn>
@@ -120,16 +119,16 @@ export default function LandingHeader() {
                                 </nav>
                                 <div className="flex flex-col gap-2 pt-2 border-t border-xdl-cyan/10">
                                     <SignedOut>
-                                        <NextLink href="/sign-in" onClick={() => setOpen(false)}>
+                                        <Link href="/sign-in" onClick={() => setOpen(false)}>
                                             <Button variant="ghost" className="w-full justify-start text-xdl-text/70">
                                                 {t("common.signIn")}
                                             </Button>
-                                        </NextLink>
-                                        <NextLink href="/sign-up" onClick={() => setOpen(false)}>
+                                        </Link>
+                                        <Link href="/sign-up" onClick={() => setOpen(false)}>
                                             <Button className="w-full bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-semibold">
                                                 {t("nav.apply")}
                                             </Button>
-                                        </NextLink>
+                                        </Link>
                                     </SignedOut>
                                     <SignedIn>
                                         <Link href="/dashboard" onClick={() => setOpen(false)}>
