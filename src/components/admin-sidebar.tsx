@@ -12,6 +12,7 @@ import {
     ChevronRight,
     Menu,
     Building2,
+    FileText,
 } from "lucide-react";
 import { UserButton } from "@clerk/nextjs";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
@@ -28,6 +29,11 @@ const navItems = [
         label: "Pages de paiement",
         href: "/admin/payment-pages",
         icon: Link2,
+    },
+    {
+        label: "Licence Requests",
+        href: "/admin/license-requests",
+        icon: FileText,
     },
     {
         label: "Virement bancaire",
@@ -58,13 +64,13 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
         <div className="flex h-full flex-col">
             {/* Logo */}
             <div className="flex h-16 items-center gap-2 border-b border-zinc-200 dark:border-zinc-800 px-6 shrink-0">
-                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-black dark:bg-white">
-                    <span className="text-sm font-bold text-white dark:text-black">
-                        M
+                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-xdl-deeper">
+                    <span className="text-sm font-bold text-xdl-cyan">
+                        XDL
                     </span>
                 </div>
                 <span className="font-semibold text-lg tracking-tight">
-                    Mollie Pay
+                    Express DL
                 </span>
             </div>
 
