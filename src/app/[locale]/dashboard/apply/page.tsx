@@ -2,7 +2,6 @@
 
 import { useState, useRef } from "react";
 import { useTranslations, useLocale } from "next-intl";
-import { useRouter } from "@/i18n/navigation";
 import { useAuth } from "@clerk/nextjs";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -48,10 +47,14 @@ const STEPS = [
 
 function FileUpload({
     label,
+    uploadedLabel,
+    sizeHint,
     onUploaded,
     disabled,
 }: {
     label: string;
+    uploadedLabel: string;
+    sizeHint: string;
     onUploaded: (url: string) => void;
     disabled?: boolean;
 }) {
@@ -104,9 +107,9 @@ function FileUpload({
                 <Upload className="w-6 h-6 text-xdl-text/30 mx-auto" />
             )}
             <p className={cn("text-xs mt-2", uploaded ? "text-xdl-cyan" : "text-xdl-text/40")}>
-                {uploaded ? "Uploaded ✓" : label}
+                {uploaded ? uploadedLabel : label}
             </p>
-            <p className="text-[10px] text-xdl-text/25 mt-1">JPG · PNG · PDF · max 5 MB</p>
+            <p className="text-[10px] text-xdl-text/25 mt-1">{sizeHint}</p>
         </button>
     );
 }
@@ -114,7 +117,6 @@ function FileUpload({
 export default function ApplyPage() {
     const t      = useTranslations("apply");
     const locale = useLocale();
-    const router = useRouter();
     const { userId } = useAuth();
 
     const [step, setStep]         = useState(1);
@@ -162,7 +164,7 @@ export default function ApplyPage() {
                     </div>
                     <Link href="/dashboard">
                         <Button className="bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-bold hover:opacity-90">
-                            Back to Dashboard
+                            {t("nav.backToDashboard")}
                         </Button>
                     </Link>
                 </div>
@@ -227,10 +229,10 @@ export default function ApplyPage() {
                                         <Input {...register("lastName")} className={inputCn} />
                                     </Field>
                                 </div>
-                                <Field label="Date of Birth" error={errors.dateOfBirth?.message}>
+                                <Field label={t("fields.dateOfBirth")} error={errors.dateOfBirth?.message}>
                                     <Input type="date" {...register("dateOfBirth")} className={inputCn} />
                                 </Field>
-                                <Field label="Nationality" error={errors.nationality?.message}>
+                                <Field label={t("fields.nationality")} error={errors.nationality?.message}>
                                     <Input {...register("nationality")} className={inputCn} />
                                 </Field>
                                 <Field label={t("fields.email")} error={errors.email?.message}>
@@ -246,14 +248,14 @@ export default function ApplyPage() {
                                 <Field label={t("fields.phone")} error={errors.phone?.message}>
                                     <Input type="tel" placeholder={t("fields.phonePlaceholder")} {...register("phone")} className={inputCn} />
                                 </Field>
-                                <Field label="Address" error={errors.address?.message}>
+                                <Field label={t("fields.address")} error={errors.address?.message}>
                                     <Input {...register("address")} className={inputCn} />
                                 </Field>
                                 <div className="grid grid-cols-2 gap-4">
                                     <Field label={t("fields.city")} error={errors.city?.message}>
                                         <Input {...register("city")} className={inputCn} />
                                     </Field>
-                                    <Field label="Postal code" error={errors.postalCode?.message}>
+                                    <Field label={t("fields.postalCode")} error={errors.postalCode?.message}>
                                         <Input {...register("postalCode")} className={inputCn} />
                                     </Field>
                                 </div>
@@ -302,7 +304,7 @@ export default function ApplyPage() {
                                 </Field>
                                 {hasPrevious && (
                                     <Field label={t("fields.originCountry")} error={errors.previousLicenseCountry?.message}>
-                                        <Input {...register("previousLicenseCountry")} placeholder="Country where licence was issued" className={inputCn} />
+                                        <Input {...register("previousLicenseCountry")} placeholder={t("fields.previousLicensePlaceholder")} className={inputCn} />
                                     </Field>
                                 )}
                             </div>
@@ -311,31 +313,41 @@ export default function ApplyPage() {
                         {/* Step 4 — Documents */}
                         {step === 4 && (
                             <div className="space-y-5">
-                                <h2 className="text-lg font-semibold text-xdl-text">{t("sections.additional")}</h2>
-                                <p className="text-sm text-xdl-text/45">
-                                    Please upload the following documents. Accepted formats: JPG, PNG, PDF (max 5 MB each).
-                                </p>
+                                <h2 className="text-lg font-semibold text-xdl-text">{t("sections.documents")}</h2>
+                                <p className="text-sm text-xdl-text/45">{t("fields.documentsIntro")}</p>
                                 <div className="grid gap-4">
                                     <div className="space-y-1.5">
-                                        <Label className="text-xdl-text/70 text-sm">Proof of Identity <span className="text-xdl-text/30">(passport / ID card)</span></Label>
+                                        <Label className="text-xdl-text/70 text-sm">
+                                            {t("fields.proofOfIdentity")} <span className="text-xdl-text/30">({t("fields.proofOfIdentityHint")})</span>
+                                        </Label>
                                         <FileUpload
-                                            label="Click to upload your ID document"
+                                            label={t("fields.uploadClick")}
+                                            uploadedLabel={t("fields.uploaded")}
+                                            sizeHint={t("fields.uploadHint")}
                                             onUploaded={(url) => setValue("proofOfIdentityUrl", url)}
                                         />
                                         {errors.proofOfIdentityUrl && <p className="text-red-400 text-xs">{errors.proofOfIdentityUrl.message}</p>}
                                     </div>
                                     <div className="space-y-1.5">
-                                        <Label className="text-xdl-text/70 text-sm">Proof of Address <span className="text-xdl-text/30">(utility bill / bank statement)</span></Label>
+                                        <Label className="text-xdl-text/70 text-sm">
+                                            {t("fields.proofOfAddress")} <span className="text-xdl-text/30">({t("fields.proofOfAddressHint")})</span>
+                                        </Label>
                                         <FileUpload
-                                            label="Click to upload your address proof"
+                                            label={t("fields.uploadClick")}
+                                            uploadedLabel={t("fields.uploaded")}
+                                            sizeHint={t("fields.uploadHint")}
                                             onUploaded={(url) => setValue("proofOfAddressUrl", url)}
                                         />
                                         {errors.proofOfAddressUrl && <p className="text-red-400 text-xs">{errors.proofOfAddressUrl.message}</p>}
                                     </div>
                                     <div className="space-y-1.5">
-                                        <Label className="text-xdl-text/70 text-sm">Passport Photo <span className="text-xdl-text/30">(white background)</span></Label>
+                                        <Label className="text-xdl-text/70 text-sm">
+                                            {t("fields.photo")} <span className="text-xdl-text/30">({t("fields.photoHint")})</span>
+                                        </Label>
                                         <FileUpload
-                                            label="Click to upload your photo"
+                                            label={t("fields.uploadClick")}
+                                            uploadedLabel={t("fields.uploaded")}
+                                            sizeHint={t("fields.uploadHint")}
                                             onUploaded={(url) => setValue("photoUrl", url)}
                                         />
                                         {errors.photoUrl && <p className="text-red-400 text-xs">{errors.photoUrl.message}</p>}
@@ -352,7 +364,7 @@ export default function ApplyPage() {
                                 className="border-xdl-cyan/30 text-xdl-text/70 hover:border-xdl-cyan/60 hover:bg-xdl-cyan/5"
                             >
                                 <ArrowLeft className="w-4 h-4 mr-2" />
-                                Back
+                                {t("nav.back")}
                             </Button>
                         )}
                         <div className="flex-1" />
@@ -360,7 +372,7 @@ export default function ApplyPage() {
                             <Button type="button" onClick={nextStep}
                                 className="bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-bold hover:opacity-90"
                             >
-                                Next
+                                {t("nav.next")}
                                 <ArrowRight className="w-4 h-4 ml-2" />
                             </Button>
                         ) : (

@@ -1,291 +1,312 @@
-{
-    "metadata": {
-        "title": "Express Driving Licence — Schneller UK- & Europäischer Führerschein",
-        "description": "Erhalten Sie Ihren DVLA-verifizierten Führerschein schneller als je zuvor. Beantragen Sie online, wir erledigen den Rest. In ganz Europa verfügbar."
-    },
-    "common": {
-        "getStarted": "Loslegen",
-        "signIn": "Anmelden",
-        "signUp": "Registrieren",
-        "signOut": "Abmelden",
-        "loading": "Wird geladen...",
-        "back": "Zurück",
-        "next": "Weiter",
-        "submit": "Absenden",
-        "cancel": "Abbrechen",
-        "save": "Speichern",
-        "close": "Schließen",
-        "confirm": "Bestätigen",
-        "or": "oder",
-        "yes": "Ja",
-        "no": "Nein",
-        "copy": "Kopieren",
-        "copied": "Kopiert!",
-        "learnMore": "Mehr erfahren",
-        "viewAll": "Alle anzeigen",
-        "required": "Pflichtfeld"
-    },
-    "nav": {
-        "home": "Startseite",
-        "howItWorks": "So funktioniert's",
-        "features": "Vorteile",
-        "testimonials": "Kundenstimmen",
-        "faq": "FAQ",
-        "apply": "Jetzt Beantragen",
-        "dashboard": "Mein Bereich",
-        "signIn": "Anmelden",
-        "signUp": "Loslegen"
-    },
-    "landing": {
-        "hero": {
-            "badge": "DVLA-Verifiziert & In ganz Europa anerkannt",
-            "title": "Ihr Führerschein,",
-            "titleHighlight": "Schnell & Unkompliziert.",
-            "subtitle": "Keine langen Wartezeiten. Beantragen Sie online in Minuten und erhalten Sie Ihren DVLA-verifizierten UK-Führerschein direkt an Ihre Adresse — überall in Europa.",
-            "ctaPrimary": "Jetzt Beantragen",
-            "ctaSecondary": "So funktioniert's",
-            "cardFront": "FÜHRERSCHEIN",
-            "cardCountry": "Vereinigtes Königreich Großbritannien und Nordirland",
-            "cardHolder": "Ihr Name Hier",
-            "cardDob": "Geburtsdatum",
-            "cardIssued": "Ausgestellt am",
-            "cardExpiry": "Ablaufdatum",
-            "cardCategories": "Klassen"
-        },
-        "howItWorks": {
-            "title": "So Funktioniert's",
-            "subtitle": "Vier einfache Schritte zu Ihrem verifizierten Führerschein",
-            "steps": {
-                "1": {
-                    "title": "Online Beantragen",
-                    "desc": "Füllen Sie unser sicheres digitales Formular in weniger als 5 Minuten aus. Kein Papierkram, kein Behördengang."
+﻿{
+    "metadata":  {
+                     "title":  "Express Driving Licence — Schneller UK- \u0026 Europäischer Führerschein",
+                     "description":  "Erhalten Sie Ihren DVLA-verifizierten Führerschein schneller als je zuvor. Beantragen Sie online, wir erledigen den Rest. In ganz Europa verfügbar."
+                 },
+    "common":  {
+                   "getStarted":  "Loslegen",
+                   "signIn":  "Anmelden",
+                   "signUp":  "Registrieren",
+                   "signOut":  "Abmelden",
+                   "loading":  "Wird geladen...",
+                   "back":  "Zurück",
+                   "next":  "Weiter",
+                   "submit":  "Absenden",
+                   "cancel":  "Abbrechen",
+                   "save":  "Speichern",
+                   "close":  "Schließen",
+                   "confirm":  "Bestätigen",
+                   "or":  "oder",
+                   "yes":  "Ja",
+                   "no":  "Nein",
+                   "copy":  "Kopieren",
+                   "copied":  "Kopiert!",
+                   "learnMore":  "Mehr erfahren",
+                   "viewAll":  "Alle anzeigen",
+                   "required":  "Pflichtfeld"
+               },
+    "nav":  {
+                "home":  "Startseite",
+                "howItWorks":  "So funktioniert\u0027s",
+                "features":  "Vorteile",
+                "testimonials":  "Kundenstimmen",
+                "faq":  "FAQ",
+                "apply":  "Jetzt Beantragen",
+                "dashboard":  "Mein Bereich",
+                "signIn":  "Anmelden",
+                "signUp":  "Loslegen"
+            },
+    "landing":  {
+                    "hero":  {
+                                 "badge":  "DVLA-Verifiziert \u0026 In ganz Europa anerkannt",
+                                 "title":  "Ihr Führerschein,",
+                                 "titleHighlight":  "Schnell \u0026 Unkompliziert.",
+                                 "subtitle":  "Keine langen Wartezeiten. Beantragen Sie online in Minuten und erhalten Sie Ihren DVLA-verifizierten UK-Führerschein direkt an Ihre Adresse — überall in Europa.",
+                                 "ctaPrimary":  "Jetzt Beantragen",
+                                 "ctaSecondary":  "So funktioniert\u0027s",
+                                 "cardFront":  "FÜHRERSCHEIN",
+                                 "cardCountry":  "Vereinigtes Königreich Großbritannien und Nordirland",
+                                 "cardHolder":  "Ihr Name Hier",
+                                 "cardDob":  "Geburtsdatum",
+                                 "cardIssued":  "Ausgestellt am",
+                                 "cardExpiry":  "Ablaufdatum",
+                                 "cardCategories":  "Klassen"
+                             },
+                    "howItWorks":  {
+                                       "title":  "So Funktioniert\u0027s",
+                                       "subtitle":  "Vier einfache Schritte zu Ihrem verifizierten Führerschein",
+                                       "steps":  {
+                                                     "1":  {
+                                                               "title":  "Online Beantragen",
+                                                               "desc":  "Füllen Sie unser sicheres digitales Formular in weniger als 5 Minuten aus. Kein Papierkram, kein Behördengang."
+                                                           },
+                                                     "2":  {
+                                                               "title":  "Dokumentenprüfung",
+                                                               "desc":  "Unsere Experten prüfen Ihre Dokumente und Ihre Eignung innerhalb von 24–48 Stunden."
+                                                           },
+                                                     "3":  {
+                                                               "title":  "DVLA-Bearbeitung",
+                                                               "desc":  "Wir reichen Ihren Antrag direkt bei der DVLA ein und kümmern uns um die gesamte offizielle Korrespondenz."
+                                                           },
+                                                     "4":  {
+                                                               "title":  "Führerschein Erhalten",
+                                                               "desc":  "Ihr verifizierter Führerschein wird an Ihre Adresse geliefert, überall in Europa."
+                                                           }
+                                                 }
+                                   },
+                    "features":  {
+                                     "title":  "Warum Express Driving Licence Wählen?",
+                                     "subtitle":  "Alles, was Sie für eine reibungslose Führerscheinbeantragung benötigen",
+                                     "items":  {
+                                                   "fast":  {
+                                                                "title":  "Blitzschnelle Bearbeitung",
+                                                                "desc":  "Anträge werden innerhalb von 24–48 Stunden bearbeitet. Keine monatelangen Wartezeiten mehr."
+                                                            },
+                                                   "verified":  {
+                                                                    "title":  "DVLA-Verifiziert",
+                                                                    "desc":  "Jeder Führerschein wird von der DVLA offiziell verifiziert. 100% authentisch und rechtsgültig."
+                                                                },
+                                                   "secure":  {
+                                                                  "title":  "Banksicherheit",
+                                                                  "desc":  "Ihre persönlichen Daten werden mit AES-256-Verschlüsselung und strikter DSGVO-Konformität geschützt."
+                                                              },
+                                                   "support":  {
+                                                                   "title":  "24/7 Kundensupport",
+                                                                   "desc":  "Unser mehrsprachiges Support-Team steht Ihnen rund um die Uhr zur Verfügung."
+                                                               },
+                                                   "digital":  {
+                                                                   "title":  "Vollständig Digital",
+                                                                   "desc":  "Laden Sie Ihre Dokumente digital hoch. Kein physischer Behördenbesuch erforderlich."
+                                                               },
+                                                   "global":  {
+                                                                  "title":  "Paneuropäische Abdeckung",
+                                                                  "desc":  "Wir liefern in 28 europäische Länder. Egal wo Sie sind, wir bringen Ihnen Ihren Führerschein."
+                                                              }
+                                               }
+                                 },
+                    "stats":  {
+                                  "licenses":  "50.000+",
+                                  "licensesLabel":  "Ausgestellte Führerscheine",
+                                  "success":  "98%",
+                                  "successLabel":  "Erfolgsquote",
+                                  "rating":  "4,9/5",
+                                  "ratingLabel":  "Kundenbewertung",
+                                  "countries":  "28",
+                                  "countriesLabel":  "Abgedeckte Länder"
+                              },
+                    "testimonials":  {
+                                         "title":  "Was Unsere Kunden Sagen",
+                                         "subtitle":  "Tausende zufriedene Fahrer in ganz Europa",
+                                         "items":  {
+                                                       "1":  {
+                                                                 "name":  "James Mitchell",
+                                                                 "location":  "London, Vereinigtes Königreich",
+                                                                 "text":  "Ich war anfangs skeptisch, aber der Prozess verlief unglaublich reibungslos. Ich habe meinen Führerschein in weniger als einer Woche erhalten. Absolut toller Service!",
+                                                                 "rating":  5
+                                                             },
+                                                       "2":  {
+                                                                 "name":  "Sophie Dubois",
+                                                                 "location":  "Brüssel, Belgien",
+                                                                 "text":  "Als belgische Einwohnerin brauchte ich dringend einen UK-Führerschein. Express Driving Licence hat alles professionell abgewickelt. Sehr empfehlenswert!",
+                                                                 "rating":  5
+                                                             },
+                                                       "3":  {
+                                                                 "name":  "Marco Esposito",
+                                                                 "location":  "Mailand, Italien",
+                                                                 "text":  "Schnell, zuverlässig und transparent. Das Team hat mich bei jedem Schritt auf dem Laufenden gehalten. Mein Führerschein kam in einwandfreiem Zustand an. 5 Sterne!",
+                                                                 "rating":  5
+                                                             }
+                                                   }
+                                     },
+                    "faq":  {
+                                "title":  "Häufig Gestellte Fragen",
+                                "subtitle":  "Alles, was Sie über unseren Service wissen müssen",
+                                "items":  {
+                                              "1":  {
+                                                        "q":  "Ist der Führerschein rechtsgültig?",
+                                                        "a":  "Ja. Jeder über unseren Service ausgestellte Führerschein wird offiziell von der DVLA (Driver and Vehicle Licensing Agency) bearbeitet und verifiziert, was ihn im Vereinigten Königreich 100% rechtsgültig und in 28 europäischen Ländern anerkannt macht."
+                                                    },
+                                              "2":  {
+                                                        "q":  "Wie lange dauert der Prozess?",
+                                                        "a":  "Unsere Standardbearbeitungszeit beträgt 24–48 Stunden für die Dokumentenprüfung, gefolgt von 3–5 Werktagen für die offizielle DVLA-Bearbeitung. Die Lieferung an Ihre Adresse dauert je nach Standort weitere 2–5 Werktage."
+                                                    },
+                                              "3":  {
+                                                        "q":  "Welche Dokumente muss ich vorlegen?",
+                                                        "a":  "Sie benötigen einen gültigen Reisepass oder Personalausweis, einen aktuellen Wohnsitznachweis (Rechnung oder Kontoauszug), ein Passfoto und Ihren aktuellen Führerscheinauszug, falls vorhanden."
+                                                    },
+                                              "4":  {
+                                                        "q":  "Kann ich einen Antrag stellen, wenn ich außerhalb des Vereinigten Königreichs lebe?",
+                                                        "a":  "Absolut. Unser Service ist für europäische Einwohner konzipiert. Wir bearbeiten Anträge aus allen 28 Ländern, die wir abdecken, und liefern direkt an Ihre Adresse."
+                                                    },
+                                              "5":  {
+                                                        "q":  "Was passiert, wenn mein Antrag abgelehnt wird?",
+                                                        "a":  "Im seltenen Fall einer Ablehnung kontaktieren wir Sie umgehend, erklären den Grund und arbeiten mit Ihnen zusammen, um Probleme zu lösen, oder erstatten den vollen Betrag zurück, wenn wir nicht fortfahren können."
+                                                    },
+                                              "6":  {
+                                                        "q":  "Wie bezahle ich den Service?",
+                                                        "a":  "Wir akzeptieren sichere Kartenzahlungen (Visa, Mastercard, Amex) mit 3D-Secure-Verifizierung sowie Banküberweisungen. Die Zahlung ist erst erforderlich, nachdem Ihr Antrag geprüft und genehmigt wurde."
+                                                    }
+                                          }
+                            },
+                    "cta":  {
+                                "title":  "Bereit, Ihren Führerschein zu Erhalten?",
+                                "subtitle":  "Schließen Sie sich über 50.000 Fahrern an, die Express Driving Licence vertraut haben. Beantragen Sie noch heute und erhalten Sie Ihren Führerschein in Tagen, nicht Monaten.",
+                                "button":  "Meinen Antrag Starten"
+                            },
+                    "footer":  {
+                                   "tagline":  "Schnelle, sichere und DVLA-verifizierte Führerscheine in ganz Europa.",
+                                   "contact":  "Kontakt",
+                                   "contactEmail":  "support@expressdrivinglicence.com",
+                                   "links":  "Schnelllinks",
+                                   "legal":  "Rechtliches",
+                                   "privacy":  "Datenschutzerklärung",
+                                   "terms":  "Nutzungsbedingungen",
+                                   "rights":  "© {year} Express Driving Licence. Alle Rechte vorbehalten."
+                               }
                 },
-                "2": {
-                    "title": "Dokumentenprüfung",
-                    "desc": "Unsere Experten prüfen Ihre Dokumente und Ihre Eignung innerhalb von 24–48 Stunden."
-                },
-                "3": {
-                    "title": "DVLA-Bearbeitung",
-                    "desc": "Wir reichen Ihren Antrag direkt bei der DVLA ein und kümmern uns um die gesamte offizielle Korrespondenz."
-                },
-                "4": {
-                    "title": "Führerschein Erhalten",
-                    "desc": "Ihr verifizierter Führerschein wird an Ihre Adresse geliefert, überall in Europa."
-                }
-            }
-        },
-        "features": {
-            "title": "Warum Express Driving Licence Wählen?",
-            "subtitle": "Alles, was Sie für eine reibungslose Führerscheinbeantragung benötigen",
-            "items": {
-                "fast": {
-                    "title": "Blitzschnelle Bearbeitung",
-                    "desc": "Anträge werden innerhalb von 24–48 Stunden bearbeitet. Keine monatelangen Wartezeiten mehr."
-                },
-                "verified": {
-                    "title": "DVLA-Verifiziert",
-                    "desc": "Jeder Führerschein wird von der DVLA offiziell verifiziert. 100% authentisch und rechtsgültig."
-                },
-                "secure": {
-                    "title": "Banksicherheit",
-                    "desc": "Ihre persönlichen Daten werden mit AES-256-Verschlüsselung und strikter DSGVO-Konformität geschützt."
-                },
-                "support": {
-                    "title": "24/7 Kundensupport",
-                    "desc": "Unser mehrsprachiges Support-Team steht Ihnen rund um die Uhr zur Verfügung."
-                },
-                "digital": {
-                    "title": "Vollständig Digital",
-                    "desc": "Laden Sie Ihre Dokumente digital hoch. Kein physischer Behördenbesuch erforderlich."
-                },
-                "global": {
-                    "title": "Paneuropäische Abdeckung",
-                    "desc": "Wir liefern in 28 europäische Länder. Egal wo Sie sind, wir bringen Ihnen Ihren Führerschein."
-                }
-            }
-        },
-        "stats": {
-            "licenses": "50.000+",
-            "licensesLabel": "Ausgestellte Führerscheine",
-            "success": "98%",
-            "successLabel": "Erfolgsquote",
-            "rating": "4,9/5",
-            "ratingLabel": "Kundenbewertung",
-            "countries": "28",
-            "countriesLabel": "Abgedeckte Länder"
-        },
-        "testimonials": {
-            "title": "Was Unsere Kunden Sagen",
-            "subtitle": "Tausende zufriedene Fahrer in ganz Europa",
-            "items": {
-                "1": {
-                    "name": "James Mitchell",
-                    "location": "London, Vereinigtes Königreich",
-                    "text": "Ich war anfangs skeptisch, aber der Prozess verlief unglaublich reibungslos. Ich habe meinen Führerschein in weniger als einer Woche erhalten. Absolut toller Service!",
-                    "rating": 5
-                },
-                "2": {
-                    "name": "Sophie Dubois",
-                    "location": "Brüssel, Belgien",
-                    "text": "Als belgische Einwohnerin brauchte ich dringend einen UK-Führerschein. Express Driving Licence hat alles professionell abgewickelt. Sehr empfehlenswert!",
-                    "rating": 5
-                },
-                "3": {
-                    "name": "Marco Esposito",
-                    "location": "Mailand, Italien",
-                    "text": "Schnell, zuverlässig und transparent. Das Team hat mich bei jedem Schritt auf dem Laufenden gehalten. Mein Führerschein kam in einwandfreiem Zustand an. 5 Sterne!",
-                    "rating": 5
-                }
-            }
-        },
-        "faq": {
-            "title": "Häufig Gestellte Fragen",
-            "subtitle": "Alles, was Sie über unseren Service wissen müssen",
-            "items": {
-                "1": {
-                    "q": "Ist der Führerschein rechtsgültig?",
-                    "a": "Ja. Jeder über unseren Service ausgestellte Führerschein wird offiziell von der DVLA (Driver and Vehicle Licensing Agency) bearbeitet und verifiziert, was ihn im Vereinigten Königreich 100% rechtsgültig und in 28 europäischen Ländern anerkannt macht."
-                },
-                "2": {
-                    "q": "Wie lange dauert der Prozess?",
-                    "a": "Unsere Standardbearbeitungszeit beträgt 24–48 Stunden für die Dokumentenprüfung, gefolgt von 3–5 Werktagen für die offizielle DVLA-Bearbeitung. Die Lieferung an Ihre Adresse dauert je nach Standort weitere 2–5 Werktage."
-                },
-                "3": {
-                    "q": "Welche Dokumente muss ich vorlegen?",
-                    "a": "Sie benötigen einen gültigen Reisepass oder Personalausweis, einen aktuellen Wohnsitznachweis (Rechnung oder Kontoauszug), ein Passfoto und Ihren aktuellen Führerscheinauszug, falls vorhanden."
-                },
-                "4": {
-                    "q": "Kann ich einen Antrag stellen, wenn ich außerhalb des Vereinigten Königreichs lebe?",
-                    "a": "Absolut. Unser Service ist für europäische Einwohner konzipiert. Wir bearbeiten Anträge aus allen 28 Ländern, die wir abdecken, und liefern direkt an Ihre Adresse."
-                },
-                "5": {
-                    "q": "Was passiert, wenn mein Antrag abgelehnt wird?",
-                    "a": "Im seltenen Fall einer Ablehnung kontaktieren wir Sie umgehend, erklären den Grund und arbeiten mit Ihnen zusammen, um Probleme zu lösen, oder erstatten den vollen Betrag zurück, wenn wir nicht fortfahren können."
-                },
-                "6": {
-                    "q": "Wie bezahle ich den Service?",
-                    "a": "Wir akzeptieren sichere Kartenzahlungen (Visa, Mastercard, Amex) mit 3D-Secure-Verifizierung sowie Banküberweisungen. Die Zahlung ist erst erforderlich, nachdem Ihr Antrag geprüft und genehmigt wurde."
-                }
-            }
-        },
-        "cta": {
-            "title": "Bereit, Ihren Führerschein zu Erhalten?",
-            "subtitle": "Schließen Sie sich über 50.000 Fahrern an, die Express Driving Licence vertraut haben. Beantragen Sie noch heute und erhalten Sie Ihren Führerschein in Tagen, nicht Monaten.",
-            "button": "Meinen Antrag Starten"
-        },
-        "footer": {
-            "tagline": "Schnelle, sichere und DVLA-verifizierte Führerscheine in ganz Europa.",
-            "contact": "Kontakt",
-            "contactEmail": "support@expressdrivinglicence.com",
-            "links": "Schnelllinks",
-            "legal": "Rechtliches",
-            "privacy": "Datenschutzerklärung",
-            "terms": "Nutzungsbedingungen",
-            "rights": "© {year} Express Driving Licence. Alle Rechte vorbehalten."
-        }
-    },
-    "auth": {
-        "signInTitle": "Willkommen Zurück",
-        "signInSubtitle": "Melden Sie sich bei Ihrem Express Driving Licence Konto an",
-        "signUpTitle": "Konto Erstellen",
-        "signUpSubtitle": "Starten Sie noch heute Ihren Führerscheinantrag",
-        "email": "E-Mail-Adresse",
-        "password": "Passwort",
-        "firstName": "Vorname",
-        "lastName": "Nachname",
-        "signInButton": "Anmelden",
-        "signUpButton": "Konto erstellen",
-        "noAccount": "Noch kein Konto?",
-        "alreadyHaveAccount": "Bereits ein Konto?",
-        "signUpLink": "Jetzt registrieren",
-        "signInLink": "Anmelden",
-        "verifyTitle": "E-Mail prüfen",
-        "verifySubtitle": "Wir haben einen 6-stelligen Code an {email} gesendet",
-        "verifyButton": "E-Mail bestätigen",
-        "verifyCode": "Bestätigungscode",
-        "resend": "Code erneut senden",
-        "backToSignIn": "Zurück zur Anmeldung"
-    },
-    "dashboard": {
-        "title": "Mein Bereich",
-        "welcome": "Willkommen zurück, {name}",
-        "myRequests": "Meine Anträge",
-        "newRequest": "Neuer Antrag",
-        "noRequests": "Sie haben noch keine Anträge.",
-        "noRequestsCta": "Meinen ersten Antrag starten",
-        "requestId": "Antrag Nr. {id}",
-        "submittedOn": "Eingereicht am {date}",
-        "status": {
-            "pending": "In Prüfung",
-            "approved": "Genehmigt — Zahlung Erforderlich",
-            "rejected": "Antrag Abgelehnt",
-            "paid": "Zahlung Bestätigt"
-        },
-        "statusDesc": {
-            "pending": "Ihr Antrag wird von unserem Team geprüft. Wir melden uns innerhalb von 24–48 Stunden.",
-            "approved": "Ihr Antrag wurde genehmigt. Bitte fahren Sie mit der Zahlung fort, um fortzufahren.",
-            "rejected": "Leider wurde Ihr Antrag nicht genehmigt.",
-            "paid": "Ihre Zahlung wurde bestätigt. Ihr Führerschein wird bearbeitet."
-        },
-        "pay": "Zur Zahlung",
-        "viewDetails": "Details Anzeigen"
-    },
-    "apply": {
-        "title": "Führerschein Beantragen",
-        "subtitle": "Füllen Sie das Formular unten aus. Unser Team prüft Ihren Antrag innerhalb von 24–48 Stunden.",
-        "sections": {
-            "personal": "Persönliche Angaben",
-            "contact": "Kontaktdaten",
-            "licence": "Führerscheininformationen",
-            "additional": "Zusätzliche Informationen"
-        },
-        "fields": {
-            "gender": "Geschlecht",
-            "genderMale": "Männlich",
-            "genderFemale": "Weiblich",
-            "firstName": "Vorname",
-            "lastName": "Nachname",
-            "email": "E-Mail-Adresse",
-            "originCountry": "Herkunftsland",
-            "currentCountry": "Aktuelles Wohnsitzland",
-            "city": "Stadt",
-            "canDrive": "Besitzen Sie derzeit einen Führerschein?",
-            "canDriveYes": "Ja, ich besitze einen Führerschein",
-            "canDriveNo": "Nein, ich besitze keinen Führerschein",
-            "licenceCategory": "Gewünschte Führerscheinklasse",
-            "licenceCategoryPlaceholder": "z.B. B (PKW), A (Motorrad), C (LKW)...",
-            "phone": "Telefonnummer",
-            "phonePlaceholder": "+49 30 00000000",
-            "hasWhatsapp": "Ist diese Nummer auf WhatsApp?",
-            "allowWhatsapp": "Dürfen wir Sie per WhatsApp kontaktieren?",
-            "comments": "Zusätzliche Kommentare",
-            "commentsPlaceholder": "Weitere relevante Informationen zu Ihrem Antrag..."
-        },
-        "categories": {
-            "A": "A — Motorrad",
-            "A1": "A1 — Leichtkraftrad",
-            "A2": "A2 — Mittelkraftrad",
-            "B": "B — PKW",
-            "B1": "B1 — Leichtes Vierrad",
-            "BE": "BE — PKW mit Anhänger",
-            "C": "C — LKW / Sattelzug",
-            "C1": "C1 — Mittlerer LKW",
-            "CE": "CE — LKW mit Anhänger",
-            "D": "D — Bus / Reisebus",
-            "D1": "D1 — Kleinbus",
-            "DE": "DE — Bus mit Anhänger"
-        },
-        "validation": {
-            "required": "Dieses Feld ist erforderlich",
-            "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
-            "invalidPhone": "Bitte geben Sie eine gültige Telefonnummer ein",
-            "minLength": "Mindestens {min} Zeichen erforderlich"
-        },
-        "submit": "Antrag Einreichen",
-        "submitting": "Wird eingereicht...",
-        "success": {
-            "title": "Antrag Eingereicht!",
-            "message": "Vielen Dank. Ihr Antrag wurde erhalten und wird derzeit geprüft. Unser Team wird sich innerhalb von 24–48 Stunden bei Ihnen melden."
-        }
-    }
+    "auth":  {
+                 "signInTitle":  "Willkommen Zurück",
+                 "signInSubtitle":  "Melden Sie sich bei Ihrem Express Driving Licence Konto an",
+                 "signUpTitle":  "Konto Erstellen",
+                 "signUpSubtitle":  "Starten Sie noch heute Ihren Führerscheinantrag",
+                 "email":  "E-Mail-Adresse",
+                 "password":  "Passwort",
+                 "firstName":  "Vorname",
+                 "lastName":  "Nachname",
+                 "signInButton":  "Anmelden",
+                 "signUpButton":  "Konto erstellen",
+                 "noAccount":  "Noch kein Konto?",
+                 "alreadyHaveAccount":  "Bereits ein Konto?",
+                 "signUpLink":  "Jetzt registrieren",
+                 "signInLink":  "Anmelden",
+                 "verifyTitle":  "E-Mail prüfen",
+                 "verifySubtitle":  "Wir haben einen 6-stelligen Code an {email} gesendet",
+                 "verifyButton":  "E-Mail bestätigen",
+                 "verifyCode":  "Bestätigungscode",
+                 "resend":  "Code erneut senden",
+                 "backToSignIn":  "Zurück zur Anmeldung"
+             },
+    "dashboard":  {
+                      "title":  "Mein Bereich",
+                      "welcome":  "Willkommen zurück, {name}",
+                      "myRequests":  "Meine Anträge",
+                      "newRequest":  "Neuer Antrag",
+                      "noRequests":  "Sie haben noch keine Anträge.",
+                      "noRequestsCta":  "Meinen ersten Antrag starten",
+                      "requestId":  "Antrag Nr. {id}",
+                      "submittedOn":  "Eingereicht am {date}",
+                      "status":  {
+                                     "pending":  "In Prüfung",
+                                     "approved":  "Genehmigt — Zahlung Erforderlich",
+                                     "rejected":  "Antrag Abgelehnt",
+                                     "paid":  "Zahlung Bestätigt"
+                                 },
+                      "statusDesc":  {
+                                         "pending":  "Ihr Antrag wird von unserem Team geprüft. Wir melden uns innerhalb von 24–48 Stunden.",
+                                         "approved":  "Ihr Antrag wurde genehmigt. Bitte fahren Sie mit der Zahlung fort, um fortzufahren.",
+                                         "rejected":  "Leider wurde Ihr Antrag nicht genehmigt.",
+                                         "paid":  "Ihre Zahlung wurde bestätigt. Ihr Führerschein wird bearbeitet."
+                                     },
+                      "pay":  "Zur Zahlung",
+                      "viewDetails":  "Details Anzeigen"
+                  },
+    "apply":  {
+                  "title":  "Führerschein Beantragen",
+                  "subtitle":  "Füllen Sie das Formular unten aus. Unser Team prüft Ihren Antrag innerhalb von 24–48 Stunden.",
+                  "sections":  {
+                                   "personal":  "Persönliche Angaben",
+                                   "contact":  "Kontaktdaten",
+                                   "licence":  "Führerscheininformationen",
+                                   "additional":  "Zusätzliche Informationen",
+                                   "documents":  "Dokumente"
+                               },
+                  "fields":  {
+                                 "gender":  "Geschlecht",
+                                 "genderMale":  "Männlich",
+                                 "genderFemale":  "Weiblich",
+                                 "firstName":  "Vorname",
+                                 "lastName":  "Nachname",
+                                 "email":  "E-Mail-Adresse",
+                                 "originCountry":  "Herkunftsland",
+                                 "currentCountry":  "Aktuelles Wohnsitzland",
+                                 "city":  "Stadt",
+                                 "canDrive":  "Besitzen Sie derzeit einen Führerschein?",
+                                 "canDriveYes":  "Ja, ich besitze einen Führerschein",
+                                 "canDriveNo":  "Nein, ich besitze keinen Führerschein",
+                                 "licenceCategory":  "Gewünschte Führerscheinklasse",
+                                 "licenceCategoryPlaceholder":  "z.B. B (PKW), A (Motorrad), C (LKW)...",
+                                 "phone":  "Telefonnummer",
+                                 "phonePlaceholder":  "+49 30 00000000",
+                                 "hasWhatsapp":  "Ist diese Nummer auf WhatsApp?",
+                                 "allowWhatsapp":  "Dürfen wir Sie per WhatsApp kontaktieren?",
+                                 "comments":  "Zusätzliche Kommentare",
+                                 "commentsPlaceholder":  "Weitere relevante Informationen zu Ihrem Antrag...",
+                                 "dateOfBirth":  "Geburtsdatum",
+                                 "nationality":  "Nationalität",
+                                 "address":  "Adresse",
+                                 "postalCode":  "Postleitzahl",
+                                 "previousLicensePlaceholder":  "z.B. Deutschland, Frankreich...",
+                                 "documentsIntro":  "Bitte laden Sie die folgenden Dokumente hoch. Akzeptierte Formate: JPG, PNG, PDF (max. 5 MB je Datei).",
+                                 "proofOfIdentity":  "Identitätsnachweis",
+                                 "proofOfIdentityHint":  "Reisepass / Personalausweis",
+                                 "proofOfAddress":  "Adressnachweis",
+                                 "proofOfAddressHint":  "Rechnung / Kontoauszug",
+                                 "photo":  "Passfoto",
+                                 "photoHint":  "weißer Hintergrund",
+                                 "uploadClick":  "Zum Hochladen klicken",
+                                 "uploaded":  "Hochgeladen",
+                                 "uploadHint":  "JPG · PNG · PDF · max 5 MB"
+                             },
+                  "categories":  {
+                                     "A":  "A — Motorrad",
+                                     "A1":  "A1 — Leichtkraftrad",
+                                     "A2":  "A2 — Mittelkraftrad",
+                                     "B":  "B — PKW",
+                                     "B1":  "B1 — Leichtes Vierrad",
+                                     "BE":  "BE — PKW mit Anhänger",
+                                     "C":  "C — LKW / Sattelzug",
+                                     "C1":  "C1 — Mittlerer LKW",
+                                     "CE":  "CE — LKW mit Anhänger",
+                                     "D":  "D — Bus / Reisebus",
+                                     "D1":  "D1 — Kleinbus",
+                                     "DE":  "DE — Bus mit Anhänger"
+                                 },
+                  "validation":  {
+                                     "required":  "Dieses Feld ist erforderlich",
+                                     "invalidEmail":  "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+                                     "invalidPhone":  "Bitte geben Sie eine gültige Telefonnummer ein",
+                                     "minLength":  "Mindestens {min} Zeichen erforderlich"
+                                 },
+                  "submit":  "Antrag Einreichen",
+                  "submitting":  "Wird eingereicht...",
+                  "success":  {
+                                  "title":  "Antrag Eingereicht!",
+                                  "message":  "Vielen Dank. Ihr Antrag wurde erhalten und wird derzeit geprüft. Unser Team wird sich innerhalb von 24–48 Stunden bei Ihnen melden."
+                              },
+                  "nav":  {
+                              "back":  "Zurück",
+                              "next":  "Weiter",
+                              "backToDashboard":  "Zurück zum Dashboard"
+                          }
+              }
 }
