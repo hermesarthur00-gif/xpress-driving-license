@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import NextLink from "next/link";
+import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 
@@ -22,7 +22,7 @@ export default function LandingCTA() {
                                 {t("subtitle")}
                             </p>
                         </div>
-                        <NextLink href="/sign-up">
+                        <Link href="/sign-up">
                             <Button
                                 size="lg"
                                 className="bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-bold hover:opacity-90 hover:shadow-2xl hover:shadow-xdl-cyan/25 transition-all group"
@@ -30,7 +30,7 @@ export default function LandingCTA() {
                                 {t("button")}
                                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-0.5 transition-transform" />
                             </Button>
-                        </NextLink>
+                        </Link>
                     </div>
                 </div>
             </div>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import NextLink from "next/link";
+import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -202,7 +202,7 @@ export default function LandingHero() {
 
                         {/* CTAs */}
                         <div className="flex flex-col sm:flex-row gap-3">
-                            <NextLink href="/sign-up">
+                            <Link href="/sign-up">
                                 <Button
                                     size="lg"
                                     className="bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-bold hover:opacity-90 hover:shadow-lg hover:shadow-xdl-cyan/25 transition-all group"
@@ -210,7 +210,7 @@ export default function LandingHero() {
                                     {t("ctaPrimary")}
                                     <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-0.5 transition-transform" />
                                 </Button>
-                            </NextLink>
+                            </Link>
                             <a href="#how-it-works">
                                 <Button
                                     size="lg"
