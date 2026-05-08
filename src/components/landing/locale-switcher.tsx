@@ -38,11 +38,13 @@ export default function LocaleSwitcher() {
 
     return (
         <Select value={locale} onValueChange={handleChange}>
-            <SelectTrigger className="w-20 h-8 bg-transparent border-xdl-cyan/30 text-xdl-text text-sm hover:border-xdl-cyan/60 transition-colors focus:ring-0 focus:ring-offset-0">
+            <SelectTrigger className="w-20 h-8 bg-primary border-xdl-cyan/30 text-xdl-text text-sm hover:border-xdl-cyan/60 transition-colors focus:ring-0 focus:ring-offset-0">
                 <SelectValue>
                     <span className="flex items-center gap-1.5">
                         <span>{current?.flag}</span>
-                        <span className="font-mono text-xs">{current?.label}</span>
+                        <span className="font-mono text-xs">
+                            {current?.label}
+                        </span>
                     </span>
                 </SelectValue>
             </SelectTrigger>
