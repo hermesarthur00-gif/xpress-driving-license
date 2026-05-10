@@ -2,7 +2,6 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
-import LocaleSwitcher from "@/components/landing/locale-switcher";
 
 type Props = {
     children: React.ReactNode;
@@ -27,9 +26,6 @@ export default async function LocaleLayout({ children, params }: Props) {
     return (
         <NextIntlClientProvider messages={messages}>
             {children}
-            <div className="fixed bottom-4 left-4 z-50">
-                <LocaleSwitcher />
-            </div>
         </NextIntlClientProvider>
     );
 }
