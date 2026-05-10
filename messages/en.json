@@ -1,312 +1,312 @@
 {
-    "metadata":  {
-                     "title":  "Express Driving Licence — Fast-Track UK \u0026 European Licences",
-                     "description":  "Get your DVLA-verified driving licence faster than ever. Apply online, we handle the rest. Available across Europe."
-                 },
-    "common":  {
-                   "getStarted":  "Get Started",
-                   "signIn":  "Sign In",
-                   "signUp":  "Sign Up",
-                   "signOut":  "Sign Out",
-                   "loading":  "Loading...",
-                   "back":  "Back",
-                   "next":  "Next",
-                   "submit":  "Submit",
-                   "cancel":  "Cancel",
-                   "save":  "Save",
-                   "close":  "Close",
-                   "confirm":  "Confirm",
-                   "or":  "or",
-                   "yes":  "Yes",
-                   "no":  "No",
-                   "copy":  "Copy",
-                   "copied":  "Copied!",
-                   "learnMore":  "Learn more",
-                   "viewAll":  "View all",
-                   "required":  "Required"
-               },
-    "nav":  {
-                "home":  "Home",
-                "howItWorks":  "How It Works",
-                "features":  "Features",
-                "testimonials":  "Testimonials",
-                "faq":  "FAQ",
-                "apply":  "Apply Now",
-                "dashboard":  "My Dashboard",
-                "signIn":  "Sign In",
-                "signUp":  "Get Started"
-            },
-    "landing":  {
-                    "hero":  {
-                                 "badge":  "DVLA-Verified \u0026 Trusted Across Europe",
-                                 "title":  "Your Driving Licence,",
-                                 "titleHighlight":  "Fast-Tracked.",
-                                 "subtitle":  "Skip the queues. Apply online in minutes and receive your DVLA-verified UK driving licence delivered straight to your door — anywhere in Europe.",
-                                 "ctaPrimary":  "Apply Now",
-                                 "ctaSecondary":  "See How It Works",
-                                 "cardFront":  "DRIVING LICENCE",
-                                 "cardCountry":  "United Kingdom of Great Britain and Northern Ireland",
-                                 "cardHolder":  "Your Name Here",
-                                 "cardDob":  "D.O.B.",
-                                 "cardIssued":  "Issued",
-                                 "cardExpiry":  "Expiry",
-                                 "cardCategories":  "Categories"
-                             },
-                    "howItWorks":  {
-                                       "title":  "How It Works",
-                                       "subtitle":  "Four simple steps to your verified driving licence",
-                                       "steps":  {
-                                                     "1":  {
-                                                               "title":  "Apply Online",
-                                                               "desc":  "Fill in our secure digital form in under 5 minutes. No paperwork, no office visits."
-                                                           },
-                                                     "2":  {
-                                                               "title":  "Document Review",
-                                                               "desc":  "Our experts verify your documents and eligibility within 24–48 hours."
-                                                           },
-                                                     "3":  {
-                                                               "title":  "DVLA Processing",
-                                                               "desc":  "We submit your application directly to the DVLA and handle all official correspondence."
-                                                           },
-                                                     "4":  {
-                                                               "title":  "Receive Your Licence",
-                                                               "desc":  "Your verified driving licence is delivered to your address anywhere in Europe."
-                                                           }
-                                                 }
-                                   },
-                    "features":  {
-                                     "title":  "Why Choose Express Driving Licence?",
-                                     "subtitle":  "Everything you need for a smooth, stress-free licence application",
-                                     "items":  {
-                                                   "fast":  {
-                                                                "title":  "Lightning Fast Processing",
-                                                                "desc":  "Applications processed in 24–48 hours. No more waiting months for your licence."
-                                                            },
-                                                   "verified":  {
-                                                                    "title":  "DVLA Verified",
-                                                                    "desc":  "Every licence is officially verified by the DVLA. 100% authentic and legally valid."
-                                                                },
-                                                   "secure":  {
-                                                                  "title":  "Bank-Level Security",
-                                                                  "desc":  "Your personal data is protected with AES-256 encryption and strict GDPR compliance."
-                                                              },
-                                                   "support":  {
-                                                                   "title":  "24/7 Customer Support",
-                                                                   "desc":  "Our multilingual support team is available around the clock to assist you."
-                                                               },
-                                                   "digital":  {
-                                                                   "title":  "Fully Digital Process",
-                                                                   "desc":  "Upload your documents digitally. No physical office visits required anywhere."
-                                                               },
-                                                   "global":  {
-                                                                  "title":  "Pan-European Coverage",
-                                                                  "desc":  "We deliver to 28 European countries. Wherever you are, we get your licence to you."
-                                                              }
-                                               }
-                                 },
-                    "stats":  {
-                                  "licenses":  "50,000+",
-                                  "licensesLabel":  "Licences Issued",
-                                  "success":  "98%",
-                                  "successLabel":  "Success Rate",
-                                  "rating":  "4.9/5",
-                                  "ratingLabel":  "Customer Rating",
-                                  "countries":  "28",
-                                  "countriesLabel":  "Countries Covered"
-                              },
-                    "testimonials":  {
-                                         "title":  "What Our Clients Say",
-                                         "subtitle":  "Thousands of satisfied drivers across Europe",
-                                         "items":  {
-                                                       "1":  {
-                                                                 "name":  "James Mitchell",
-                                                                 "location":  "London, UK",
-                                                                 "text":  "I was sceptical at first, but the process was incredibly smooth. Got my licence in less than a week. Absolutely brilliant service!",
-                                                                 "rating":  5
-                                                             },
-                                                       "2":  {
-                                                                 "name":  "Sophie Dubois",
-                                                                 "location":  "Brussels, Belgium",
-                                                                 "text":  "As a Belgian resident, I needed a UK licence urgently. Express Driving Licence handled everything professionally. Highly recommended!",
-                                                                 "rating":  5
-                                                             },
-                                                       "3":  {
-                                                                 "name":  "Marco Esposito",
-                                                                 "location":  "Milan, Italy",
-                                                                 "text":  "Fast, reliable and transparent. The team kept me updated at every step. My licence arrived in perfect condition. 5 stars!",
-                                                                 "rating":  5
-                                                             }
-                                                   }
-                                     },
-                    "faq":  {
-                                "title":  "Frequently Asked Questions",
-                                "subtitle":  "Everything you need to know about our service",
-                                "items":  {
-                                              "1":  {
-                                                        "q":  "Is the driving licence legally valid?",
-                                                        "a":  "Yes. Every licence issued through our service is officially processed and verified by the DVLA (Driver and Vehicle Licensing Agency), making it 100% legally valid across the UK and recognised in 28 European countries."
-                                                    },
-                                              "2":  {
-                                                        "q":  "How long does the process take?",
-                                                        "a":  "Our standard processing time is 24–48 hours for document review, followed by 3–5 working days for official DVLA processing. Delivery to your address takes an additional 2–5 working days depending on your location."
-                                                    },
-                                              "3":  {
-                                                        "q":  "What documents do I need to provide?",
-                                                        "a":  "You will need a valid passport or national ID, a recent proof of address (utility bill or bank statement), a passport-sized photograph, and your current driving record if applicable."
-                                                    },
-                                              "4":  {
-                                                        "q":  "Can I apply if I currently live outside the UK?",
-                                                        "a":  "Absolutely. Our service is designed for European residents. We process applications from all 28 countries we cover and deliver directly to your address."
-                                                    },
-                                              "5":  {
-                                                        "q":  "What happens if my application is rejected?",
-                                                        "a":  "In the rare event of a rejection, we will contact you immediately, explain the reason, and work with you to resolve any issues or provide a full refund if we cannot proceed."
-                                                    },
-                                              "6":  {
-                                                        "q":  "How do I pay for the service?",
-                                                        "a":  "We accept secure card payments (Visa, Mastercard, Amex) with 3D Secure verification, as well as bank transfers. Payment is only required after your application has been reviewed and approved."
-                                                    }
-                                          }
-                            },
-                    "cta":  {
-                                "title":  "Ready to Get Your Licence?",
-                                "subtitle":  "Join over 50,000 drivers who trusted Express Driving Licence. Apply today and receive your licence in days, not months.",
-                                "button":  "Start Your Application"
-                            },
-                    "footer":  {
-                                   "tagline":  "Fast, secure and DVLA-verified driving licences across Europe.",
-                                   "contact":  "Contact",
-                                   "contactEmail":  "support@expressdrivinglicence.com",
-                                   "links":  "Quick Links",
-                                   "legal":  "Legal",
-                                   "privacy":  "Privacy Policy",
-                                   "terms":  "Terms of Service",
-                                   "rights":  "© {year} Express Driving Licence. All rights reserved."
-                               }
+    "metadata": {
+        "title": "Express Driving Licence — Fast-Track UK \u0026 European Licences",
+        "description": "Get your DVLA-verified driving licence faster than ever. Apply online, we handle the rest. Available across Europe."
+    },
+    "common": {
+        "getStarted": "Get Started",
+        "signIn": "Sign In",
+        "signUp": "Sign Up",
+        "signOut": "Sign Out",
+        "loading": "Loading...",
+        "back": "Back",
+        "next": "Next",
+        "submit": "Submit",
+        "cancel": "Cancel",
+        "save": "Save",
+        "close": "Close",
+        "confirm": "Confirm",
+        "or": "or",
+        "yes": "Yes",
+        "no": "No",
+        "copy": "Copy",
+        "copied": "Copied!",
+        "learnMore": "Learn more",
+        "viewAll": "View all",
+        "required": "Required"
+    },
+    "nav": {
+        "home": "Home",
+        "howItWorks": "How It Works",
+        "features": "Features",
+        "testimonials": "Testimonials",
+        "faq": "FAQ",
+        "apply": "Apply Now",
+        "dashboard": "My Dashboard",
+        "signIn": "Sign In",
+        "signUp": "Get Started"
+    },
+    "landing": {
+        "hero": {
+            "badge": "DVLA-Verified \u0026 Trusted Across Europe",
+            "title": "Your Driving Licence,",
+            "titleHighlight": "Fast-Tracked.",
+            "subtitle": "Skip the queues. Apply online in minutes and receive your DVLA-verified UK driving licence delivered straight to your door — anywhere in Europe.",
+            "ctaPrimary": "Apply Now",
+            "ctaSecondary": "See How It Works",
+            "cardFront": "DRIVING LICENCE",
+            "cardCountry": "United Kingdom of Great Britain and Northern Ireland",
+            "cardHolder": "Your Name Here",
+            "cardDob": "D.O.B.",
+            "cardIssued": "Issued",
+            "cardExpiry": "Expiry",
+            "cardCategories": "Categories"
+        },
+        "howItWorks": {
+            "title": "How It Works",
+            "subtitle": "Four simple steps to your verified driving licence",
+            "steps": {
+                "1": {
+                    "title": "Apply Online",
+                    "desc": "Fill in our secure digital form in under 5 minutes. No paperwork, no office visits."
                 },
-    "auth":  {
-                 "signInTitle":  "Welcome Back",
-                 "signInSubtitle":  "Sign in to your Express Driving Licence account",
-                 "signUpTitle":  "Create Your Account",
-                 "signUpSubtitle":  "Start your driving licence application today",
-                 "email":  "Email address",
-                 "password":  "Password",
-                 "firstName":  "First name",
-                 "lastName":  "Last name",
-                 "signInButton":  "Sign In",
-                 "signUpButton":  "Create Account",
-                 "noAccount":  "Don\u0027t have an account?",
-                 "alreadyHaveAccount":  "Already have an account?",
-                 "signUpLink":  "Create one",
-                 "signInLink":  "Sign in",
-                 "verifyTitle":  "Check Your Email",
-                 "verifySubtitle":  "We sent a 6-digit code to {email}",
-                 "verifyButton":  "Verify Email",
-                 "verifyCode":  "Verification code",
-                 "resend":  "Resend code",
-                 "backToSignIn":  "Back to sign in"
-             },
-    "dashboard":  {
-                      "title":  "My Dashboard",
-                      "welcome":  "Welcome back, {name}",
-                      "myRequests":  "My Requests",
-                      "newRequest":  "New Application",
-                      "noRequests":  "You have no applications yet.",
-                      "noRequestsCta":  "Start your first application",
-                      "requestId":  "Application #{id}",
-                      "submittedOn":  "Submitted on {date}",
-                      "status":  {
-                                     "pending":  "Under Review",
-                                     "approved":  "Approved — Payment Required",
-                                     "rejected":  "Application Declined",
-                                     "paid":  "Payment Confirmed"
-                                 },
-                      "statusDesc":  {
-                                         "pending":  "Your application is being reviewed by our team. We will notify you within 24–48 hours.",
-                                         "approved":  "Your application has been approved. Please proceed to payment to continue.",
-                                         "rejected":  "Unfortunately your application was not approved.",
-                                         "paid":  "Your payment has been confirmed. Your licence is being processed."
-                                     },
-                      "pay":  "Proceed to Payment",
-                      "viewDetails":  "View Details"
-                  },
-    "apply":  {
-                  "title":  "Apply for Your Driving Licence",
-                  "subtitle":  "Complete the form below. Our team will review your application within 24–48 hours.",
-                  "sections":  {
-                                   "personal":  "Personal Information",
-                                   "contact":  "Contact Details",
-                                   "licence":  "Licence Information",
-                                   "additional":  "Additional Information",
-                                   "documents":  "Documents"
-                               },
-                  "fields":  {
-                                 "gender":  "Gender",
-                                 "genderMale":  "Male",
-                                 "genderFemale":  "Female",
-                                 "firstName":  "First Name",
-                                 "lastName":  "Last Name",
-                                 "email":  "Email Address",
-                                 "originCountry":  "Country of Origin",
-                                 "currentCountry":  "Current Country of Residence",
-                                 "city":  "City",
-                                 "canDrive":  "Do you currently hold a driving licence?",
-                                 "canDriveYes":  "Yes, I currently hold a licence",
-                                 "canDriveNo":  "No, I do not hold a licence",
-                                 "licenceCategory":  "Licence Category Required",
-                                 "licenceCategoryPlaceholder":  "e.g. B (Car), A (Motorcycle), C (Lorry)...",
-                                 "phone":  "Phone Number",
-                                 "phonePlaceholder":  "+44 7700 900000",
-                                 "hasWhatsapp":  "Is this number on WhatsApp?",
-                                 "allowWhatsapp":  "Can we contact you via WhatsApp?",
-                                 "comments":  "Additional Comments",
-                                 "commentsPlaceholder":  "Any additional information relevant to your application...",
-                                 "dateOfBirth":  "Date of Birth",
-                                 "nationality":  "Nationality",
-                                 "address":  "Street Address",
-                                 "postalCode":  "Postal Code",
-                                 "previousLicensePlaceholder":  "e.g. France, Germany...",
-                                 "documentsIntro":  "Please upload the following documents. Accepted formats: JPG, PNG, PDF (max 5 MB each).",
-                                 "proofOfIdentity":  "Proof of Identity",
-                                 "proofOfIdentityHint":  "passport / national ID card",
-                                 "proofOfAddress":  "Proof of Address",
-                                 "proofOfAddressHint":  "utility bill / bank statement",
-                                 "photo":  "Passport Photo",
-                                 "photoHint":  "white background",
-                                 "uploadClick":  "Click to upload",
-                                 "uploaded":  "Uploaded",
-                                 "uploadHint":  "JPG · PNG · PDF · max 5 MB"
-                             },
-                  "categories":  {
-                                     "A":  "A — Motorcycle",
-                                     "A1":  "A1 — Light Motorcycle",
-                                     "A2":  "A2 — Medium Motorcycle",
-                                     "B":  "B — Car (standard)",
-                                     "B1":  "B1 — Light Quadricycle",
-                                     "BE":  "BE — Car with trailer",
-                                     "C":  "C — Lorry / HGV",
-                                     "C1":  "C1 — Medium Lorry",
-                                     "CE":  "CE — Lorry with trailer",
-                                     "D":  "D — Bus / Coach",
-                                     "D1":  "D1 — Minibus",
-                                     "DE":  "DE — Bus with trailer"
-                                 },
-                  "validation":  {
-                                     "required":  "This field is required",
-                                     "invalidEmail":  "Please enter a valid email address",
-                                     "invalidPhone":  "Please enter a valid phone number",
-                                     "minLength":  "Minimum {min} characters required"
-                                 },
-                  "submit":  "Submit Application",
-                  "submitting":  "Submitting...",
-                  "success":  {
-                                  "title":  "Application Submitted!",
-                                  "message":  "Thank you. Your application has been received and is currently under review. Our team will contact you within 24–48 hours."
-                              },
-                  "nav":  {
-                              "back":  "Back",
-                              "next":  "Next",
-                              "backToDashboard":  "Back to Dashboard"
-                          }
-              }
+                "2": {
+                    "title": "Document Review",
+                    "desc": "Our experts verify your documents and eligibility within 24–48 hours."
+                },
+                "3": {
+                    "title": "DVLA Processing",
+                    "desc": "We submit your application directly to the DVLA and handle all official correspondence."
+                },
+                "4": {
+                    "title": "Receive Your Licence",
+                    "desc": "Your verified driving licence is delivered to your address anywhere in Europe."
+                }
+            }
+        },
+        "features": {
+            "title": "Why Choose Express Driving Licence?",
+            "subtitle": "Everything you need for a smooth, stress-free licence application",
+            "items": {
+                "fast": {
+                    "title": "Lightning Fast Processing",
+                    "desc": "Applications processed in 24–48 hours. No more waiting months for your licence."
+                },
+                "verified": {
+                    "title": "DVLA Verified",
+                    "desc": "Every licence is officially verified by the DVLA. 100% authentic and legally valid."
+                },
+                "secure": {
+                    "title": "Bank-Level Security",
+                    "desc": "Your personal data is protected with AES-256 encryption and strict GDPR compliance."
+                },
+                "support": {
+                    "title": "24/7 Customer Support",
+                    "desc": "Our multilingual support team is available around the clock to assist you."
+                },
+                "digital": {
+                    "title": "Fully Digital Process",
+                    "desc": "Upload your documents digitally. No physical office visits required anywhere."
+                },
+                "global": {
+                    "title": "Pan-European Coverage",
+                    "desc": "We deliver to 28 European countries. Wherever you are, we get your licence to you."
+                }
+            }
+        },
+        "stats": {
+            "licenses": "50,000+",
+            "licensesLabel": "Licences Issued",
+            "success": "98%",
+            "successLabel": "Success Rate",
+            "rating": "4.9/5",
+            "ratingLabel": "Customer Rating",
+            "countries": "28",
+            "countriesLabel": "Countries Covered"
+        },
+        "testimonials": {
+            "title": "What Our Clients Say",
+            "subtitle": "Thousands of satisfied drivers across Europe",
+            "items": {
+                "1": {
+                    "name": "James Mitchell",
+                    "location": "London, UK",
+                    "text": "I was sceptical at first, but the process was incredibly smooth. Got my licence in less than a week. Absolutely brilliant service!",
+                    "rating": 5
+                },
+                "2": {
+                    "name": "Sophie Dubois",
+                    "location": "Brussels, Belgium",
+                    "text": "As a Belgian resident, I needed a UK licence urgently. Express Driving Licence handled everything professionally. Highly recommended!",
+                    "rating": 5
+                },
+                "3": {
+                    "name": "Marco Esposito",
+                    "location": "Milan, Italy",
+                    "text": "Fast, reliable and transparent. The team kept me updated at every step. My licence arrived in perfect condition. 5 stars!",
+                    "rating": 5
+                }
+            }
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "subtitle": "Everything you need to know about our service",
+            "items": {
+                "1": {
+                    "q": "Is the driving licence legally valid?",
+                    "a": "Yes. Every licence issued through our service is officially processed and verified by the DVLA (Driver and Vehicle Licensing Agency), making it 100% legally valid across the UK and recognised in 28 European countries."
+                },
+                "2": {
+                    "q": "How long does the process take?",
+                    "a": "Our standard processing time is 24–48 hours for document review, followed by 3–5 working days for official DVLA processing. Delivery to your address takes an additional 2–5 working days depending on your location."
+                },
+                "3": {
+                    "q": "What documents do I need to provide?",
+                    "a": "You will need a valid passport or national ID, a recent proof of address (utility bill or bank statement), a passport-sized photograph, and your current driving record if applicable."
+                },
+                "4": {
+                    "q": "Can I apply if I currently live outside the UK?",
+                    "a": "Absolutely. Our service is designed for European residents. We process applications from all 28 countries we cover and deliver directly to your address."
+                },
+                "5": {
+                    "q": "What happens if my application is rejected?",
+                    "a": "In the rare event of a rejection, we will contact you immediately, explain the reason, and work with you to resolve any issues or provide a full refund if we cannot proceed."
+                },
+                "6": {
+                    "q": "How do I pay for the service?",
+                    "a": "We accept secure card payments (Visa, Mastercard, Amex) with 3D Secure verification, as well as bank transfers. Payment is only required after your application has been reviewed and approved."
+                }
+            }
+        },
+        "cta": {
+            "title": "Ready to Get Your Licence?",
+            "subtitle": "Join over 50,000 drivers who trusted Express Driving Licence. Apply today and receive your licence in days, not months.",
+            "button": "Start Your Application"
+        },
+        "footer": {
+            "tagline": "Fast, secure and DVLA-verified driving licences across Europe.",
+            "contact": "Contact",
+            "contactEmail": "contact@xpressdrivinglicense.com",
+            "links": "Quick Links",
+            "legal": "Legal",
+            "privacy": "Privacy Policy",
+            "terms": "Terms of Service",
+            "rights": "© {year} Express Driving Licence. All rights reserved."
+        }
+    },
+    "auth": {
+        "signInTitle": "Welcome Back",
+        "signInSubtitle": "Sign in to your Express Driving Licence account",
+        "signUpTitle": "Create Your Account",
+        "signUpSubtitle": "Start your driving licence application today",
+        "email": "Email address",
+        "password": "Password",
+        "firstName": "First name",
+        "lastName": "Last name",
+        "signInButton": "Sign In",
+        "signUpButton": "Create Account",
+        "noAccount": "Don\u0027t have an account?",
+        "alreadyHaveAccount": "Already have an account?",
+        "signUpLink": "Create one",
+        "signInLink": "Sign in",
+        "verifyTitle": "Check Your Email",
+        "verifySubtitle": "We sent a 6-digit code to {email}",
+        "verifyButton": "Verify Email",
+        "verifyCode": "Verification code",
+        "resend": "Resend code",
+        "backToSignIn": "Back to sign in"
+    },
+    "dashboard": {
+        "title": "My Dashboard",
+        "welcome": "Welcome back, {name}",
+        "myRequests": "My Requests",
+        "newRequest": "New Application",
+        "noRequests": "You have no applications yet.",
+        "noRequestsCta": "Start your first application",
+        "requestId": "Application #{id}",
+        "submittedOn": "Submitted on {date}",
+        "status": {
+            "pending": "Under Review",
+            "approved": "Approved — Payment Required",
+            "rejected": "Application Declined",
+            "paid": "Payment Confirmed"
+        },
+        "statusDesc": {
+            "pending": "Your application is being reviewed by our team. We will notify you within 24–48 hours.",
+            "approved": "Your application has been approved. Please proceed to payment to continue.",
+            "rejected": "Unfortunately your application was not approved.",
+            "paid": "Your payment has been confirmed. Your licence is being processed."
+        },
+        "pay": "Proceed to Payment",
+        "viewDetails": "View Details"
+    },
+    "apply": {
+        "title": "Apply for Your Driving Licence",
+        "subtitle": "Complete the form below. Our team will review your application within 24–48 hours.",
+        "sections": {
+            "personal": "Personal Information",
+            "contact": "Contact Details",
+            "licence": "Licence Information",
+            "additional": "Additional Information",
+            "documents": "Documents"
+        },
+        "fields": {
+            "gender": "Gender",
+            "genderMale": "Male",
+            "genderFemale": "Female",
+            "firstName": "First Name",
+            "lastName": "Last Name",
+            "email": "Email Address",
+            "originCountry": "Country of Origin",
+            "currentCountry": "Current Country of Residence",
+            "city": "City",
+            "canDrive": "Do you currently hold a driving licence?",
+            "canDriveYes": "Yes, I currently hold a licence",
+            "canDriveNo": "No, I do not hold a licence",
+            "licenceCategory": "Licence Category Required",
+            "licenceCategoryPlaceholder": "e.g. B (Car), A (Motorcycle), C (Lorry)...",
+            "phone": "Phone Number",
+            "phonePlaceholder": "+44 7700 900000",
+            "hasWhatsapp": "Is this number on WhatsApp?",
+            "allowWhatsapp": "Can we contact you via WhatsApp?",
+            "comments": "Additional Comments",
+            "commentsPlaceholder": "Any additional information relevant to your application...",
+            "dateOfBirth": "Date of Birth",
+            "nationality": "Nationality",
+            "address": "Street Address",
+            "postalCode": "Postal Code",
+            "previousLicensePlaceholder": "e.g. France, Germany...",
+            "documentsIntro": "Please upload the following documents. Accepted formats: JPG, PNG, PDF (max 5 MB each).",
+            "proofOfIdentity": "Proof of Identity",
+            "proofOfIdentityHint": "passport / national ID card",
+            "proofOfAddress": "Proof of Address",
+            "proofOfAddressHint": "utility bill / bank statement",
+            "photo": "Passport Photo",
+            "photoHint": "white background",
+            "uploadClick": "Click to upload",
+            "uploaded": "Uploaded",
+            "uploadHint": "JPG · PNG · PDF · max 5 MB"
+        },
+        "categories": {
+            "A": "A — Motorcycle",
+            "A1": "A1 — Light Motorcycle",
+            "A2": "A2 — Medium Motorcycle",
+            "B": "B — Car (standard)",
+            "B1": "B1 — Light Quadricycle",
+            "BE": "BE — Car with trailer",
+            "C": "C — Lorry / HGV",
+            "C1": "C1 — Medium Lorry",
+            "CE": "CE — Lorry with trailer",
+            "D": "D — Bus / Coach",
+            "D1": "D1 — Minibus",
+            "DE": "DE — Bus with trailer"
+        },
+        "validation": {
+            "required": "This field is required",
+            "invalidEmail": "Please enter a valid email address",
+            "invalidPhone": "Please enter a valid phone number",
+            "minLength": "Minimum {min} characters required"
+        },
+        "submit": "Submit Application",
+        "submitting": "Submitting...",
+        "success": {
+            "title": "Application Submitted!",
+            "message": "Thank you. Your application has been received and is currently under review. Our team will contact you within 24–48 hours."
+        },
+        "nav": {
+            "back": "Back",
+            "next": "Next",
+            "backToDashboard": "Back to Dashboard"
+        }
+    }
 }

@@ -1,312 +1,312 @@
 {
-    "metadata":  {
-                     "title":  "Express Driving Licence — Szybkie Prawo Jazdy UK \u0026 Europejskie",
-                     "description":  "Uzyskaj prawo jazdy zweryfikowane przez DVLA szybciej niż kiedykolwiek. Złóż wniosek online, my zajmiemy się resztą. Dostępne w całej Europie."
-                 },
-    "common":  {
-                   "getStarted":  "Rozpocznij",
-                   "signIn":  "Zaloguj się",
-                   "signUp":  "Zarejestruj się",
-                   "signOut":  "Wyloguj się",
-                   "loading":  "Ładowanie...",
-                   "back":  "Wstecz",
-                   "next":  "Dalej",
-                   "submit":  "Wyślij",
-                   "cancel":  "Anuluj",
-                   "save":  "Zapisz",
-                   "close":  "Zamknij",
-                   "confirm":  "Potwierdź",
-                   "or":  "lub",
-                   "yes":  "Tak",
-                   "no":  "Nie",
-                   "copy":  "Kopiuj",
-                   "copied":  "Skopiowano!",
-                   "learnMore":  "Dowiedz się więcej",
-                   "viewAll":  "Zobacz wszystko",
-                   "required":  "Wymagane"
-               },
-    "nav":  {
-                "home":  "Strona Główna",
-                "howItWorks":  "Jak To Działa",
-                "features":  "Zalety",
-                "testimonials":  "Opinie",
-                "faq":  "FAQ",
-                "apply":  "Złóż Wniosek",
-                "dashboard":  "Mój Panel",
-                "signIn":  "Zaloguj się",
-                "signUp":  "Rozpocznij"
-            },
-    "landing":  {
-                    "hero":  {
-                                 "badge":  "Zweryfikowane przez DVLA \u0026 Uznawane w całej Europie",
-                                 "title":  "Twoje Prawo Jazdy,",
-                                 "titleHighlight":  "Szybko i Bez Stresu.",
-                                 "subtitle":  "Koniec z kolejkami. Złóż wniosek online w kilka minut i otrzymaj zweryfikowane przez DVLA prawo jazdy UK prosto pod swój adres — gdziekolwiek w Europie.",
-                                 "ctaPrimary":  "Złóż Wniosek",
-                                 "ctaSecondary":  "Zobacz Jak To Działa",
-                                 "cardFront":  "PRAWO JAZDY",
-                                 "cardCountry":  "Zjednoczone Królestwo Wielkiej Brytanii i Irlandii Północnej",
-                                 "cardHolder":  "Twoje Imię i Nazwisko",
-                                 "cardDob":  "Data Urodzenia",
-                                 "cardIssued":  "Wydane dnia",
-                                 "cardExpiry":  "Ważność",
-                                 "cardCategories":  "Kategorie"
-                             },
-                    "howItWorks":  {
-                                       "title":  "Jak To Działa",
-                                       "subtitle":  "Cztery proste kroki do zweryfikowanego prawa jazdy",
-                                       "steps":  {
-                                                     "1":  {
-                                                               "title":  "Wniosek Online",
-                                                               "desc":  "Wypełnij nasz bezpieczny formularz cyfrowy w mniej niż 5 minut. Żadnych papierów, żadnych wizyt."
-                                                           },
-                                                     "2":  {
-                                                               "title":  "Weryfikacja Dokumentów",
-                                                               "desc":  "Nasi eksperci sprawdzają Twoje dokumenty i kwalifikowalność w ciągu 24–48 godzin."
-                                                           },
-                                                     "3":  {
-                                                               "title":  "Przetwarzanie przez DVLA",
-                                                               "desc":  "Składamy Twój wniosek bezpośrednio do DVLA i zajmujemy się całą oficjalną korespondencją."
-                                                           },
-                                                     "4":  {
-                                                               "title":  "Odbierz Prawo Jazdy",
-                                                               "desc":  "Twoje zweryfikowane prawo jazdy jest dostarczane pod Twój adres gdziekolwiek w Europie."
-                                                           }
-                                                 }
-                                   },
-                    "features":  {
-                                     "title":  "Dlaczego Wybrać Express Driving Licence?",
-                                     "subtitle":  "Wszystko, czego potrzebujesz do sprawnego i bezstresowego wniosku o prawo jazdy",
-                                     "items":  {
-                                                   "fast":  {
-                                                                "title":  "Błyskawiczne Przetwarzanie",
-                                                                "desc":  "Wnioski przetwarzane w 24–48 godzin. Koniec z miesiącami oczekiwania na prawo jazdy."
-                                                            },
-                                                   "verified":  {
-                                                                    "title":  "Zweryfikowane przez DVLA",
-                                                                    "desc":  "Każde prawo jazdy jest oficjalnie zweryfikowane przez DVLA. 100% autentyczne i prawnie ważne."
-                                                                },
-                                                   "secure":  {
-                                                                  "title":  "Bezpieczeństwo Bankowe",
-                                                                  "desc":  "Twoje dane osobowe są chronione szyfrowaniem AES-256 i ścisłą zgodnością z RODO."
-                                                              },
-                                                   "support":  {
-                                                                   "title":  "Wsparcie 24/7",
-                                                                   "desc":  "Nasz wielojęzyczny zespół wsparcia jest dostępny całą dobę, 7 dni w tygodniu."
-                                                               },
-                                                   "digital":  {
-                                                                   "title":  "W Pełni Cyfrowy Proces",
-                                                                   "desc":  "Przesyłaj dokumenty cyfrowo. Żadnych wizyt w biurze nie jest wymaganych."
-                                                               },
-                                                   "global":  {
-                                                                  "title":  "Ogólnoeuropejski Zasięg",
-                                                                  "desc":  "Dostarczamy do 28 krajów europejskich. Gdziekolwiek jesteś, dostarczymy Ci prawo jazdy."
-                                                              }
-                                               }
-                                 },
-                    "stats":  {
-                                  "licenses":  "50 000+",
-                                  "licensesLabel":  "Wydanych Praw Jazdy",
-                                  "success":  "98%",
-                                  "successLabel":  "Wskaźnik Sukcesu",
-                                  "rating":  "4,9/5",
-                                  "ratingLabel":  "Ocena Klientów",
-                                  "countries":  "28",
-                                  "countriesLabel":  "Obsługiwanych Krajów"
-                              },
-                    "testimonials":  {
-                                         "title":  "Co Mówią Nasi Klienci",
-                                         "subtitle":  "Tysiące zadowolonych kierowców w całej Europie",
-                                         "items":  {
-                                                       "1":  {
-                                                                 "name":  "James Mitchell",
-                                                                 "location":  "Londyn, Wielka Brytania",
-                                                                 "text":  "Początkowo byłem sceptyczny, ale proces przebiegł niezwykle sprawnie. Otrzymałem prawo jazdy w mniej niż tydzień. Absolutnie doskonała usługa!",
-                                                                 "rating":  5
-                                                             },
-                                                       "2":  {
-                                                                 "name":  "Sophie Dubois",
-                                                                 "location":  "Bruksela, Belgia",
-                                                                 "text":  "Jako mieszkanka Belgii pilnie potrzebowałam prawa jazdy UK. Express Driving Licence załatwiło wszystko bardzo profesjonalnie. Gorąco polecam!",
-                                                                 "rating":  5
-                                                             },
-                                                       "3":  {
-                                                                 "name":  "Marco Esposito",
-                                                                 "location":  "Mediolan, Włochy",
-                                                                 "text":  "Szybko, niezawodnie i przejrzyście. Zespół informował mnie na bieżąco na każdym etapie. Moje prawo jazdy dotarło w idealnym stanie. 5 gwiazdek!",
-                                                                 "rating":  5
-                                                             }
-                                                   }
-                                     },
-                    "faq":  {
-                                "title":  "Często Zadawane Pytania",
-                                "subtitle":  "Wszystko, co musisz wiedzieć o naszej usłudze",
-                                "items":  {
-                                              "1":  {
-                                                        "q":  "Czy prawo jazdy jest prawnie ważne?",
-                                                        "a":  "Tak. Każde prawo jazdy wydane za pośrednictwem naszej usługi jest oficjalnie przetworzone i zweryfikowane przez DVLA (Driver and Vehicle Licensing Agency), co czyni je w 100% prawnie ważnym w Wielkiej Brytanii i uznawanym w 28 krajach europejskich."
-                                                    },
-                                              "2":  {
-                                                        "q":  "Jak długo trwa proces?",
-                                                        "a":  "Standardowy czas przetwarzania to 24–48 godzin na weryfikację dokumentów, następnie 3–5 dni roboczych na oficjalne przetwarzanie przez DVLA. Dostawa pod adres zajmuje kolejne 2–5 dni roboczych w zależności od lokalizacji."
-                                                    },
-                                              "3":  {
-                                                        "q":  "Jakie dokumenty muszę dostarczyć?",
-                                                        "a":  "Będziesz potrzebować ważnego paszportu lub dowodu osobistego, aktualnego potwierdzenia adresu (rachunek lub wyciąg bankowy), zdjęcia paszportowego oraz aktualnego rejestru jazdy, jeśli dotyczy."
-                                                    },
-                                              "4":  {
-                                                        "q":  "Czy mogę złożyć wniosek, jeśli mieszkam poza Wielką Brytanią?",
-                                                        "a":  "Absolutnie. Nasza usługa jest przeznaczona dla mieszkańców Europy. Przetwarzamy wnioski ze wszystkich 28 krajów, które obsługujemy, i dostarczamy bezpośrednio pod Twój adres."
-                                                    },
-                                              "5":  {
-                                                        "q":  "Co się stanie, jeśli mój wniosek zostanie odrzucony?",
-                                                        "a":  "W rzadkim przypadku odrzucenia skontaktujemy się z Tobą natychmiast, wyjaśnimy powód i będziemy z Tobą współpracować, aby rozwiązać wszelkie problemy lub zwrócimy pełną kwotę, jeśli nie będziemy mogli kontynuować."
-                                                    },
-                                              "6":  {
-                                                        "q":  "Jak zapłacić za usługę?",
-                                                        "a":  "Akceptujemy bezpieczne płatności kartą (Visa, Mastercard, Amex) z weryfikacją 3D Secure, a także przelewy bankowe. Płatność jest wymagana dopiero po sprawdzeniu i zatwierdzeniu Twojego wniosku."
-                                                    }
-                                          }
-                            },
-                    "cta":  {
-                                "title":  "Gotowy na Swoje Prawo Jazdy?",
-                                "subtitle":  "Dołącz do ponad 50 000 kierowców, którzy zaufali Express Driving Licence. Złóż wniosek już dziś i otrzymaj prawo jazdy w dni, nie miesiące.",
-                                "button":  "Rozpocznij Mój Wniosek"
-                            },
-                    "footer":  {
-                                   "tagline":  "Szybkie, bezpieczne i zweryfikowane przez DVLA prawa jazdy w całej Europie.",
-                                   "contact":  "Kontakt",
-                                   "contactEmail":  "support@expressdrivinglicence.com",
-                                   "links":  "Szybkie Linki",
-                                   "legal":  "Informacje Prawne",
-                                   "privacy":  "Polityka Prywatności",
-                                   "terms":  "Warunki Usługi",
-                                   "rights":  "© {year} Express Driving Licence. Wszelkie prawa zastrzeżone."
-                               }
+    "metadata": {
+        "title": "Express Driving Licence — Szybkie Prawo Jazdy UK \u0026 Europejskie",
+        "description": "Uzyskaj prawo jazdy zweryfikowane przez DVLA szybciej niż kiedykolwiek. Złóż wniosek online, my zajmiemy się resztą. Dostępne w całej Europie."
+    },
+    "common": {
+        "getStarted": "Rozpocznij",
+        "signIn": "Zaloguj się",
+        "signUp": "Zarejestruj się",
+        "signOut": "Wyloguj się",
+        "loading": "Ładowanie...",
+        "back": "Wstecz",
+        "next": "Dalej",
+        "submit": "Wyślij",
+        "cancel": "Anuluj",
+        "save": "Zapisz",
+        "close": "Zamknij",
+        "confirm": "Potwierdź",
+        "or": "lub",
+        "yes": "Tak",
+        "no": "Nie",
+        "copy": "Kopiuj",
+        "copied": "Skopiowano!",
+        "learnMore": "Dowiedz się więcej",
+        "viewAll": "Zobacz wszystko",
+        "required": "Wymagane"
+    },
+    "nav": {
+        "home": "Strona Główna",
+        "howItWorks": "Jak To Działa",
+        "features": "Zalety",
+        "testimonials": "Opinie",
+        "faq": "FAQ",
+        "apply": "Złóż Wniosek",
+        "dashboard": "Mój Panel",
+        "signIn": "Zaloguj się",
+        "signUp": "Rozpocznij"
+    },
+    "landing": {
+        "hero": {
+            "badge": "Zweryfikowane przez DVLA \u0026 Uznawane w całej Europie",
+            "title": "Twoje Prawo Jazdy,",
+            "titleHighlight": "Szybko i Bez Stresu.",
+            "subtitle": "Koniec z kolejkami. Złóż wniosek online w kilka minut i otrzymaj zweryfikowane przez DVLA prawo jazdy UK prosto pod swój adres — gdziekolwiek w Europie.",
+            "ctaPrimary": "Złóż Wniosek",
+            "ctaSecondary": "Zobacz Jak To Działa",
+            "cardFront": "PRAWO JAZDY",
+            "cardCountry": "Zjednoczone Królestwo Wielkiej Brytanii i Irlandii Północnej",
+            "cardHolder": "Twoje Imię i Nazwisko",
+            "cardDob": "Data Urodzenia",
+            "cardIssued": "Wydane dnia",
+            "cardExpiry": "Ważność",
+            "cardCategories": "Kategorie"
+        },
+        "howItWorks": {
+            "title": "Jak To Działa",
+            "subtitle": "Cztery proste kroki do zweryfikowanego prawa jazdy",
+            "steps": {
+                "1": {
+                    "title": "Wniosek Online",
+                    "desc": "Wypełnij nasz bezpieczny formularz cyfrowy w mniej niż 5 minut. Żadnych papierów, żadnych wizyt."
                 },
-    "auth":  {
-                 "signInTitle":  "Witaj Ponownie",
-                 "signInSubtitle":  "Zaloguj się do swojego konta Express Driving Licence",
-                 "signUpTitle":  "Utwórz Konto",
-                 "signUpSubtitle":  "Rozpocznij wniosek o prawo jazdy już dziś",
-                 "email":  "Adres e-mail",
-                 "password":  "Hasło",
-                 "firstName":  "Imię",
-                 "lastName":  "Nazwisko",
-                 "signInButton":  "Zaloguj się",
-                 "signUpButton":  "Utwórz konto",
-                 "noAccount":  "Nie masz konta?",
-                 "alreadyHaveAccount":  "Masz już konto?",
-                 "signUpLink":  "Utwórz je",
-                 "signInLink":  "Zaloguj się",
-                 "verifyTitle":  "Sprawdź swoją pocztę",
-                 "verifySubtitle":  "Wysłaliśmy 6-cyfrowy kod na adres {email}",
-                 "verifyButton":  "Zweryfikuj e-mail",
-                 "verifyCode":  "Kod weryfikacyjny",
-                 "resend":  "Wyślij kod ponownie",
-                 "backToSignIn":  "Wróć do logowania"
-             },
-    "dashboard":  {
-                      "title":  "Mój Panel",
-                      "welcome":  "Witaj ponownie, {name}",
-                      "myRequests":  "Moje Wnioski",
-                      "newRequest":  "Nowy Wniosek",
-                      "noRequests":  "Nie masz jeszcze żadnych wniosków.",
-                      "noRequestsCta":  "Złóż swój pierwszy wniosek",
-                      "requestId":  "Wniosek nr {id}",
-                      "submittedOn":  "Złożony dnia {date}",
-                      "status":  {
-                                     "pending":  "W Trakcie Sprawdzania",
-                                     "approved":  "Zatwierdzony — Wymagana Płatność",
-                                     "rejected":  "Wniosek Odrzucony",
-                                     "paid":  "Płatność Potwierdzona"
-                                 },
-                      "statusDesc":  {
-                                         "pending":  "Twój wniosek jest sprawdzany przez nasz zespół. Skontaktujemy się z Tobą w ciągu 24–48 godzin.",
-                                         "approved":  "Twój wniosek został zatwierdzony. Przejdź do płatności, aby kontynuować.",
-                                         "rejected":  "Niestety Twój wniosek nie został zatwierdzony.",
-                                         "paid":  "Twoja płatność została potwierdzona. Twoje prawo jazdy jest przetwarzane."
-                                     },
-                      "pay":  "Przejdź do Płatności",
-                      "viewDetails":  "Zobacz Szczegóły"
-                  },
-    "apply":  {
-                  "title":  "Złóż Wniosek o Prawo Jazdy",
-                  "subtitle":  "Wypełnij poniższy formularz. Nasz zespół sprawdzi Twój wniosek w ciągu 24–48 godzin.",
-                  "sections":  {
-                                   "personal":  "Dane Osobowe",
-                                   "contact":  "Dane Kontaktowe",
-                                   "licence":  "Informacje o Prawie Jazdy",
-                                   "additional":  "Dodatkowe Informacje",
-                                   "documents":  "Dokumenty"
-                               },
-                  "fields":  {
-                                 "gender":  "Płeć",
-                                 "genderMale":  "Mężczyzna",
-                                 "genderFemale":  "Kobieta",
-                                 "firstName":  "Imię",
-                                 "lastName":  "Nazwisko",
-                                 "email":  "Adres E-mail",
-                                 "originCountry":  "Kraj Pochodzenia",
-                                 "currentCountry":  "Aktualny Kraj Zamieszkania",
-                                 "city":  "Miasto",
-                                 "canDrive":  "Czy posiadasz obecnie prawo jazdy?",
-                                 "canDriveYes":  "Tak, posiadam prawo jazdy",
-                                 "canDriveNo":  "Nie, nie posiadam prawa jazdy",
-                                 "licenceCategory":  "Wymagana Kategoria Prawa Jazdy",
-                                 "licenceCategoryPlaceholder":  "np. B (Samochód), A (Motocykl), C (Ciężarówka)...",
-                                 "phone":  "Numer Telefonu",
-                                 "phonePlaceholder":  "+48 600 000 000",
-                                 "hasWhatsapp":  "Czy ten numer jest na WhatsApp?",
-                                 "allowWhatsapp":  "Czy możemy kontaktować się z Tobą przez WhatsApp?",
-                                 "comments":  "Dodatkowe Komentarze",
-                                 "commentsPlaceholder":  "Wszelkie dodatkowe informacje istotne dla Twojego wniosku...",
-                                 "dateOfBirth":  "Data urodzenia",
-                                 "nationality":  "Narodowość",
-                                 "address":  "Adres",
-                                 "postalCode":  "Kod pocztowy",
-                                 "previousLicensePlaceholder":  "np. Polska, Niemcy...",
-                                 "documentsIntro":  "Proszę przesłać następujące dokumenty. Akceptowane formaty: JPG, PNG, PDF (maks. 5 MB każdy).",
-                                 "proofOfIdentity":  "Dowód tożsamości",
-                                 "proofOfIdentityHint":  "paszport / dowód osobisty",
-                                 "proofOfAddress":  "Potwierdzenie adresu",
-                                 "proofOfAddressHint":  "rachunek / wyciąg bankowy",
-                                 "photo":  "Zdjęcie paszportowe",
-                                 "photoHint":  "białe tło",
-                                 "uploadClick":  "Kliknij, aby przesłać",
-                                 "uploaded":  "Przesłano",
-                                 "uploadHint":  "JPG · PNG · PDF · maks 5 MB"
-                             },
-                  "categories":  {
-                                     "A":  "A — Motocykl",
-                                     "A1":  "A1 — Lekki Motocykl",
-                                     "A2":  "A2 — Średni Motocykl",
-                                     "B":  "B — Samochód Osobowy",
-                                     "B1":  "B1 — Lekki Czterokołowiec",
-                                     "BE":  "BE — Samochód z przyczepą",
-                                     "C":  "C — Ciężarówka / HGV",
-                                     "C1":  "C1 — Średnia Ciężarówka",
-                                     "CE":  "CE — Ciężarówka z przyczepą",
-                                     "D":  "D — Autobus / Autokar",
-                                     "D1":  "D1 — Minibus",
-                                     "DE":  "DE — Autobus z przyczepą"
-                                 },
-                  "validation":  {
-                                     "required":  "To pole jest wymagane",
-                                     "invalidEmail":  "Proszę wpisać prawidłowy adres e-mail",
-                                     "invalidPhone":  "Proszę wpisać prawidłowy numer telefonu",
-                                     "minLength":  "Wymagane minimum {min} znaków"
-                                 },
-                  "submit":  "Złóż Mój Wniosek",
-                  "submitting":  "Wysyłanie...",
-                  "success":  {
-                                  "title":  "Wniosek Złożony!",
-                                  "message":  "Dziękujemy. Twój wniosek został otrzymany i jest obecnie sprawdzany. Nasz zespół skontaktuje się z Tobą w ciągu 24–48 godzin."
-                              },
-                  "nav":  {
-                              "back":  "Wstecz",
-                              "next":  "Dalej",
-                              "backToDashboard":  "Powrót do panelu"
-                          }
-              }
+                "2": {
+                    "title": "Weryfikacja Dokumentów",
+                    "desc": "Nasi eksperci sprawdzają Twoje dokumenty i kwalifikowalność w ciągu 24–48 godzin."
+                },
+                "3": {
+                    "title": "Przetwarzanie przez DVLA",
+                    "desc": "Składamy Twój wniosek bezpośrednio do DVLA i zajmujemy się całą oficjalną korespondencją."
+                },
+                "4": {
+                    "title": "Odbierz Prawo Jazdy",
+                    "desc": "Twoje zweryfikowane prawo jazdy jest dostarczane pod Twój adres gdziekolwiek w Europie."
+                }
+            }
+        },
+        "features": {
+            "title": "Dlaczego Wybrać Express Driving Licence?",
+            "subtitle": "Wszystko, czego potrzebujesz do sprawnego i bezstresowego wniosku o prawo jazdy",
+            "items": {
+                "fast": {
+                    "title": "Błyskawiczne Przetwarzanie",
+                    "desc": "Wnioski przetwarzane w 24–48 godzin. Koniec z miesiącami oczekiwania na prawo jazdy."
+                },
+                "verified": {
+                    "title": "Zweryfikowane przez DVLA",
+                    "desc": "Każde prawo jazdy jest oficjalnie zweryfikowane przez DVLA. 100% autentyczne i prawnie ważne."
+                },
+                "secure": {
+                    "title": "Bezpieczeństwo Bankowe",
+                    "desc": "Twoje dane osobowe są chronione szyfrowaniem AES-256 i ścisłą zgodnością z RODO."
+                },
+                "support": {
+                    "title": "Wsparcie 24/7",
+                    "desc": "Nasz wielojęzyczny zespół wsparcia jest dostępny całą dobę, 7 dni w tygodniu."
+                },
+                "digital": {
+                    "title": "W Pełni Cyfrowy Proces",
+                    "desc": "Przesyłaj dokumenty cyfrowo. Żadnych wizyt w biurze nie jest wymaganych."
+                },
+                "global": {
+                    "title": "Ogólnoeuropejski Zasięg",
+                    "desc": "Dostarczamy do 28 krajów europejskich. Gdziekolwiek jesteś, dostarczymy Ci prawo jazdy."
+                }
+            }
+        },
+        "stats": {
+            "licenses": "50 000+",
+            "licensesLabel": "Wydanych Praw Jazdy",
+            "success": "98%",
+            "successLabel": "Wskaźnik Sukcesu",
+            "rating": "4,9/5",
+            "ratingLabel": "Ocena Klientów",
+            "countries": "28",
+            "countriesLabel": "Obsługiwanych Krajów"
+        },
+        "testimonials": {
+            "title": "Co Mówią Nasi Klienci",
+            "subtitle": "Tysiące zadowolonych kierowców w całej Europie",
+            "items": {
+                "1": {
+                    "name": "James Mitchell",
+                    "location": "Londyn, Wielka Brytania",
+                    "text": "Początkowo byłem sceptyczny, ale proces przebiegł niezwykle sprawnie. Otrzymałem prawo jazdy w mniej niż tydzień. Absolutnie doskonała usługa!",
+                    "rating": 5
+                },
+                "2": {
+                    "name": "Sophie Dubois",
+                    "location": "Bruksela, Belgia",
+                    "text": "Jako mieszkanka Belgii pilnie potrzebowałam prawa jazdy UK. Express Driving Licence załatwiło wszystko bardzo profesjonalnie. Gorąco polecam!",
+                    "rating": 5
+                },
+                "3": {
+                    "name": "Marco Esposito",
+                    "location": "Mediolan, Włochy",
+                    "text": "Szybko, niezawodnie i przejrzyście. Zespół informował mnie na bieżąco na każdym etapie. Moje prawo jazdy dotarło w idealnym stanie. 5 gwiazdek!",
+                    "rating": 5
+                }
+            }
+        },
+        "faq": {
+            "title": "Często Zadawane Pytania",
+            "subtitle": "Wszystko, co musisz wiedzieć o naszej usłudze",
+            "items": {
+                "1": {
+                    "q": "Czy prawo jazdy jest prawnie ważne?",
+                    "a": "Tak. Każde prawo jazdy wydane za pośrednictwem naszej usługi jest oficjalnie przetworzone i zweryfikowane przez DVLA (Driver and Vehicle Licensing Agency), co czyni je w 100% prawnie ważnym w Wielkiej Brytanii i uznawanym w 28 krajach europejskich."
+                },
+                "2": {
+                    "q": "Jak długo trwa proces?",
+                    "a": "Standardowy czas przetwarzania to 24–48 godzin na weryfikację dokumentów, następnie 3–5 dni roboczych na oficjalne przetwarzanie przez DVLA. Dostawa pod adres zajmuje kolejne 2–5 dni roboczych w zależności od lokalizacji."
+                },
+                "3": {
+                    "q": "Jakie dokumenty muszę dostarczyć?",
+                    "a": "Będziesz potrzebować ważnego paszportu lub dowodu osobistego, aktualnego potwierdzenia adresu (rachunek lub wyciąg bankowy), zdjęcia paszportowego oraz aktualnego rejestru jazdy, jeśli dotyczy."
+                },
+                "4": {
+                    "q": "Czy mogę złożyć wniosek, jeśli mieszkam poza Wielką Brytanią?",
+                    "a": "Absolutnie. Nasza usługa jest przeznaczona dla mieszkańców Europy. Przetwarzamy wnioski ze wszystkich 28 krajów, które obsługujemy, i dostarczamy bezpośrednio pod Twój adres."
+                },
+                "5": {
+                    "q": "Co się stanie, jeśli mój wniosek zostanie odrzucony?",
+                    "a": "W rzadkim przypadku odrzucenia skontaktujemy się z Tobą natychmiast, wyjaśnimy powód i będziemy z Tobą współpracować, aby rozwiązać wszelkie problemy lub zwrócimy pełną kwotę, jeśli nie będziemy mogli kontynuować."
+                },
+                "6": {
+                    "q": "Jak zapłacić za usługę?",
+                    "a": "Akceptujemy bezpieczne płatności kartą (Visa, Mastercard, Amex) z weryfikacją 3D Secure, a także przelewy bankowe. Płatność jest wymagana dopiero po sprawdzeniu i zatwierdzeniu Twojego wniosku."
+                }
+            }
+        },
+        "cta": {
+            "title": "Gotowy na Swoje Prawo Jazdy?",
+            "subtitle": "Dołącz do ponad 50 000 kierowców, którzy zaufali Express Driving Licence. Złóż wniosek już dziś i otrzymaj prawo jazdy w dni, nie miesiące.",
+            "button": "Rozpocznij Mój Wniosek"
+        },
+        "footer": {
+            "tagline": "Szybkie, bezpieczne i zweryfikowane przez DVLA prawa jazdy w całej Europie.",
+            "contact": "Kontakt",
+            "contactEmail": "contact@xpressdrivinglicense.com",
+            "links": "Szybkie Linki",
+            "legal": "Informacje Prawne",
+            "privacy": "Polityka Prywatności",
+            "terms": "Warunki Usługi",
+            "rights": "© {year} Express Driving Licence. Wszelkie prawa zastrzeżone."
+        }
+    },
+    "auth": {
+        "signInTitle": "Witaj Ponownie",
+        "signInSubtitle": "Zaloguj się do swojego konta Express Driving Licence",
+        "signUpTitle": "Utwórz Konto",
+        "signUpSubtitle": "Rozpocznij wniosek o prawo jazdy już dziś",
+        "email": "Adres e-mail",
+        "password": "Hasło",
+        "firstName": "Imię",
+        "lastName": "Nazwisko",
+        "signInButton": "Zaloguj się",
+        "signUpButton": "Utwórz konto",
+        "noAccount": "Nie masz konta?",
+        "alreadyHaveAccount": "Masz już konto?",
+        "signUpLink": "Utwórz je",
+        "signInLink": "Zaloguj się",
+        "verifyTitle": "Sprawdź swoją pocztę",
+        "verifySubtitle": "Wysłaliśmy 6-cyfrowy kod na adres {email}",
+        "verifyButton": "Zweryfikuj e-mail",
+        "verifyCode": "Kod weryfikacyjny",
+        "resend": "Wyślij kod ponownie",
+        "backToSignIn": "Wróć do logowania"
+    },
+    "dashboard": {
+        "title": "Mój Panel",
+        "welcome": "Witaj ponownie, {name}",
+        "myRequests": "Moje Wnioski",
+        "newRequest": "Nowy Wniosek",
+        "noRequests": "Nie masz jeszcze żadnych wniosków.",
+        "noRequestsCta": "Złóż swój pierwszy wniosek",
+        "requestId": "Wniosek nr {id}",
+        "submittedOn": "Złożony dnia {date}",
+        "status": {
+            "pending": "W Trakcie Sprawdzania",
+            "approved": "Zatwierdzony — Wymagana Płatność",
+            "rejected": "Wniosek Odrzucony",
+            "paid": "Płatność Potwierdzona"
+        },
+        "statusDesc": {
+            "pending": "Twój wniosek jest sprawdzany przez nasz zespół. Skontaktujemy się z Tobą w ciągu 24–48 godzin.",
+            "approved": "Twój wniosek został zatwierdzony. Przejdź do płatności, aby kontynuować.",
+            "rejected": "Niestety Twój wniosek nie został zatwierdzony.",
+            "paid": "Twoja płatność została potwierdzona. Twoje prawo jazdy jest przetwarzane."
+        },
+        "pay": "Przejdź do Płatności",
+        "viewDetails": "Zobacz Szczegóły"
+    },
+    "apply": {
+        "title": "Złóż Wniosek o Prawo Jazdy",
+        "subtitle": "Wypełnij poniższy formularz. Nasz zespół sprawdzi Twój wniosek w ciągu 24–48 godzin.",
+        "sections": {
+            "personal": "Dane Osobowe",
+            "contact": "Dane Kontaktowe",
+            "licence": "Informacje o Prawie Jazdy",
+            "additional": "Dodatkowe Informacje",
+            "documents": "Dokumenty"
+        },
+        "fields": {
+            "gender": "Płeć",
+            "genderMale": "Mężczyzna",
+            "genderFemale": "Kobieta",
+            "firstName": "Imię",
+            "lastName": "Nazwisko",
+            "email": "Adres E-mail",
+            "originCountry": "Kraj Pochodzenia",
+            "currentCountry": "Aktualny Kraj Zamieszkania",
+            "city": "Miasto",
+            "canDrive": "Czy posiadasz obecnie prawo jazdy?",
+            "canDriveYes": "Tak, posiadam prawo jazdy",
+            "canDriveNo": "Nie, nie posiadam prawa jazdy",
+            "licenceCategory": "Wymagana Kategoria Prawa Jazdy",
+            "licenceCategoryPlaceholder": "np. B (Samochód), A (Motocykl), C (Ciężarówka)...",
+            "phone": "Numer Telefonu",
+            "phonePlaceholder": "+48 600 000 000",
+            "hasWhatsapp": "Czy ten numer jest na WhatsApp?",
+            "allowWhatsapp": "Czy możemy kontaktować się z Tobą przez WhatsApp?",
+            "comments": "Dodatkowe Komentarze",
+            "commentsPlaceholder": "Wszelkie dodatkowe informacje istotne dla Twojego wniosku...",
+            "dateOfBirth": "Data urodzenia",
+            "nationality": "Narodowość",
+            "address": "Adres",
+            "postalCode": "Kod pocztowy",
+            "previousLicensePlaceholder": "np. Polska, Niemcy...",
+            "documentsIntro": "Proszę przesłać następujące dokumenty. Akceptowane formaty: JPG, PNG, PDF (maks. 5 MB każdy).",
+            "proofOfIdentity": "Dowód tożsamości",
+            "proofOfIdentityHint": "paszport / dowód osobisty",
+            "proofOfAddress": "Potwierdzenie adresu",
+            "proofOfAddressHint": "rachunek / wyciąg bankowy",
+            "photo": "Zdjęcie paszportowe",
+            "photoHint": "białe tło",
+            "uploadClick": "Kliknij, aby przesłać",
+            "uploaded": "Przesłano",
+            "uploadHint": "JPG · PNG · PDF · maks 5 MB"
+        },
+        "categories": {
+            "A": "A — Motocykl",
+            "A1": "A1 — Lekki Motocykl",
+            "A2": "A2 — Średni Motocykl",
+            "B": "B — Samochód Osobowy",
+            "B1": "B1 — Lekki Czterokołowiec",
+            "BE": "BE — Samochód z przyczepą",
+            "C": "C — Ciężarówka / HGV",
+            "C1": "C1 — Średnia Ciężarówka",
+            "CE": "CE — Ciężarówka z przyczepą",
+            "D": "D — Autobus / Autokar",
+            "D1": "D1 — Minibus",
+            "DE": "DE — Autobus z przyczepą"
+        },
+        "validation": {
+            "required": "To pole jest wymagane",
+            "invalidEmail": "Proszę wpisać prawidłowy adres e-mail",
+            "invalidPhone": "Proszę wpisać prawidłowy numer telefonu",
+            "minLength": "Wymagane minimum {min} znaków"
+        },
+        "submit": "Złóż Mój Wniosek",
+        "submitting": "Wysyłanie...",
+        "success": {
+            "title": "Wniosek Złożony!",
+            "message": "Dziękujemy. Twój wniosek został otrzymany i jest obecnie sprawdzany. Nasz zespół skontaktuje się z Tobą w ciągu 24–48 godzin."
+        },
+        "nav": {
+            "back": "Wstecz",
+            "next": "Dalej",
+            "backToDashboard": "Powrót do panelu"
+        }
+    }
 }
