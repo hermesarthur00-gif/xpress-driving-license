@@ -1,18 +1,14 @@
-import { auth } from "@clerk/nextjs/server";
 import { NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
+import { checkIsAdmin } from "@/lib/user";
 
 export async function DELETE(
     req: Request,
     { params }: { params: Promise<{ id: string }> },
 ) {
     try {
-        const { userId } = await auth();
-        if (!userId) {
-            return NextResponse.json(
-                { error: "Non autorisé" },
-                { status: 401 },
-            );
+        if (!(await checkIsAdmin())) {
+            return NextResponse.json({ error: "Forbidden" }, { status: 403 });
         }
 
         const { id } = await params;

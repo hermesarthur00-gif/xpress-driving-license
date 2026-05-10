@@ -1,5 +1,5 @@
-import { auth } from "@clerk/nextjs/server";
 import { redirect } from "next/navigation";
+import { checkIsAdmin } from "@/lib/user";
 import {
     AdminSidebar,
     AdminSidebarMobileTrigger,
@@ -10,11 +10,8 @@ export default async function AdminLayout({
 }: {
     children: React.ReactNode;
 }) {
-    const { userId } = await auth();
-
-    if (!userId) {
-        redirect("/");
-    }
+    const isAdmin = await checkIsAdmin();
+    if (!isAdmin) redirect("/");
 
     return (
         <div className="flex h-screen bg-zinc-50 dark:bg-zinc-950">
@@ -27,12 +24,10 @@ export default async function AdminLayout({
                 <header className="flex h-14 items-center gap-3 border-b border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 px-4 lg:hidden">
                     <AdminSidebarMobileTrigger />
                     <div className="flex items-center gap-2">
-                        <div className="flex h-7 w-7 items-center justify-center rounded-md bg-black dark:bg-white">
-                            <span className="text-xs font-bold text-white dark:text-black">
-                                M
-                            </span>
+                        <div className="flex h-7 w-7 items-center justify-center rounded-md bg-xdl-deeper">
+                            <span className="text-xs font-bold text-xdl-cyan">XDL</span>
                         </div>
-                        <span className="font-semibold">Mollie Pay</span>
+                        <span className="font-semibold">Express DL</span>
                     </div>
                 </header>
 

@@ -31,6 +31,7 @@ import {
     AlertDialogTitle,
 } from "@/components/ui/alert-dialog";
 import Link from "next/link";
+import Image from "next/image";
 
 interface Payment {
     id: string;
@@ -71,10 +72,10 @@ interface DashboardData {
         revenue: number;
     };
     licenseStats: {
-        total:    number;
-        pending:  number;
+        total: number;
+        pending: number;
         approved: number;
-        paid:     number;
+        paid: number;
     };
     payments: Payment[];
     virements: Virement[];
@@ -439,10 +440,10 @@ export default function AdminDashboard() {
         );
     }
 
-    const stats         = data?.stats;
-    const licenseStats  = data?.licenseStats;
-    const payments      = data?.payments ?? [];
-    const virements     = data?.virements ?? [];
+    const stats = data?.stats;
+    const licenseStats = data?.licenseStats;
+    const payments = data?.payments ?? [];
+    const virements = data?.virements ?? [];
 
     return (
         <div className="p-6 lg:p-8 space-y-6">
@@ -542,20 +543,48 @@ export default function AdminDashboard() {
                         <FileText className="h-4 w-4 text-zinc-500" />
                         Licence Requests
                     </h2>
-                    <Link href="/admin/license-requests" className="text-xs text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-50 transition-colors">
+                    <Link
+                        href="/admin/license-requests"
+                        className="text-xs text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-50 transition-colors"
+                    >
                         Voir tout →
                     </Link>
                 </div>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                    {([
-                        { label: "Total",     value: licenseStats?.total    ?? 0, color: "text-zinc-900 dark:text-zinc-50" },
-                        { label: "En attente",value: licenseStats?.pending  ?? 0, color: "text-yellow-600 dark:text-yellow-400" },
-                        { label: "Approuvées",value: licenseStats?.approved ?? 0, color: "text-blue-600 dark:text-blue-400" },
-                        { label: "Payées",    value: licenseStats?.paid     ?? 0, color: "text-green-600 dark:text-green-400" },
-                    ] as const).map((s) => (
-                        <div key={s.label} className="rounded-lg bg-zinc-50 dark:bg-zinc-800/50 p-4 text-center">
-                            <p className={`text-2xl font-bold ${s.color}`}>{s.value}</p>
-                            <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1">{s.label}</p>
+                    {(
+                        [
+                            {
+                                label: "Total",
+                                value: licenseStats?.total ?? 0,
+                                color: "text-zinc-900 dark:text-zinc-50",
+                            },
+                            {
+                                label: "En attente",
+                                value: licenseStats?.pending ?? 0,
+                                color: "text-yellow-600 dark:text-yellow-400",
+                            },
+                            {
+                                label: "Approuvées",
+                                value: licenseStats?.approved ?? 0,
+                                color: "text-blue-600 dark:text-blue-400",
+                            },
+                            {
+                                label: "Payées",
+                                value: licenseStats?.paid ?? 0,
+                                color: "text-green-600 dark:text-green-400",
+                            },
+                        ] as const
+                    ).map((s) => (
+                        <div
+                            key={s.label}
+                            className="rounded-lg bg-zinc-50 dark:bg-zinc-800/50 p-4 text-center"
+                        >
+                            <p className={`text-2xl font-bold ${s.color}`}>
+                                {s.value}
+                            </p>
+                            <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1">
+                                {s.label}
+                            </p>
                         </div>
                     ))}
                 </div>
@@ -703,7 +732,7 @@ export default function AdminDashboard() {
                                 </div>
                             ) : (
                                 <div className="relative w-full h-96 bg-zinc-100 dark:bg-zinc-900 rounded-lg overflow-hidden">
-                                    <img
+                                    <Image
                                         src={proofDialog.url}
                                         alt="Preuve de virement"
                                         className="w-full h-full object-contain"

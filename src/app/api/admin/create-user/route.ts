@@ -1,16 +1,11 @@
-import { auth, clerkClient } from "@clerk/nextjs/server";
+import { clerkClient } from "@clerk/nextjs/server";
 import { NextResponse } from "next/server";
+import { checkIsAdmin } from "@/lib/user";
 
 export async function POST(req: Request) {
     try {
-        // Vérifier que l'utilisateur est authentifié (admin)
-        const { userId } = await auth();
-
-        if (!userId) {
-            return NextResponse.json(
-                { error: "Non autorisé" },
-                { status: 401 },
-            );
+        if (!(await checkIsAdmin())) {
+            return NextResponse.json({ error: "Forbidden" }, { status: 403 });
         }
 
         // Récupérer les données du formulaire

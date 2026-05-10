@@ -1,7 +1,7 @@
-import { auth } from "@clerk/nextjs/server";
 import { NextResponse } from "next/server";
 import { put } from "@vercel/blob";
 import prisma from "@/lib/prisma";
+import { checkIsAdmin } from "@/lib/user";
 import { z } from "zod";
 
 // Schéma de validation
@@ -23,13 +23,8 @@ export const config = {
 // POST - Créer une page de paiement
 export async function POST(req: Request) {
     try {
-        // Vérifier l'authentification
-        const { userId } = await auth();
-        if (!userId) {
-            return NextResponse.json(
-                { error: "Non autorisé" },
-                { status: 401 },
-            );
+        if (!(await checkIsAdmin())) {
+            return NextResponse.json({ error: "Forbidden" }, { status: 403 });
         }
 
         const formData = await req.formData();
@@ -117,12 +112,8 @@ export async function POST(req: Request) {
 // GET - Lister les pages de paiement
 export async function GET(req: Request) {
     try {
-        const { userId } = await auth();
-        if (!userId) {
-            return NextResponse.json(
-                { error: "Non autorisé" },
-                { status: 401 },
-            );
+        if (!(await checkIsAdmin())) {
+            return NextResponse.json({ error: "Forbidden" }, { status: 403 });
         }
 
         const { searchParams } = new URL(req.url);

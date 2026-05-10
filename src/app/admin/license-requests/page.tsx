@@ -1,5 +1,3 @@
-import { auth } from "@clerk/nextjs/server";
-import { redirect } from "next/navigation";
 import Link from "next/link";
 import prisma from "@/lib/prisma";
 import { Badge } from "@/components/ui/badge";
@@ -13,9 +11,6 @@ const STATUS_CFG = {
 } as const;
 
 export default async function LicenseRequestsPage() {
-    const { sessionClaims } = await auth();
-    if (sessionClaims?.publicMetadata?.role !== "admin") redirect("/");
-
     const requests = await prisma.licenseRequest.findMany({
         orderBy: { createdAt: "desc" },
         select: {

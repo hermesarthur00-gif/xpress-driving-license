@@ -5,6 +5,7 @@ import { render } from "@react-email/components";
 import prisma from "@/lib/prisma";
 import ApprovalEmail from "@/emails/approval-email";
 import RejectionEmail from "@/emails/rejection-email";
+import { checkIsAdmin } from "@/lib/user";
 import { z } from "zod";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
@@ -26,8 +27,8 @@ export async function POST(
     req: NextRequest,
     { params }: { params: Promise<{ id: string }> }
 ) {
-    const { userId, sessionClaims } = await auth();
-    if (!userId || sessionClaims?.publicMetadata?.role !== "admin") {
+    const { userId } = await auth();
+    if (!userId || !(await checkIsAdmin())) {
         return NextResponse.json({ error: "Forbidden" }, { status: 403 });
     }
 

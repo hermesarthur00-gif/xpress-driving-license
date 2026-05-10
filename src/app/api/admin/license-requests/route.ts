@@ -1,10 +1,9 @@
-import { auth } from "@clerk/nextjs/server";
 import { NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
+import { checkIsAdmin } from "@/lib/user";
 
 export async function GET() {
-    const { sessionClaims } = await auth();
-    if (sessionClaims?.publicMetadata?.role !== "admin") {
+    if (!(await checkIsAdmin())) {
         return NextResponse.json({ error: "Forbidden" }, { status: 403 });
     }
 

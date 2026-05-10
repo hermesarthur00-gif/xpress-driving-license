@@ -21,15 +21,12 @@ const skipI18nRoute = createRouteMatcher([
 ]);
 
 export default clerkMiddleware(async (auth, req) => {
-    const { userId, sessionClaims } = await auth();
+    const { userId } = await auth();
 
     // Bypass i18n pour pay, api, admin, sign-in, sign-up
     if (skipI18nRoute(req)) {
-        if (isAdminRoute(req)) {
-            const isAdmin = sessionClaims?.publicMetadata?.role === "admin";
-            if (!userId || !isAdmin) {
-                return NextResponse.redirect(new URL("/", req.url));
-            }
+        if (isAdminRoute(req) && !userId) {
+            return NextResponse.redirect(new URL("/", req.url));
         }
         return NextResponse.next();
     }

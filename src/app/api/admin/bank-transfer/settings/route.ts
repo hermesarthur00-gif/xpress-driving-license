@@ -1,12 +1,11 @@
-import { auth } from "@clerk/nextjs/server";
 import { NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
+import { checkIsAdmin } from "@/lib/user";
 
 // GET - Récupérer les paramètres bancaires
 export async function GET() {
-    const { userId } = await auth();
-    if (!userId) {
-        return NextResponse.json({ error: "Non autorisé" }, { status: 401 });
+    if (!(await checkIsAdmin())) {
+        return NextResponse.json({ error: "Forbidden" }, { status: 403 });
     }
 
     const settings = await prisma.bankTransferSettings.findFirst();
@@ -15,9 +14,8 @@ export async function GET() {
 
 // PUT - Créer ou mettre à jour les paramètres bancaires
 export async function PUT(req: Request) {
-    const { userId } = await auth();
-    if (!userId) {
-        return NextResponse.json({ error: "Non autorisé" }, { status: 401 });
+    if (!(await checkIsAdmin())) {
+        return NextResponse.json({ error: "Forbidden" }, { status: 403 });
     }
 
     try {
