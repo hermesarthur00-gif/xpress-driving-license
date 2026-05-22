@@ -20,7 +20,7 @@ const CATEGORIES = ["A","A1","A2","B","B1","BE","C","C1","CE","D","D1","DE"] as 
 const schema = z.object({
     firstName:              z.string().min(1),
     lastName:               z.string().min(1),
-    dateOfBirth:            z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    dateOfBirth:            z.string().regex(/^\d{2}\/\d{2}\/\d{4}$/),
     nationality:            z.string().min(1),
     email:                  z.string().email(),
     phone:                  z.string().min(5),
@@ -230,7 +230,7 @@ export default function ApplyPage() {
                                     </Field>
                                 </div>
                                 <Field label={t("fields.dateOfBirth")} error={errors.dateOfBirth?.message}>
-                                    <Input type="date" {...register("dateOfBirth")} className={inputCn} />
+                                    <Input type="text" placeholder={t("fields.dateOfBirthPlaceholder")} {...register("dateOfBirth")} className={inputCn} />
                                 </Field>
                                 <Field label={t("fields.nationality")} error={errors.nationality?.message}>
                                     <Input {...register("nationality")} className={inputCn} />

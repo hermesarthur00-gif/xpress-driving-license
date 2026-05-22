@@ -1,5 +1,8 @@
+"use client";
+
 import { useTranslations } from "next-intl";
 import { Card, CardContent } from "@/components/ui/card";
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import { Star } from "lucide-react";
 
 function Stars({ count }: { count: number }) {
@@ -26,7 +29,6 @@ const avatarGradients = [
 export default function LandingTestimonials() {
     const t = useTranslations("landing.testimonials");
     const items = [1, 2, 3] as const;
-
     return (
         <section id="testimonials" className="py-24 px-4 md:px-6 bg-xdl-dark">
             <div className="max-w-6xl mx-auto">
@@ -42,46 +44,54 @@ export default function LandingTestimonials() {
                     </p>
                 </div>
 
-                <div className="grid md:grid-cols-3 gap-6">
-                    {items.map((num, i) => {
-                        const name: string = t(`items.${num}.name`);
-                        const initials = name
-                            .split(" ")
-                            .map((n) => n[0])
-                            .join("")
-                            .toUpperCase()
-                            .slice(0, 2);
+                <Carousel
+                    opts={{ align: "start", loop: true }}
+                    className="w-full"
+                >
+                    <CarouselContent className="-ml-4">
+                        {items.map((num, i) => {
+                            const name: string = t(`items.${num}.name`);
+                            const initials = name
+                                .split(" ")
+                                .map((n) => n[0])
+                                .join("")
+                                .toUpperCase()
+                                .slice(0, 2);
 
-                        return (
-                            <Card
-                                key={num}
-                                className="bg-xdl-card/50 border-xdl-cyan/10 backdrop-blur-sm hover:border-xdl-cyan/25 hover:shadow-lg hover:shadow-xdl-cyan/5 hover:-translate-y-0.5 transition-all"
-                            >
-                                <CardContent className="p-6 flex flex-col gap-4">
-                                    <Stars count={5} />
-                                    <p className="text-sm text-xdl-text/65 leading-relaxed flex-1">
-                                        &ldquo;{t(`items.${num}.text`)}&rdquo;
-                                    </p>
-                                    <div className="flex items-center gap-3 pt-2 border-t border-xdl-text/5">
-                                        <div
-                                            className={`w-10 h-10 rounded-full bg-linear-to-br ${avatarGradients[i]} flex items-center justify-center text-black font-bold text-sm shrink-0`}
-                                        >
-                                            {initials}
-                                        </div>
-                                        <div>
-                                            <p className="text-sm font-semibold text-xdl-text">
-                                                {name}
+                            return (
+                                <CarouselItem key={num} className="pl-4 md:basis-1/2 lg:basis-1/3">
+                                    <Card className="bg-xdl-card/50 border-xdl-cyan/10 backdrop-blur-sm hover:border-xdl-cyan/25 hover:shadow-lg hover:shadow-xdl-cyan/5 transition-all h-full">
+                                        <CardContent className="p-6 flex flex-col gap-4 h-full">
+                                            <Stars count={5} />
+                                            <p className="text-sm text-xdl-text/65 leading-relaxed flex-1">
+                                                &ldquo;{t(`items.${num}.text`)}&rdquo;
                                             </p>
-                                            <p className="text-xs text-xdl-text/40">
-                                                {t(`items.${num}.location`)}
-                                            </p>
-                                        </div>
-                                    </div>
-                                </CardContent>
-                            </Card>
-                        );
-                    })}
-                </div>
+                                            <div className="flex items-center gap-3 pt-2 border-t border-xdl-text/5">
+                                                <div
+                                                    className={`w-10 h-10 rounded-full bg-linear-to-br ${avatarGradients[i]} flex items-center justify-center text-black font-bold text-sm shrink-0`}
+                                                >
+                                                    {initials}
+                                                </div>
+                                                <div>
+                                                    <p className="text-sm font-semibold text-xdl-text">
+                                                        {name}
+                                                    </p>
+                                                    <p className="text-xs text-xdl-text/40">
+                                                        {t(`items.${num}.location`)}
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </CardContent>
+                                    </Card>
+                                </CarouselItem>
+                            );
+                        })}
+                    </CarouselContent>
+                    <div className="flex justify-center gap-4 mt-8">
+                        <CarouselPrevious className="relative left-0 top-0 translate-y-0 border-xdl-cyan/30 text-xdl-text/60 hover:border-xdl-cyan hover:text-xdl-cyan hover:bg-xdl-cyan/10" />
+                        <CarouselNext className="relative right-0 top-0 translate-y-0 border-xdl-cyan/30 text-xdl-text/60 hover:border-xdl-cyan hover:text-xdl-cyan hover:bg-xdl-cyan/10" />
+                    </div>
+                </Carousel>
             </div>
         </section>
     );

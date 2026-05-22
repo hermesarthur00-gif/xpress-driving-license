@@ -1,0 +1,18 @@
+- le chargement pour la parti formulaire c'est lent ( donc vous allez optimiser ça)
+- au niveau des dates de naissance on n'a pas la main pour saisir (un champs sans calendar pour saisir directement)
+- toute les expressions du genre ( avoir permis de conduire en 24h ou 48h et tout a enlever, ) on veut pas de délai. Enlevé toute les délai pour le site web
+- les formulaires, ce ne serai pas trop demander comme information ? , je pense qu'on vas enlevé quelques ligne (toute les parti ou il y a demande de relevé bancaire, résidence de domicile et tout a enlevé.)
+- la parti ou vous demandez justificatif de domicile et tout tout vous allez juste mettre 3 chose , ( une photo d'identité (Photo 4×4), la photo de leurs carte d'identité et la photo de leurs signature)
+- le site manque de texte , on vas augmenter beaucoup de texte encore
+- pour la page de paiement il faut qu'on les rassure quelque part que leur informations son sécurité et protégé comme sur tout les site normal quoi , il faut les rassurer pas de doute.
+- on vas crée un FAQ complet avec tout les informations nécessaires.
+- au niveau des questions, il faut qu'on pose des questions pertinent.
+- expressions ''No tests, no stress, just results”'' c'est trop brutal, enlevé ça ''
+- le site est pauvre de contenu donc on vas rajouter
+- peut-être ajouter un tableau de bord complet pour le client, suivi de dossier, notifications, statu de traitement genre ajouter un dashboard complet pour les clients
+- ajouter des réseau sociaux (footer)
+- bon le pied de page et mention légale vous allez le faire ça c'est important
+- un peu d'animation et de photo, ( de l'équipe, du bureau et tout quoi )
+- pour les témoignages on peut pas faire mieux que des truck statique sur le site ? (animer tout ça avec des carousel)
+- il faut des questions pertinent et claire
+- même après la traduction il y a des truck qui sont toujours en anglais essayer de revoir ça.

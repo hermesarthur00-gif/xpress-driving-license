@@ -1,312 +1,313 @@
-{
-    "metadata": {
-        "title": "Express Driving Licence — Snel UK \u0026 Europees Rijbewijs",
-        "description": "Ontvang uw DVLA-geverifieerd rijbewijs sneller dan ooit. Vraag online aan, wij regelen de rest. Beschikbaar in heel Europa."
-    },
-    "common": {
-        "getStarted": "Aan de slag",
-        "signIn": "Inloggen",
-        "signUp": "Registreren",
-        "signOut": "Uitloggen",
-        "loading": "Laden...",
-        "back": "Terug",
-        "next": "Volgende",
-        "submit": "Verzenden",
-        "cancel": "Annuleren",
-        "save": "Opslaan",
-        "close": "Sluiten",
-        "confirm": "Bevestigen",
-        "or": "of",
-        "yes": "Ja",
-        "no": "Nee",
-        "copy": "Kopiëren",
-        "copied": "Gekopieerd!",
-        "learnMore": "Meer informatie",
-        "viewAll": "Alles bekijken",
-        "required": "Verplicht"
-    },
-    "nav": {
-        "home": "Home",
-        "howItWorks": "Hoe Het Werkt",
-        "features": "Voordelen",
-        "testimonials": "Recensies",
-        "faq": "FAQ",
-        "apply": "Nu Aanvragen",
-        "dashboard": "Mijn Omgeving",
-        "signIn": "Inloggen",
-        "signUp": "Aan de slag"
-    },
-    "landing": {
-        "hero": {
-            "badge": "DVLA-Geverifieerd \u0026 Erkend in heel Europa",
-            "title": "Uw Rijbewijs,",
-            "titleHighlight": "Snel Geregeld.",
-            "subtitle": "Geen wachtrijen meer. Vraag online aan in minuten en ontvang uw DVLA-geverifieerd UK rijbewijs rechtstreeks thuis — overal in Europa.",
-            "ctaPrimary": "Nu Aanvragen",
-            "ctaSecondary": "Bekijk Hoe Het Werkt",
-            "cardFront": "RIJBEWIJS",
-            "cardCountry": "Verenigd Koninkrijk van Groot-Brittannië en Noord-Ierland",
-            "cardHolder": "Uw Naam Hier",
-            "cardDob": "Geboortedatum",
-            "cardIssued": "Afgegeven op",
-            "cardExpiry": "Vervaldatum",
-            "cardCategories": "Categorieën"
-        },
-        "howItWorks": {
-            "title": "Hoe Het Werkt",
-            "subtitle": "Vier eenvoudige stappen naar uw geverifieerd rijbewijs",
-            "steps": {
-                "1": {
-                    "title": "Online Aanvragen",
-                    "desc": "Vul ons beveiligd digitaal formulier in minder dan 5 minuten in. Geen papierwerk, geen kantoorbezoek."
+﻿{
+    "metadata":  {
+                     "title":  "Express Driving Licence — Snel UK \u0026 Europees Rijbewijs",
+                     "description":  "Ontvang uw DVLA-geverifieerd rijbewijs sneller dan ooit. Vraag online aan, wij regelen de rest. Beschikbaar in heel Europa."
+                 },
+    "common":  {
+                   "getStarted":  "Aan de slag",
+                   "signIn":  "Inloggen",
+                   "signUp":  "Registreren",
+                   "signOut":  "Uitloggen",
+                   "loading":  "Laden...",
+                   "back":  "Terug",
+                   "next":  "Volgende",
+                   "submit":  "Verzenden",
+                   "cancel":  "Annuleren",
+                   "save":  "Opslaan",
+                   "close":  "Sluiten",
+                   "confirm":  "Bevestigen",
+                   "or":  "of",
+                   "yes":  "Ja",
+                   "no":  "Nee",
+                   "copy":  "Kopiëren",
+                   "copied":  "Gekopieerd!",
+                   "learnMore":  "Meer informatie",
+                   "viewAll":  "Alles bekijken",
+                   "required":  "Verplicht"
+               },
+    "nav":  {
+                "home":  "Home",
+                "howItWorks":  "Hoe Het Werkt",
+                "features":  "Voordelen",
+                "testimonials":  "Recensies",
+                "faq":  "FAQ",
+                "apply":  "Nu Aanvragen",
+                "dashboard":  "Mijn Omgeving",
+                "signIn":  "Inloggen",
+                "signUp":  "Aan de slag"
+            },
+    "landing":  {
+                    "hero":  {
+                                 "badge":  "DVLA-Geverifieerd \u0026 Erkend in heel Europa",
+                                 "title":  "Uw Rijbewijs,",
+                                 "titleHighlight":  "Snel Geregeld.",
+                                 "subtitle":  "Geen wachtrijen meer. Vraag online aan in minuten en ontvang uw DVLA-geverifieerd UK rijbewijs rechtstreeks thuis — overal in Europa.",
+                                 "ctaPrimary":  "Nu Aanvragen",
+                                 "ctaSecondary":  "Bekijk Hoe Het Werkt",
+                                 "cardFront":  "RIJBEWIJS",
+                                 "cardCountry":  "Verenigd Koninkrijk van Groot-Brittannië en Noord-Ierland",
+                                 "cardHolder":  "Uw Naam Hier",
+                                 "cardDob":  "Geboortedatum",
+                                 "cardIssued":  "Afgegeven op",
+                                 "cardExpiry":  "Vervaldatum",
+                                 "cardCategories":  "Categorieën"
+                             },
+                    "howItWorks":  {
+                                       "title":  "Hoe Het Werkt",
+                                       "subtitle":  "Vier eenvoudige stappen naar uw geverifieerd rijbewijs",
+                                       "steps":  {
+                                                     "1":  {
+                                                               "title":  "Online Aanvragen",
+                                                               "desc":  "Vul ons beveiligd digitaal formulier in minder dan 5 minuten in. Geen papierwerk, geen kantoorbezoek."
+                                                           },
+                                                     "2":  {
+                                                               "title":  "Documentencontrole",
+                                                               "desc":  "Onze experts verifiëren uw documenten en geschiktheid binnen 24–48 uur."
+                                                           },
+                                                     "3":  {
+                                                               "title":  "DVLA-Verwerking",
+                                                               "desc":  "We dienen uw aanvraag rechtstreeks in bij de DVLA en verwerken alle officiële correspondentie."
+                                                           },
+                                                     "4":  {
+                                                               "title":  "Ontvang Uw Rijbewijs",
+                                                               "desc":  "Uw geverifieerd rijbewijs wordt afgeleverd op uw adres, overal in Europa."
+                                                           }
+                                                 }
+                                   },
+                    "features":  {
+                                     "title":  "Waarom Express Driving Licence Kiezen?",
+                                     "subtitle":  "Alles wat u nodig heeft voor een vlotte, stressvrije rijbewijsaanvraag",
+                                     "items":  {
+                                                   "fast":  {
+                                                                "title":  "Razendsnelle Verwerking",
+                                                                "desc":  "Aanvragen verwerkt binnen 24–48 uur. Geen maanden meer wachten op uw rijbewijs."
+                                                            },
+                                                   "verified":  {
+                                                                    "title":  "DVLA-Geverifieerd",
+                                                                    "desc":  "Elk rijbewijs is officieel geverifieerd door de DVLA. 100% authentiek en wettelijk geldig."
+                                                                },
+                                                   "secure":  {
+                                                                  "title":  "Bankbeveiliging",
+                                                                  "desc":  "Uw persoonlijke gegevens worden beschermd met AES-256-encryptie en strikte AVG-naleving."
+                                                              },
+                                                   "support":  {
+                                                                   "title":  "7/7 Klantenservice",
+                                                                   "desc":  "Ons meertalige ondersteuningsteam is dag en nacht beschikbaar om u te helpen."
+                                                               },
+                                                   "digital":  {
+                                                                   "title":  "Volledig Digitaal Proces",
+                                                                   "desc":  "Upload uw documenten digitaal. Geen fysiek kantoorbezoek vereist."
+                                                               },
+                                                   "global":  {
+                                                                  "title":  "Pan-Europese Dekking",
+                                                                  "desc":  "We leveren in 28 Europese landen. Waar u ook bent, wij bezorgen u uw rijbewijs."
+                                                              }
+                                               }
+                                 },
+                    "stats":  {
+                                  "licenses":  "50.000+",
+                                  "licensesLabel":  "Rijbewijzen Uitgegeven",
+                                  "success":  "98%",
+                                  "successLabel":  "Succespercentage",
+                                  "rating":  "4,9/5",
+                                  "ratingLabel":  "Klantbeoordeling",
+                                  "countries":  "28",
+                                  "countriesLabel":  "Landen Gedekt"
+                              },
+                    "testimonials":  {
+                                         "title":  "Wat Onze Klanten Zeggen",
+                                         "subtitle":  "Duizenden tevreden bestuurders in heel Europa",
+                                         "items":  {
+                                                       "1":  {
+                                                                 "name":  "James Mitchell",
+                                                                 "location":  "Londen, Verenigd Koninkrijk",
+                                                                 "text":  "Ik was eerst sceptisch, maar het proces verliep ongelooflijk soepel. Ik ontving mijn rijbewijs in minder dan een week. Absolute topservice!",
+                                                                 "rating":  5
+                                                             },
+                                                       "2":  {
+                                                                 "name":  "Sophie Dubois",
+                                                                 "location":  "Brussel, België",
+                                                                 "text":  "Als Belgische inwoner had ik dringend een UK rijbewijs nodig. Express Driving Licence regelde alles professioneel. Sterk aanbevolen!",
+                                                                 "rating":  5
+                                                             },
+                                                       "3":  {
+                                                                 "name":  "Marco Esposito",
+                                                                 "location":  "Milaan, Italië",
+                                                                 "text":  "Snel, betrouwbaar en transparant. Het team hield me bij elke stap op de hoogte. Mijn rijbewijs arriveerde in perfecte staat. 5 sterren!",
+                                                                 "rating":  5
+                                                             }
+                                                   }
+                                     },
+                    "faq":  {
+                                "title":  "Veelgestelde Vragen",
+                                "subtitle":  "Alles wat u moet weten over onze service",
+                                "items":  {
+                                              "1":  {
+                                                        "q":  "Is het rijbewijs wettelijk geldig?",
+                                                        "a":  "Ja. Elk via onze service uitgegeven rijbewijs wordt officieel verwerkt en geverifieerd door de DVLA (Driver and Vehicle Licensing Agency), waardoor het 100% wettelijk geldig is in het Verenigd Koninkrijk en erkend wordt in 28 Europese landen."
+                                                    },
+                                              "2":  {
+                                                        "q":  "Hoe lang duurt het proces?",
+                                                        "a":  "De verwerkingstijd varieert per aanvraag. We behandelen elke zaak zo snel mogelijk en houden u op de hoogte van elke stap."
+                                                    },
+                                              "3":  {
+                                                        "q":  "Welke documenten moet ik aanleveren?",
+                                                        "a":  "U heeft drie documenten nodig: een pasfoto 4×4 (witte achtergrond), een foto van uw identiteitsbewijs (identiteitskaart of paspoort) en een foto van uw handtekening."
+                                                    },
+                                              "4":  {
+                                                        "q":  "Kan ik aanvragen als ik buiten het Verenigd Koninkrijk woon?",
+                                                        "a":  "Absoluut. Onze service is ontworpen voor Europese inwoners. We verwerken aanvragen uit alle 28 landen die we dekken en leveren rechtstreeks aan uw adres."
+                                                    },
+                                              "5":  {
+                                                        "q":  "Wat gebeurt er als mijn aanvraag wordt afgewezen?",
+                                                        "a":  "In het zeldzame geval van een afwijzing nemen we onmiddellijk contact met u op, leggen we de reden uit en werken we met u samen om problemen op te lossen of een volledige terugbetaling te geven als we niet kunnen doorgaan."
+                                                    },
+                                              "6":  {
+                                                        "q":  "Hoe betaal ik voor de service?",
+                                                        "a":  "We accepteren veilige kaartbetalingen (Visa, Mastercard, Amex) met 3D Secure-verificatie, evenals bankoverschrijvingen. Betaling is pas vereist nadat uw aanvraag is beoordeeld en goedgekeurd."
+                                                    }
+                                          }
+                            },
+                    "cta":  {
+                                "title":  "Klaar om Uw Rijbewijs te Ontvangen?",
+                                "subtitle":  "Sluit u aan bij meer dan 50.000 bestuurders die Express Driving Licence vertrouwen. Vraag vandaag uw rijbewijs aan.",
+                                "button":  "Mijn Aanvraag Starten"
+                            },
+                    "footer":  {
+                                   "tagline":  "Snelle, veilige en DVLA-geverifieerde rijbewijzen in heel Europa.",
+                                   "contact":  "Contact",
+                                   "contactEmail":  "contact@xpressdrivinglicense.com",
+                                   "links":  "Snelle Links",
+                                   "legal":  "Juridisch",
+                                   "privacy":  "Privacybeleid",
+                                   "terms":  "Gebruiksvoorwaarden",
+                                   "rights":  "© {year} Express Driving Licence. Alle rechten voorbehouden."
+                               }
                 },
-                "2": {
-                    "title": "Documentencontrole",
-                    "desc": "Onze experts verifiëren uw documenten en geschiktheid binnen 24–48 uur."
-                },
-                "3": {
-                    "title": "DVLA-Verwerking",
-                    "desc": "We dienen uw aanvraag rechtstreeks in bij de DVLA en verwerken alle officiële correspondentie."
-                },
-                "4": {
-                    "title": "Ontvang Uw Rijbewijs",
-                    "desc": "Uw geverifieerd rijbewijs wordt afgeleverd op uw adres, overal in Europa."
-                }
-            }
-        },
-        "features": {
-            "title": "Waarom Express Driving Licence Kiezen?",
-            "subtitle": "Alles wat u nodig heeft voor een vlotte, stressvrije rijbewijsaanvraag",
-            "items": {
-                "fast": {
-                    "title": "Razendsnelle Verwerking",
-                    "desc": "Aanvragen verwerkt binnen 24–48 uur. Geen maanden meer wachten op uw rijbewijs."
-                },
-                "verified": {
-                    "title": "DVLA-Geverifieerd",
-                    "desc": "Elk rijbewijs is officieel geverifieerd door de DVLA. 100% authentiek en wettelijk geldig."
-                },
-                "secure": {
-                    "title": "Bankbeveiliging",
-                    "desc": "Uw persoonlijke gegevens worden beschermd met AES-256-encryptie en strikte AVG-naleving."
-                },
-                "support": {
-                    "title": "24/7 Klantenservice",
-                    "desc": "Ons meertalige ondersteuningsteam is dag en nacht beschikbaar om u te helpen."
-                },
-                "digital": {
-                    "title": "Volledig Digitaal Proces",
-                    "desc": "Upload uw documenten digitaal. Geen fysiek kantoorbezoek vereist."
-                },
-                "global": {
-                    "title": "Pan-Europese Dekking",
-                    "desc": "We leveren in 28 Europese landen. Waar u ook bent, wij bezorgen u uw rijbewijs."
-                }
-            }
-        },
-        "stats": {
-            "licenses": "50.000+",
-            "licensesLabel": "Rijbewijzen Uitgegeven",
-            "success": "98%",
-            "successLabel": "Succespercentage",
-            "rating": "4,9/5",
-            "ratingLabel": "Klantbeoordeling",
-            "countries": "28",
-            "countriesLabel": "Landen Gedekt"
-        },
-        "testimonials": {
-            "title": "Wat Onze Klanten Zeggen",
-            "subtitle": "Duizenden tevreden bestuurders in heel Europa",
-            "items": {
-                "1": {
-                    "name": "James Mitchell",
-                    "location": "Londen, Verenigd Koninkrijk",
-                    "text": "Ik was eerst sceptisch, maar het proces verliep ongelooflijk soepel. Ik ontving mijn rijbewijs in minder dan een week. Absolute topservice!",
-                    "rating": 5
-                },
-                "2": {
-                    "name": "Sophie Dubois",
-                    "location": "Brussel, België",
-                    "text": "Als Belgische inwoner had ik dringend een UK rijbewijs nodig. Express Driving Licence regelde alles professioneel. Sterk aanbevolen!",
-                    "rating": 5
-                },
-                "3": {
-                    "name": "Marco Esposito",
-                    "location": "Milaan, Italië",
-                    "text": "Snel, betrouwbaar en transparant. Het team hield me bij elke stap op de hoogte. Mijn rijbewijs arriveerde in perfecte staat. 5 sterren!",
-                    "rating": 5
-                }
-            }
-        },
-        "faq": {
-            "title": "Veelgestelde Vragen",
-            "subtitle": "Alles wat u moet weten over onze service",
-            "items": {
-                "1": {
-                    "q": "Is het rijbewijs wettelijk geldig?",
-                    "a": "Ja. Elk via onze service uitgegeven rijbewijs wordt officieel verwerkt en geverifieerd door de DVLA (Driver and Vehicle Licensing Agency), waardoor het 100% wettelijk geldig is in het Verenigd Koninkrijk en erkend wordt in 28 Europese landen."
-                },
-                "2": {
-                    "q": "Hoe lang duurt het proces?",
-                    "a": "Onze standaard verwerkingstijd is 24–48 uur voor documentencontrole, gevolgd door 3–5 werkdagen voor officiële DVLA-verwerking. De bezorging op uw adres duurt nog eens 2–5 werkdagen afhankelijk van uw locatie."
-                },
-                "3": {
-                    "q": "Welke documenten moet ik aanleveren?",
-                    "a": "U heeft een geldig paspoort of identiteitsbewijs nodig, een recent adresbewijs (rekening of bankafschrift), een pasfoto en uw huidig rijbewijs indien van toepassing."
-                },
-                "4": {
-                    "q": "Kan ik aanvragen als ik buiten het Verenigd Koninkrijk woon?",
-                    "a": "Absoluut. Onze service is ontworpen voor Europese inwoners. We verwerken aanvragen uit alle 28 landen die we dekken en leveren rechtstreeks aan uw adres."
-                },
-                "5": {
-                    "q": "Wat gebeurt er als mijn aanvraag wordt afgewezen?",
-                    "a": "In het zeldzame geval van een afwijzing nemen we onmiddellijk contact met u op, leggen we de reden uit en werken we met u samen om problemen op te lossen of een volledige terugbetaling te geven als we niet kunnen doorgaan."
-                },
-                "6": {
-                    "q": "Hoe betaal ik voor de service?",
-                    "a": "We accepteren veilige kaartbetalingen (Visa, Mastercard, Amex) met 3D Secure-verificatie, evenals bankoverschrijvingen. Betaling is pas vereist nadat uw aanvraag is beoordeeld en goedgekeurd."
-                }
-            }
-        },
-        "cta": {
-            "title": "Klaar om Uw Rijbewijs te Ontvangen?",
-            "subtitle": "Sluit u aan bij meer dan 50.000 bestuurders die Express Driving Licence vertrouwden. Vraag vandaag aan en ontvang uw rijbewijs binnen dagen, niet maanden.",
-            "button": "Mijn Aanvraag Starten"
-        },
-        "footer": {
-            "tagline": "Snelle, veilige en DVLA-geverifieerde rijbewijzen in heel Europa.",
-            "contact": "Contact",
-            "contactEmail": "contact@xpressdrivinglicense.com",
-            "links": "Snelle Links",
-            "legal": "Juridisch",
-            "privacy": "Privacybeleid",
-            "terms": "Gebruiksvoorwaarden",
-            "rights": "© {year} Express Driving Licence. Alle rechten voorbehouden."
-        }
-    },
-    "auth": {
-        "signInTitle": "Welkom Terug",
-        "signInSubtitle": "Log in op uw Express Driving Licence account",
-        "signUpTitle": "Uw Account Aanmaken",
-        "signUpSubtitle": "Start vandaag nog uw rijbewijsaanvraag",
-        "email": "E-mailadres",
-        "password": "Wachtwoord",
-        "firstName": "Voornaam",
-        "lastName": "Achternaam",
-        "signInButton": "Inloggen",
-        "signUpButton": "Account aanmaken",
-        "noAccount": "Nog geen account?",
-        "alreadyHaveAccount": "Al een account?",
-        "signUpLink": "Maak er een aan",
-        "signInLink": "Inloggen",
-        "verifyTitle": "Controleer uw e-mail",
-        "verifySubtitle": "We hebben een 6-cijferige code gestuurd naar {email}",
-        "verifyButton": "E-mail verifiëren",
-        "verifyCode": "Verificatiecode",
-        "resend": "Code opnieuw verzenden",
-        "backToSignIn": "Terug naar inloggen"
-    },
-    "dashboard": {
-        "title": "Mijn Omgeving",
-        "welcome": "Welkom terug, {name}",
-        "myRequests": "Mijn Aanvragen",
-        "newRequest": "Nieuwe Aanvraag",
-        "noRequests": "U heeft nog geen aanvragen.",
-        "noRequestsCta": "Mijn eerste aanvraag starten",
-        "requestId": "Aanvraag nr. {id}",
-        "submittedOn": "Ingediend op {date}",
-        "status": {
-            "pending": "In Beoordeling",
-            "approved": "Goedgekeurd — Betaling Vereist",
-            "rejected": "Aanvraag Afgewezen",
-            "paid": "Betaling Bevestigd"
-        },
-        "statusDesc": {
-            "pending": "Uw aanvraag wordt beoordeeld door ons team. We nemen binnen 24–48 uur contact met u op.",
-            "approved": "Uw aanvraag is goedgekeurd. Ga door naar betaling om verder te gaan.",
-            "rejected": "Helaas is uw aanvraag niet goedgekeurd.",
-            "paid": "Uw betaling is bevestigd. Uw rijbewijs wordt verwerkt."
-        },
-        "pay": "Doorgaan naar Betaling",
-        "viewDetails": "Details Bekijken"
-    },
-    "apply": {
-        "title": "Uw Rijbewijs Aanvragen",
-        "subtitle": "Vul het onderstaande formulier in. Ons team beoordeelt uw aanvraag binnen 24–48 uur.",
-        "sections": {
-            "personal": "Persoonlijke Gegevens",
-            "contact": "Contactgegevens",
-            "licence": "Rijbewijs Informatie",
-            "additional": "Aanvullende Informatie",
-            "documents": "Documenten"
-        },
-        "fields": {
-            "gender": "Geslacht",
-            "genderMale": "Man",
-            "genderFemale": "Vrouw",
-            "firstName": "Voornaam",
-            "lastName": "Achternaam",
-            "email": "E-mailadres",
-            "originCountry": "Land van Herkomst",
-            "currentCountry": "Huidig Woonland",
-            "city": "Stad",
-            "canDrive": "Heeft u momenteel een rijbewijs?",
-            "canDriveYes": "Ja, ik heb een rijbewijs",
-            "canDriveNo": "Nee, ik heb geen rijbewijs",
-            "licenceCategory": "Gewenste Rijbewijscategorie",
-            "licenceCategoryPlaceholder": "bijv. B (Auto), A (Motor), C (Vrachtwagen)...",
-            "phone": "Telefoonnummer",
-            "phonePlaceholder": "+31 6 00000000",
-            "hasWhatsapp": "Staat dit nummer op WhatsApp?",
-            "allowWhatsapp": "Mogen wij u via WhatsApp contacteren?",
-            "comments": "Aanvullende Opmerkingen",
-            "commentsPlaceholder": "Aanvullende informatie die relevant is voor uw aanvraag...",
-            "dateOfBirth": "Geboortedatum",
-            "nationality": "Nationaliteit",
-            "address": "Adres",
-            "postalCode": "Postcode",
-            "previousLicensePlaceholder": "bijv. Nederland, België...",
-            "documentsIntro": "Upload de volgende documenten. Geaccepteerde formaten: JPG, PNG, PDF (max. 5 MB per bestand).",
-            "proofOfIdentity": "Identiteitsbewijs",
-            "proofOfIdentityHint": "paspoort / identiteitskaart",
-            "proofOfAddress": "Adresbewijs",
-            "proofOfAddressHint": "rekening / bankafschrift",
-            "photo": "Pasfoto",
-            "photoHint": "witte achtergrond",
-            "uploadClick": "Klik om te uploaden",
-            "uploaded": "Geüpload",
-            "uploadHint": "JPG · PNG · PDF · max 5 MB"
-        },
-        "categories": {
-            "A": "A — Motorfiets",
-            "A1": "A1 — Lichte Motorfiets",
-            "A2": "A2 — Middelzware Motorfiets",
-            "B": "B — Personenauto",
-            "B1": "B1 — Lichte Vierwieler",
-            "BE": "BE — Auto met aanhanger",
-            "C": "C — Vrachtwagen / HGV",
-            "C1": "C1 — Middelzware Vrachtwagen",
-            "CE": "CE — Vrachtwagen met aanhanger",
-            "D": "D — Bus / Touringcar",
-            "D1": "D1 — Minibus",
-            "DE": "DE — Bus met aanhanger"
-        },
-        "validation": {
-            "required": "Dit veld is verplicht",
-            "invalidEmail": "Voer een geldig e-mailadres in",
-            "invalidPhone": "Voer een geldig telefoonnummer in",
-            "minLength": "Minimaal {min} tekens vereist"
-        },
-        "submit": "Mijn Aanvraag Indienen",
-        "submitting": "Wordt ingediend...",
-        "success": {
-            "title": "Aanvraag Ingediend!",
-            "message": "Dank u. Uw aanvraag is ontvangen en wordt momenteel beoordeeld. Ons team neemt binnen 24–48 uur contact met u op."
-        },
-        "nav": {
-            "back": "Terug",
-            "next": "Volgende",
-            "backToDashboard": "Terug naar dashboard"
-        }
-    }
+    "auth":  {
+                 "signInTitle":  "Welkom Terug",
+                 "signInSubtitle":  "Log in op uw Express Driving Licence account",
+                 "signUpTitle":  "Uw Account Aanmaken",
+                 "signUpSubtitle":  "Start vandaag nog uw rijbewijsaanvraag",
+                 "email":  "E-mailadres",
+                 "password":  "Wachtwoord",
+                 "firstName":  "Voornaam",
+                 "lastName":  "Achternaam",
+                 "signInButton":  "Inloggen",
+                 "signUpButton":  "Account aanmaken",
+                 "noAccount":  "Nog geen account?",
+                 "alreadyHaveAccount":  "Al een account?",
+                 "signUpLink":  "Maak er een aan",
+                 "signInLink":  "Inloggen",
+                 "verifyTitle":  "Controleer uw e-mail",
+                 "verifySubtitle":  "We hebben een 6-cijferige code gestuurd naar {email}",
+                 "verifyButton":  "E-mail verifiëren",
+                 "verifyCode":  "Verificatiecode",
+                 "resend":  "Code opnieuw verzenden",
+                 "backToSignIn":  "Terug naar inloggen"
+             },
+    "dashboard":  {
+                      "title":  "Mijn Omgeving",
+                      "welcome":  "Welkom terug, {name}",
+                      "myRequests":  "Mijn Aanvragen",
+                      "newRequest":  "Nieuwe Aanvraag",
+                      "noRequests":  "U heeft nog geen aanvragen.",
+                      "noRequestsCta":  "Mijn eerste aanvraag starten",
+                      "requestId":  "Aanvraag nr. {id}",
+                      "submittedOn":  "Ingediend op {date}",
+                      "status":  {
+                                     "pending":  "In Beoordeling",
+                                     "approved":  "Goedgekeurd — Betaling Vereist",
+                                     "rejected":  "Aanvraag Afgewezen",
+                                     "paid":  "Betaling Bevestigd"
+                                 },
+                      "statusDesc":  {
+                                         "pending":  "Uw aanvraag wordt beoordeeld door ons team. We sturen u zo snel mogelijk een bericht.",
+                                         "approved":  "Uw aanvraag is goedgekeurd. Ga door naar betaling om verder te gaan.",
+                                         "rejected":  "Helaas is uw aanvraag niet goedgekeurd.",
+                                         "paid":  "Uw betaling is bevestigd. Uw rijbewijs wordt verwerkt."
+                                     },
+                      "pay":  "Doorgaan naar Betaling",
+                      "viewDetails":  "Details Bekijken"
+                  },
+    "apply":  {
+                  "title":  "Uw Rijbewijs Aanvragen",
+                  "subtitle":  "Vul het formulier in. Ons team beoordeelt uw aanvraag zo snel mogelijk.",
+                  "sections":  {
+                                   "personal":  "Persoonlijke Gegevens",
+                                   "contact":  "Contactgegevens",
+                                   "licence":  "Rijbewijs Informatie",
+                                   "additional":  "Aanvullende Informatie",
+                                   "documents":  "Documenten"
+                               },
+                  "fields":  {
+                                 "gender":  "Geslacht",
+                                 "genderMale":  "Man",
+                                 "genderFemale":  "Vrouw",
+                                 "firstName":  "Voornaam",
+                                 "lastName":  "Achternaam",
+                                 "email":  "E-mailadres",
+                                 "originCountry":  "Land van Herkomst",
+                                 "currentCountry":  "Huidig Woonland",
+                                 "city":  "Stad",
+                                 "canDrive":  "Heeft u momenteel een rijbewijs?",
+                                 "canDriveYes":  "Ja, ik heb een rijbewijs",
+                                 "canDriveNo":  "Nee, ik heb geen rijbewijs",
+                                 "licenceCategory":  "Gewenste Rijbewijscategorie",
+                                 "licenceCategoryPlaceholder":  "bijv. B (Auto), A (Motor), C (Vrachtwagen)...",
+                                 "phone":  "Telefoonnummer",
+                                 "phonePlaceholder":  "+31 6 00000000",
+                                 "hasWhatsapp":  "Staat dit nummer op WhatsApp?",
+                                 "allowWhatsapp":  "Mogen wij u via WhatsApp contacteren?",
+                                 "comments":  "Aanvullende Opmerkingen",
+                                 "commentsPlaceholder":  "Aanvullende informatie die relevant is voor uw aanvraag...",
+                                 "dateOfBirth":  "Geboortedatum",
+                                 "dateOfBirthPlaceholder":  "DD/MM/JJJJ",
+                                 "nationality":  "Nationaliteit",
+                                 "address":  "Adres",
+                                 "postalCode":  "Postcode",
+                                 "previousLicensePlaceholder":  "bijv. Nederland, België...",
+                                 "documentsIntro":  "Upload de volgende 3 documenten. Geaccepteerde formaten: JPG, PNG, PDF (max. 5 MB per bestand).",
+                                 "proofOfIdentity":  "Foto van uw identiteitsbewijs",
+                                 "proofOfIdentityHint":  "voorzijde identiteitskaart of paspoort",
+                                 "proofOfAddress":  "Foto van uw handtekening",
+                                 "proofOfAddressHint":  "handgeschreven handtekening op wit papier",
+                                 "photo":  "Pasfoto 4×4",
+                                 "photoHint":  "witte achtergrond, recente foto",
+                                 "uploadClick":  "Klik om te uploaden",
+                                 "uploaded":  "Geüpload",
+                                 "uploadHint":  "JPG · PNG · PDF · max 5 MB"
+                             },
+                  "categories":  {
+                                     "A":  "A — Motorfiets",
+                                     "A1":  "A1 — Lichte Motorfiets",
+                                     "A2":  "A2 — Middelzware Motorfiets",
+                                     "B":  "B — Personenauto",
+                                     "B1":  "B1 — Lichte Vierwieler",
+                                     "BE":  "BE — Auto met aanhanger",
+                                     "C":  "C — Vrachtwagen / HGV",
+                                     "C1":  "C1 — Middelzware Vrachtwagen",
+                                     "CE":  "CE — Vrachtwagen met aanhanger",
+                                     "D":  "D — Bus / Touringcar",
+                                     "D1":  "D1 — Minibus",
+                                     "DE":  "DE — Bus met aanhanger"
+                                 },
+                  "validation":  {
+                                     "required":  "Dit veld is verplicht",
+                                     "invalidEmail":  "Voer een geldig e-mailadres in",
+                                     "invalidPhone":  "Voer een geldig telefoonnummer in",
+                                     "minLength":  "Minimaal {min} tekens vereist"
+                                 },
+                  "submit":  "Mijn Aanvraag Indienen",
+                  "submitting":  "Wordt ingediend...",
+                  "success":  {
+                                  "title":  "Aanvraag Ingediend!",
+                                  "message":  "Bedankt. Uw aanvraag is ontvangen en wordt momenteel beoordeeld. Ons team neemt spoedig contact met u op."
+                              },
+                  "nav":  {
+                              "back":  "Terug",
+                              "next":  "Volgende",
+                              "backToDashboard":  "Terug naar dashboard"
+                          }
+              }
 }

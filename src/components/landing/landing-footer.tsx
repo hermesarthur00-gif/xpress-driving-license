@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Zap, Mail } from "lucide-react";
+import { IconBrandFacebook, IconBrandInstagram, IconBrandWhatsapp } from "@tabler/icons-react";
 
 export default function LandingFooter() {
     const t = useTranslations("landing.footer");
@@ -11,6 +12,12 @@ export default function LandingFooter() {
         { label: "Features",      href: "#features" },
         { label: "Testimonials",  href: "#testimonials" },
         { label: "FAQ",           href: "#faq" },
+    ];
+
+    const socialLinks = [
+        { icon: IconBrandFacebook,  href: "#", label: "Facebook" },
+        { icon: IconBrandInstagram, href: "#", label: "Instagram" },
+        { icon: IconBrandWhatsapp,  href: "#", label: "WhatsApp" },
     ];
 
     return (
@@ -30,6 +37,19 @@ export default function LandingFooter() {
                         <p className="text-xs text-xdl-text/40 leading-relaxed max-w-xs">
                             {t("tagline")}
                         </p>
+                        {/* Social media */}
+                        <div className="flex gap-3 pt-1">
+                            {socialLinks.map(({ icon: Icon, href, label }) => (
+                                <a
+                                    key={label}
+                                    href={href}
+                                    aria-label={label}
+                                    className="w-8 h-8 rounded-lg border border-xdl-cyan/20 flex items-center justify-center text-xdl-text/40 hover:border-xdl-cyan/60 hover:text-xdl-cyan transition-all"
+                                >
+                                    <Icon size={16} stroke={1.5} />
+                                </a>
+                            ))}
+                        </div>
                     </div>
 
                     {/* Quick links */}
@@ -62,13 +82,16 @@ export default function LandingFooter() {
                             <Mail className="w-3.5 h-3.5" />
                             {t("contactEmail")}
                         </a>
-                        <div className="flex gap-4 pt-1">
-                            <a href="#" className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors">
+                        <div className="flex flex-col gap-2 pt-1">
+                            <Link href="/legal/privacy" className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit">
                                 {t("privacy")}
-                            </a>
-                            <a href="#" className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors">
+                            </Link>
+                            <Link href="/legal/terms" className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit">
                                 {t("terms")}
-                            </a>
+                            </Link>
+                            <Link href="/legal/mentions" className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit">
+                                {t("legal")}
+                            </Link>
                         </div>
                     </div>
                 </div>

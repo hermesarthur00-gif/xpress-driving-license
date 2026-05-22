@@ -1,312 +1,313 @@
-{
-    "metadata": {
-        "title": "Express Driving Licence — Patente di Guida UK \u0026 Europea Rapida",
-        "description": "Ottieni la tua patente di guida verificata DVLA in tempi record. Fai domanda online, pensiamo noi al resto. Disponibile in tutta Europa."
-    },
-    "common": {
-        "getStarted": "Inizia",
-        "signIn": "Accedi",
-        "signUp": "Registrati",
-        "signOut": "Esci",
-        "loading": "Caricamento...",
-        "back": "Indietro",
-        "next": "Avanti",
-        "submit": "Invia",
-        "cancel": "Annulla",
-        "save": "Salva",
-        "close": "Chiudi",
-        "confirm": "Conferma",
-        "or": "o",
-        "yes": "Sì",
-        "no": "No",
-        "copy": "Copia",
-        "copied": "Copiato!",
-        "learnMore": "Scopri di più",
-        "viewAll": "Vedi tutto",
-        "required": "Obbligatorio"
-    },
-    "nav": {
-        "home": "Home",
-        "howItWorks": "Come Funziona",
-        "features": "Vantaggi",
-        "testimonials": "Testimonianze",
-        "faq": "FAQ",
-        "apply": "Fai Domanda",
-        "dashboard": "La Mia Area",
-        "signIn": "Accedi",
-        "signUp": "Inizia"
-    },
-    "landing": {
-        "hero": {
-            "badge": "Verificato DVLA \u0026 Riconosciuto in tutta Europa",
-            "title": "La Tua Patente di Guida,",
-            "titleHighlight": "In Tempi Record.",
-            "subtitle": "Niente più code. Fai domanda online in pochi minuti e ricevi la tua patente di guida UK verificata DVLA direttamente a casa tua — ovunque in Europa.",
-            "ctaPrimary": "Fai Domanda",
-            "ctaSecondary": "Scopri Come Funziona",
-            "cardFront": "PATENTE DI GUIDA",
-            "cardCountry": "Regno Unito di Gran Bretagna e Irlanda del Nord",
-            "cardHolder": "Il Tuo Nome Qui",
-            "cardDob": "Data di Nascita",
-            "cardIssued": "Rilasciata il",
-            "cardExpiry": "Scadenza",
-            "cardCategories": "Categorie"
-        },
-        "howItWorks": {
-            "title": "Come Funziona",
-            "subtitle": "Quattro semplici passaggi per ottenere la tua patente verificata",
-            "steps": {
-                "1": {
-                    "title": "Domanda Online",
-                    "desc": "Compila il nostro modulo digitale sicuro in meno di 5 minuti. Nessuna burocrazia, nessuno spostamento."
+﻿{
+    "metadata":  {
+                     "title":  "Express Driving Licence — Patente di Guida UK \u0026 Europea Rapida",
+                     "description":  "Ottieni la tua patente di guida verificata DVLA in tempi record. Fai domanda online, pensiamo noi al resto. Disponibile in tutta Europa."
+                 },
+    "common":  {
+                   "getStarted":  "Inizia",
+                   "signIn":  "Accedi",
+                   "signUp":  "Registrati",
+                   "signOut":  "Esci",
+                   "loading":  "Caricamento...",
+                   "back":  "Indietro",
+                   "next":  "Avanti",
+                   "submit":  "Invia",
+                   "cancel":  "Annulla",
+                   "save":  "Salva",
+                   "close":  "Chiudi",
+                   "confirm":  "Conferma",
+                   "or":  "o",
+                   "yes":  "Sì",
+                   "no":  "No",
+                   "copy":  "Copia",
+                   "copied":  "Copiato!",
+                   "learnMore":  "Scopri di più",
+                   "viewAll":  "Vedi tutto",
+                   "required":  "Obbligatorio"
+               },
+    "nav":  {
+                "home":  "Home",
+                "howItWorks":  "Come Funziona",
+                "features":  "Vantaggi",
+                "testimonials":  "Testimonianze",
+                "faq":  "FAQ",
+                "apply":  "Fai Domanda",
+                "dashboard":  "La Mia Area",
+                "signIn":  "Accedi",
+                "signUp":  "Inizia"
+            },
+    "landing":  {
+                    "hero":  {
+                                 "badge":  "Verificato DVLA \u0026 Riconosciuto in tutta Europa",
+                                 "title":  "La Tua Patente di Guida,",
+                                 "titleHighlight":  "In Tempi Record.",
+                                 "subtitle":  "Niente più code. Fai domanda online in pochi minuti e ricevi la tua patente di guida UK verificata DVLA direttamente a casa tua — ovunque in Europa.",
+                                 "ctaPrimary":  "Fai Domanda",
+                                 "ctaSecondary":  "Scopri Come Funziona",
+                                 "cardFront":  "PATENTE DI GUIDA",
+                                 "cardCountry":  "Regno Unito di Gran Bretagna e Irlanda del Nord",
+                                 "cardHolder":  "Il Tuo Nome Qui",
+                                 "cardDob":  "Data di Nascita",
+                                 "cardIssued":  "Rilasciata il",
+                                 "cardExpiry":  "Scadenza",
+                                 "cardCategories":  "Categorie"
+                             },
+                    "howItWorks":  {
+                                       "title":  "Come Funziona",
+                                       "subtitle":  "Quattro semplici passaggi per ottenere la tua patente verificata",
+                                       "steps":  {
+                                                     "1":  {
+                                                               "title":  "Domanda Online",
+                                                               "desc":  "Compila il nostro modulo digitale sicuro in meno di 5 minuti. Nessuna burocrazia, nessuno spostamento."
+                                                           },
+                                                     "2":  {
+                                                               "title":  "Verifica Documenti",
+                                                               "desc":  "I nostri esperti verificano i tuoi documenti e l\u0027idoneità entro quickly."
+                                                           },
+                                                     "3":  {
+                                                               "title":  "Elaborazione DVLA",
+                                                               "desc":  "Inviamo la tua pratica direttamente alla DVLA e gestiamo tutta la corrispondenza ufficiale."
+                                                           },
+                                                     "4":  {
+                                                               "title":  "Ricevi la Patente",
+                                                               "desc":  "La tua patente di guida verificata viene consegnata al tuo indirizzo ovunque in Europa."
+                                                           }
+                                                 }
+                                   },
+                    "features":  {
+                                     "title":  "Perché Scegliere Express Driving Licence?",
+                                     "subtitle":  "Tutto ciò che ti serve per una richiesta di patente semplice e senza stress",
+                                     "items":  {
+                                                   "fast":  {
+                                                                "title":  "Elaborazione Rapidissima",
+                                                                "desc":  "Pratiche elaborate in quickly. Niente più attese di mesi per la tua patente."
+                                                            },
+                                                   "verified":  {
+                                                                    "title":  "Verificato DVLA",
+                                                                    "desc":  "Ogni patente è ufficialmente verificata dalla DVLA. 100% autentica e legalmente valida."
+                                                                },
+                                                   "secure":  {
+                                                                  "title":  "Sicurezza Bancaria",
+                                                                  "desc":  "I tuoi dati personali sono protetti con crittografia AES-256 e piena conformità GDPR."
+                                                              },
+                                                   "support":  {
+                                                                   "title":  "Supporto 7/7",
+                                                                   "desc":  "Il nostro team multilingue è disponibile 24 ore su 24, 7 giorni su 7 per assisterti."
+                                                               },
+                                                   "digital":  {
+                                                                   "title":  "Processo Completamente Digitale",
+                                                                   "desc":  "Carica i tuoi documenti digitalmente. Nessuna visita in ufficio richiesta."
+                                                               },
+                                                   "global":  {
+                                                                  "title":  "Copertura Pan-Europea",
+                                                                  "desc":  "Consegniamo in 28 paesi europei. Ovunque tu sia, ti facciamo avere la tua patente."
+                                                              }
+                                               }
+                                 },
+                    "stats":  {
+                                  "licenses":  "50.000+",
+                                  "licensesLabel":  "Patenti Rilasciate",
+                                  "success":  "98%",
+                                  "successLabel":  "Tasso di Successo",
+                                  "rating":  "4,9/5",
+                                  "ratingLabel":  "Valutazione Clienti",
+                                  "countries":  "28",
+                                  "countriesLabel":  "Paesi Coperti"
+                              },
+                    "testimonials":  {
+                                         "title":  "Cosa Dicono i Nostri Clienti",
+                                         "subtitle":  "Migliaia di automobilisti soddisfatti in tutta Europa",
+                                         "items":  {
+                                                       "1":  {
+                                                                 "name":  "James Mitchell",
+                                                                 "location":  "Londra, Regno Unito",
+                                                                 "text":  "Ero scettico all\u0027inizio, ma il processo è stato incredibilmente fluido. Ho ricevuto la mia patente in meno di una settimana. Un servizio assolutamente eccellente!",
+                                                                 "rating":  5
+                                                             },
+                                                       "2":  {
+                                                                 "name":  "Sophie Dubois",
+                                                                 "location":  "Bruxelles, Belgio",
+                                                                 "text":  "Come residente belga, avevo urgente bisogno di una patente UK. Express Driving Licence ha gestito tutto in modo molto professionale. Altamente consigliato!",
+                                                                 "rating":  5
+                                                             },
+                                                       "3":  {
+                                                                 "name":  "Marco Esposito",
+                                                                 "location":  "Milano, Italia",
+                                                                 "text":  "Veloce, affidabile e trasparente. Il team mi ha tenuto aggiornato ad ogni passaggio. La mia patente è arrivata in perfette condizioni. 5 stelle!",
+                                                                 "rating":  5
+                                                             }
+                                                   }
+                                     },
+                    "faq":  {
+                                "title":  "Domande Frequenti",
+                                "subtitle":  "Tutto quello che devi sapere sul nostro servizio",
+                                "items":  {
+                                              "1":  {
+                                                        "q":  "La patente di guida è legalmente valida?",
+                                                        "a":  "Sì. Ogni patente rilasciata tramite il nostro servizio è ufficialmente elaborata e verificata dalla DVLA (Driver and Vehicle Licensing Agency), rendendola 100% legalmente valida nel Regno Unito e riconosciuta in 28 paesi europei."
+                                                    },
+                                              "2":  {
+                                                        "q":  "Quanto tempo richiede il processo?",
+                                                        "a":  "I tempi di elaborazione variano a seconda della pratica. Gestiamo ogni richiesta il più rapidamente possibile e ti teniamo aggiornato ad ogni passo."
+                                                    },
+                                              "3":  {
+                                                        "q":  "Quali documenti devo fornire?",
+                                                        "a":  "Avrai bisogno di tre documenti: una foto tessera 4×4 (sfondo bianco), la foto del tuo documento d\u0027identità (carta d\u0027identità o passaporto) e la foto della tua firma autografa."
+                                                    },
+                                              "4":  {
+                                                        "q":  "Posso fare domanda se vivo fuori dal Regno Unito?",
+                                                        "a":  "Assolutamente sì. Il nostro servizio è progettato per i residenti europei. Elaboriamo domande da tutti i 28 paesi che copriamo e consegniamo direttamente al tuo indirizzo."
+                                                    },
+                                              "5":  {
+                                                        "q":  "Cosa succede se la mia domanda viene rifiutata?",
+                                                        "a":  "Nel raro caso di un rifiuto, ti contatteremo immediatamente, ti spiegheremo il motivo e lavoreremo con te per risolvere eventuali problemi o forniremo un rimborso completo se non riusciamo a procedere."
+                                                    },
+                                              "6":  {
+                                                        "q":  "Come posso pagare il servizio?",
+                                                        "a":  "Accettiamo pagamenti sicuri con carta (Visa, Mastercard, Amex) con verifica 3D Secure, nonché bonifici bancari. Il pagamento è richiesto solo dopo che la tua domanda è stata esaminata e approvata."
+                                                    }
+                                          }
+                            },
+                    "cta":  {
+                                "title":  "Pronto a Ottenere la Tua Patente?",
+                                "subtitle":  "Unisciti a oltre 50.000 conducenti che si sono fidati di Express Driving Licence. Fai domanda oggi.",
+                                "button":  "Inizia la Mia Domanda"
+                            },
+                    "footer":  {
+                                   "tagline":  "Patenti di guida veloci, sicure e verificate DVLA in tutta Europa.",
+                                   "contact":  "Contatti",
+                                   "contactEmail":  "contact@xpressdrivinglicense.com",
+                                   "links":  "Link Rapidi",
+                                   "legal":  "Note Legali",
+                                   "privacy":  "Informativa sulla Privacy",
+                                   "terms":  "Termini di Servizio",
+                                   "rights":  "© {year} Express Driving Licence. Tutti i diritti riservati."
+                               }
                 },
-                "2": {
-                    "title": "Verifica Documenti",
-                    "desc": "I nostri esperti verificano i tuoi documenti e l\u0027idoneità entro 24–48 ore."
-                },
-                "3": {
-                    "title": "Elaborazione DVLA",
-                    "desc": "Inviamo la tua pratica direttamente alla DVLA e gestiamo tutta la corrispondenza ufficiale."
-                },
-                "4": {
-                    "title": "Ricevi la Patente",
-                    "desc": "La tua patente di guida verificata viene consegnata al tuo indirizzo ovunque in Europa."
-                }
-            }
-        },
-        "features": {
-            "title": "Perché Scegliere Express Driving Licence?",
-            "subtitle": "Tutto ciò che ti serve per una richiesta di patente semplice e senza stress",
-            "items": {
-                "fast": {
-                    "title": "Elaborazione Rapidissima",
-                    "desc": "Pratiche elaborate in 24–48 ore. Niente più attese di mesi per la tua patente."
-                },
-                "verified": {
-                    "title": "Verificato DVLA",
-                    "desc": "Ogni patente è ufficialmente verificata dalla DVLA. 100% autentica e legalmente valida."
-                },
-                "secure": {
-                    "title": "Sicurezza Bancaria",
-                    "desc": "I tuoi dati personali sono protetti con crittografia AES-256 e piena conformità GDPR."
-                },
-                "support": {
-                    "title": "Supporto 24/7",
-                    "desc": "Il nostro team multilingue è disponibile 24 ore su 24, 7 giorni su 7 per assisterti."
-                },
-                "digital": {
-                    "title": "Processo Completamente Digitale",
-                    "desc": "Carica i tuoi documenti digitalmente. Nessuna visita in ufficio richiesta."
-                },
-                "global": {
-                    "title": "Copertura Pan-Europea",
-                    "desc": "Consegniamo in 28 paesi europei. Ovunque tu sia, ti facciamo avere la tua patente."
-                }
-            }
-        },
-        "stats": {
-            "licenses": "50.000+",
-            "licensesLabel": "Patenti Rilasciate",
-            "success": "98%",
-            "successLabel": "Tasso di Successo",
-            "rating": "4,9/5",
-            "ratingLabel": "Valutazione Clienti",
-            "countries": "28",
-            "countriesLabel": "Paesi Coperti"
-        },
-        "testimonials": {
-            "title": "Cosa Dicono i Nostri Clienti",
-            "subtitle": "Migliaia di automobilisti soddisfatti in tutta Europa",
-            "items": {
-                "1": {
-                    "name": "James Mitchell",
-                    "location": "Londra, Regno Unito",
-                    "text": "Ero scettico all\u0027inizio, ma il processo è stato incredibilmente fluido. Ho ricevuto la mia patente in meno di una settimana. Un servizio assolutamente eccellente!",
-                    "rating": 5
-                },
-                "2": {
-                    "name": "Sophie Dubois",
-                    "location": "Bruxelles, Belgio",
-                    "text": "Come residente belga, avevo urgente bisogno di una patente UK. Express Driving Licence ha gestito tutto in modo molto professionale. Altamente consigliato!",
-                    "rating": 5
-                },
-                "3": {
-                    "name": "Marco Esposito",
-                    "location": "Milano, Italia",
-                    "text": "Veloce, affidabile e trasparente. Il team mi ha tenuto aggiornato ad ogni passaggio. La mia patente è arrivata in perfette condizioni. 5 stelle!",
-                    "rating": 5
-                }
-            }
-        },
-        "faq": {
-            "title": "Domande Frequenti",
-            "subtitle": "Tutto quello che devi sapere sul nostro servizio",
-            "items": {
-                "1": {
-                    "q": "La patente di guida è legalmente valida?",
-                    "a": "Sì. Ogni patente rilasciata tramite il nostro servizio è ufficialmente elaborata e verificata dalla DVLA (Driver and Vehicle Licensing Agency), rendendola 100% legalmente valida nel Regno Unito e riconosciuta in 28 paesi europei."
-                },
-                "2": {
-                    "q": "Quanto tempo richiede il processo?",
-                    "a": "Il nostro tempo di elaborazione standard è di 24–48 ore per la verifica dei documenti, seguito da 3–5 giorni lavorativi per l\u0027elaborazione ufficiale DVLA. La consegna al tuo indirizzo richiede ulteriori 2–5 giorni lavorativi in base alla tua posizione."
-                },
-                "3": {
-                    "q": "Quali documenti devo fornire?",
-                    "a": "Avrai bisogno di un passaporto o documento d\u0027identità valido, una prova di residenza recente (bolletta o estratto conto), una foto formato tessera e il tuo registro di guida attuale se applicabile."
-                },
-                "4": {
-                    "q": "Posso fare domanda se vivo fuori dal Regno Unito?",
-                    "a": "Assolutamente sì. Il nostro servizio è progettato per i residenti europei. Elaboriamo domande da tutti i 28 paesi che copriamo e consegniamo direttamente al tuo indirizzo."
-                },
-                "5": {
-                    "q": "Cosa succede se la mia domanda viene rifiutata?",
-                    "a": "Nel raro caso di un rifiuto, ti contatteremo immediatamente, ti spiegheremo il motivo e lavoreremo con te per risolvere eventuali problemi o forniremo un rimborso completo se non riusciamo a procedere."
-                },
-                "6": {
-                    "q": "Come posso pagare il servizio?",
-                    "a": "Accettiamo pagamenti sicuri con carta (Visa, Mastercard, Amex) con verifica 3D Secure, nonché bonifici bancari. Il pagamento è richiesto solo dopo che la tua domanda è stata esaminata e approvata."
-                }
-            }
-        },
-        "cta": {
-            "title": "Pronto a Ottenere la Tua Patente?",
-            "subtitle": "Unisciti a oltre 50.000 automobilisti che hanno scelto Express Driving Licence. Fai domanda oggi e ricevi la tua patente in giorni, non mesi.",
-            "button": "Inizia la Mia Domanda"
-        },
-        "footer": {
-            "tagline": "Patenti di guida veloci, sicure e verificate DVLA in tutta Europa.",
-            "contact": "Contatti",
-            "contactEmail": "contact@xpressdrivinglicense.com",
-            "links": "Link Rapidi",
-            "legal": "Note Legali",
-            "privacy": "Informativa sulla Privacy",
-            "terms": "Termini di Servizio",
-            "rights": "© {year} Express Driving Licence. Tutti i diritti riservati."
-        }
-    },
-    "auth": {
-        "signInTitle": "Bentornato",
-        "signInSubtitle": "Accedi al tuo account Express Driving Licence",
-        "signUpTitle": "Crea il tuo Account",
-        "signUpSubtitle": "Inizia oggi la tua richiesta di patente di guida",
-        "email": "Indirizzo e-mail",
-        "password": "Password",
-        "firstName": "Nome",
-        "lastName": "Cognome",
-        "signInButton": "Accedi",
-        "signUpButton": "Crea account",
-        "noAccount": "Non hai un account?",
-        "alreadyHaveAccount": "Hai già un account?",
-        "signUpLink": "Creane uno",
-        "signInLink": "Accedi",
-        "verifyTitle": "Controlla la tua e-mail",
-        "verifySubtitle": "Abbiamo inviato un codice a 6 cifre a {email}",
-        "verifyButton": "Verifica e-mail",
-        "verifyCode": "Codice di verifica",
-        "resend": "Invia di nuovo il codice",
-        "backToSignIn": "Torna all\u0027accesso"
-    },
-    "dashboard": {
-        "title": "La Mia Area",
-        "welcome": "Bentornato, {name}",
-        "myRequests": "Le Mie Domande",
-        "newRequest": "Nuova Domanda",
-        "noRequests": "Non hai ancora nessuna domanda.",
-        "noRequestsCta": "Inizia la tua prima domanda",
-        "requestId": "Domanda n°{id}",
-        "submittedOn": "Inviata il {date}",
-        "status": {
-            "pending": "In Revisione",
-            "approved": "Approvata — Pagamento Richiesto",
-            "rejected": "Domanda Rifiutata",
-            "paid": "Pagamento Confermato"
-        },
-        "statusDesc": {
-            "pending": "La tua domanda è in fase di revisione da parte del nostro team. Ti contatteremo entro 24–48 ore.",
-            "approved": "La tua domanda è stata approvata. Procedi al pagamento per continuare.",
-            "rejected": "Purtroppo la tua domanda non è stata approvata.",
-            "paid": "Il tuo pagamento è stato confermato. La tua patente è in fase di elaborazione."
-        },
-        "pay": "Procedi al Pagamento",
-        "viewDetails": "Visualizza Dettagli"
-    },
-    "apply": {
-        "title": "Richiedi la tua Patente di Guida",
-        "subtitle": "Compila il modulo sottostante. Il nostro team esaminerà la tua domanda entro 24–48 ore.",
-        "sections": {
-            "personal": "Informazioni Personali",
-            "contact": "Dati di Contatto",
-            "licence": "Informazioni sulla Patente",
-            "additional": "Informazioni Aggiuntive",
-            "documents": "Documenti"
-        },
-        "fields": {
-            "gender": "Genere",
-            "genderMale": "Uomo",
-            "genderFemale": "Donna",
-            "firstName": "Nome",
-            "lastName": "Cognome",
-            "email": "Indirizzo E-mail",
-            "originCountry": "Paese di Origine",
-            "currentCountry": "Paese di Residenza Attuale",
-            "city": "Città",
-            "canDrive": "Possiedi attualmente una patente di guida?",
-            "canDriveYes": "Sì, possiedo una patente",
-            "canDriveNo": "No, non possiedo una patente",
-            "licenceCategory": "Categoria Patente Richiesta",
-            "licenceCategoryPlaceholder": "es. B (Auto), A (Moto), C (Camion)...",
-            "phone": "Numero di Telefono",
-            "phonePlaceholder": "+39 06 0000 0000",
-            "hasWhatsapp": "Questo numero è su WhatsApp?",
-            "allowWhatsapp": "Possiamo contattarti tramite WhatsApp?",
-            "comments": "Commenti Aggiuntivi",
-            "commentsPlaceholder": "Qualsiasi informazione aggiuntiva utile alla tua domanda...",
-            "dateOfBirth": "Data di nascita",
-            "nationality": "Nazionalità",
-            "address": "Indirizzo",
-            "postalCode": "Codice postale",
-            "previousLicensePlaceholder": "es. Italia, Germania...",
-            "documentsIntro": "Carica i seguenti documenti. Formati accettati: JPG, PNG, PDF (max 5 MB ciascuno).",
-            "proofOfIdentity": "Documento d\u0027identità",
-            "proofOfIdentityHint": "passaporto / carta d\u0027identità",
-            "proofOfAddress": "Prova di residenza",
-            "proofOfAddressHint": "bolletta / estratto conto",
-            "photo": "Foto tessera",
-            "photoHint": "sfondo bianco",
-            "uploadClick": "Clicca per caricare",
-            "uploaded": "Caricato",
-            "uploadHint": "JPG · PNG · PDF · max 5 MB"
-        },
-        "categories": {
-            "A": "A — Motocicletta",
-            "A1": "A1 — Motocicletta Leggera",
-            "A2": "A2 — Motocicletta Media",
-            "B": "B — Automobile",
-            "B1": "B1 — Quadriciclo Leggero",
-            "BE": "BE — Auto con rimorchio",
-            "C": "C — Camion / Autoarticolato",
-            "C1": "C1 — Camion Medio",
-            "CE": "CE — Camion con rimorchio",
-            "D": "D — Autobus / Pullman",
-            "D1": "D1 — Minibus",
-            "DE": "DE — Autobus con rimorchio"
-        },
-        "validation": {
-            "required": "Questo campo è obbligatorio",
-            "invalidEmail": "Inserisci un indirizzo e-mail valido",
-            "invalidPhone": "Inserisci un numero di telefono valido",
-            "minLength": "Minimo {min} caratteri richiesti"
-        },
-        "submit": "Invia la Mia Domanda",
-        "submitting": "Invio in corso...",
-        "success": {
-            "title": "Domanda Inviata!",
-            "message": "Grazie. La tua domanda è stata ricevuta ed è attualmente in fase di revisione. Il nostro team ti contatterà entro 24–48 ore."
-        },
-        "nav": {
-            "back": "Indietro",
-            "next": "Avanti",
-            "backToDashboard": "Torna alla dashboard"
-        }
-    }
+    "auth":  {
+                 "signInTitle":  "Bentornato",
+                 "signInSubtitle":  "Accedi al tuo account Express Driving Licence",
+                 "signUpTitle":  "Crea il tuo Account",
+                 "signUpSubtitle":  "Inizia oggi la tua richiesta di patente di guida",
+                 "email":  "Indirizzo e-mail",
+                 "password":  "Password",
+                 "firstName":  "Nome",
+                 "lastName":  "Cognome",
+                 "signInButton":  "Accedi",
+                 "signUpButton":  "Crea account",
+                 "noAccount":  "Non hai un account?",
+                 "alreadyHaveAccount":  "Hai già un account?",
+                 "signUpLink":  "Creane uno",
+                 "signInLink":  "Accedi",
+                 "verifyTitle":  "Controlla la tua e-mail",
+                 "verifySubtitle":  "Abbiamo inviato un codice a 6 cifre a {email}",
+                 "verifyButton":  "Verifica e-mail",
+                 "verifyCode":  "Codice di verifica",
+                 "resend":  "Invia di nuovo il codice",
+                 "backToSignIn":  "Torna all\u0027accesso"
+             },
+    "dashboard":  {
+                      "title":  "La Mia Area",
+                      "welcome":  "Bentornato, {name}",
+                      "myRequests":  "Le Mie Domande",
+                      "newRequest":  "Nuova Domanda",
+                      "noRequests":  "Non hai ancora nessuna domanda.",
+                      "noRequestsCta":  "Inizia la tua prima domanda",
+                      "requestId":  "Domanda n°{id}",
+                      "submittedOn":  "Inviata il {date}",
+                      "status":  {
+                                     "pending":  "In Revisione",
+                                     "approved":  "Approvata — Pagamento Richiesto",
+                                     "rejected":  "Domanda Rifiutata",
+                                     "paid":  "Pagamento Confermato"
+                                 },
+                      "statusDesc":  {
+                                         "pending":  "La tua richiesta è in fase di revisione. Ti contatteremo il prima possibile.",
+                                         "approved":  "La tua domanda è stata approvata. Procedi al pagamento per continuare.",
+                                         "rejected":  "Purtroppo la tua domanda non è stata approvata.",
+                                         "paid":  "Il tuo pagamento è stato confermato. La tua patente è in fase di elaborazione."
+                                     },
+                      "pay":  "Procedi al Pagamento",
+                      "viewDetails":  "Visualizza Dettagli"
+                  },
+    "apply":  {
+                  "title":  "Richiedi la tua Patente di Guida",
+                  "subtitle":  "Compila il modulo sottostante. Il nostro team esaminerà la tua pratica il prima possibile.",
+                  "sections":  {
+                                   "personal":  "Informazioni Personali",
+                                   "contact":  "Dati di Contatto",
+                                   "licence":  "Informazioni sulla Patente",
+                                   "additional":  "Informazioni Aggiuntive",
+                                   "documents":  "Documenti"
+                               },
+                  "fields":  {
+                                 "gender":  "Genere",
+                                 "genderMale":  "Uomo",
+                                 "genderFemale":  "Donna",
+                                 "firstName":  "Nome",
+                                 "lastName":  "Cognome",
+                                 "email":  "Indirizzo E-mail",
+                                 "originCountry":  "Paese di Origine",
+                                 "currentCountry":  "Paese di Residenza Attuale",
+                                 "city":  "Città",
+                                 "canDrive":  "Possiedi attualmente una patente di guida?",
+                                 "canDriveYes":  "Sì, possiedo una patente",
+                                 "canDriveNo":  "No, non possiedo una patente",
+                                 "licenceCategory":  "Categoria Patente Richiesta",
+                                 "licenceCategoryPlaceholder":  "es. B (Auto), A (Moto), C (Camion)...",
+                                 "phone":  "Numero di Telefono",
+                                 "phonePlaceholder":  "+39 06 0000 0000",
+                                 "hasWhatsapp":  "Questo numero è su WhatsApp?",
+                                 "allowWhatsapp":  "Possiamo contattarti tramite WhatsApp?",
+                                 "comments":  "Commenti Aggiuntivi",
+                                 "commentsPlaceholder":  "Qualsiasi informazione aggiuntiva utile alla tua domanda...",
+                                 "dateOfBirth":  "Data di nascita",
+                                 "dateOfBirthPlaceholder":  "GG/MM/AAAA",
+                                 "nationality":  "Nazionalità",
+                                 "address":  "Indirizzo",
+                                 "postalCode":  "Codice postale",
+                                 "previousLicensePlaceholder":  "es. Italia, Germania...",
+                                 "documentsIntro":  "Carica i seguenti 3 documenti. Formati accettati: JPG, PNG, PDF (max 5 MB ciascuno).",
+                                 "proofOfIdentity":  "Foto del tuo documento d\u0027identità",
+                                 "proofOfIdentityHint":  "fronte carta d\u0027identità o passaporto",
+                                 "proofOfAddress":  "Foto della tua firma",
+                                 "proofOfAddressHint":  "firma autografa su foglio bianco",
+                                 "photo":  "Foto tessera 4×4",
+                                 "photoHint":  "sfondo bianco, foto recente",
+                                 "uploadClick":  "Clicca per caricare",
+                                 "uploaded":  "Caricato",
+                                 "uploadHint":  "JPG · PNG · PDF · max 5 MB"
+                             },
+                  "categories":  {
+                                     "A":  "A — Motocicletta",
+                                     "A1":  "A1 — Motocicletta Leggera",
+                                     "A2":  "A2 — Motocicletta Media",
+                                     "B":  "B — Automobile",
+                                     "B1":  "B1 — Quadriciclo Leggero",
+                                     "BE":  "BE — Auto con rimorchio",
+                                     "C":  "C — Camion / Autoarticolato",
+                                     "C1":  "C1 — Camion Medio",
+                                     "CE":  "CE — Camion con rimorchio",
+                                     "D":  "D — Autobus / Pullman",
+                                     "D1":  "D1 — Minibus",
+                                     "DE":  "DE — Autobus con rimorchio"
+                                 },
+                  "validation":  {
+                                     "required":  "Questo campo è obbligatorio",
+                                     "invalidEmail":  "Inserisci un indirizzo e-mail valido",
+                                     "invalidPhone":  "Inserisci un numero di telefono valido",
+                                     "minLength":  "Minimo {min} caratteri richiesti"
+                                 },
+                  "submit":  "Invia la Mia Domanda",
+                  "submitting":  "Invio in corso...",
+                  "success":  {
+                                  "title":  "Domanda Inviata!",
+                                  "message":  "Grazie. La tua richiesta è stata ricevuta ed è in fase di revisione. Il nostro team ti contatterà a breve."
+                              },
+                  "nav":  {
+                              "back":  "Indietro",
+                              "next":  "Avanti",
+                              "backToDashboard":  "Torna alla dashboard"
+                          }
+              }
 }

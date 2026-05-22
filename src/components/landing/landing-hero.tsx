@@ -153,7 +153,7 @@ export default function LandingHero() {
     const quickStats = [
         { value: "50k+", label: "Clients" },
         { value: "98%", label: "Success" },
-        { value: "24h", label: "Processing" },
+        { value: "28", label: "Countries" },
     ];
 
     return (

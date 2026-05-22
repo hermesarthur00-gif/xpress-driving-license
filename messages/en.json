@@ -1,4 +1,4 @@
-{
+﻿{
     "metadata": {
         "title": "Express Driving Licence — Fast-Track UK \u0026 European Licences",
         "description": "Get your DVLA-verified driving licence faster than ever. Apply online, we handle the rest. Available across Europe."
@@ -62,7 +62,7 @@
                 },
                 "2": {
                     "title": "Document Review",
-                    "desc": "Our experts verify your documents and eligibility within 24–48 hours."
+                    "desc": "Our experts carefully verify your documents and confirm your eligibility."
                 },
                 "3": {
                     "title": "DVLA Processing",
@@ -76,11 +76,11 @@
         },
         "features": {
             "title": "Why Choose Express Driving Licence?",
-            "subtitle": "Everything you need for a smooth, stress-free licence application",
+            "subtitle": "Everything you need for a smooth, confident licence application",
             "items": {
                 "fast": {
-                    "title": "Lightning Fast Processing",
-                    "desc": "Applications processed in 24–48 hours. No more waiting months for your licence."
+                    "title": "Fast Processing",
+                    "desc": "Applications processed efficiently. No more waiting months for your licence."
                 },
                 "verified": {
                     "title": "DVLA Verified",
@@ -91,8 +91,8 @@
                     "desc": "Your personal data is protected with AES-256 encryption and strict GDPR compliance."
                 },
                 "support": {
-                    "title": "24/7 Customer Support",
-                    "desc": "Our multilingual support team is available around the clock to assist you."
+                    "title": "Dedicated Customer Support",
+                    "desc": "Our multilingual support team is available 7 days a week to assist you at every step."
                 },
                 "digital": {
                     "title": "Fully Digital Process",
@@ -148,11 +148,11 @@
                 },
                 "2": {
                     "q": "How long does the process take?",
-                    "a": "Our standard processing time is 24–48 hours for document review, followed by 3–5 working days for official DVLA processing. Delivery to your address takes an additional 2–5 working days depending on your location."
+                    "a": "Processing time varies depending on your application. We handle each case as quickly as possible and keep you updated at every step."
                 },
                 "3": {
                     "q": "What documents do I need to provide?",
-                    "a": "You will need a valid passport or national ID, a recent proof of address (utility bill or bank statement), a passport-sized photograph, and your current driving record if applicable."
+                    "a": "You will need three documents: a 4×4 identity photo (white background), a photo of your identity document (national ID card or passport), and a photo of your handwritten signature."
                 },
                 "4": {
                     "q": "Can I apply if I currently live outside the UK?",
@@ -170,7 +170,7 @@
         },
         "cta": {
             "title": "Ready to Get Your Licence?",
-            "subtitle": "Join over 50,000 drivers who trusted Express Driving Licence. Apply today and receive your licence in days, not months.",
+            "subtitle": "Join over 50,000 drivers who trusted Express Driving Licence. Apply today and get your licence as fast as possible.",
             "button": "Start Your Application"
         },
         "footer": {
@@ -222,7 +222,7 @@
             "paid": "Payment Confirmed"
         },
         "statusDesc": {
-            "pending": "Your application is being reviewed by our team. We will notify you within 24–48 hours.",
+            "pending": "Your application is being reviewed by our team. We will notify you as soon as possible.",
             "approved": "Your application has been approved. Please proceed to payment to continue.",
             "rejected": "Unfortunately your application was not approved.",
             "paid": "Your payment has been confirmed. Your licence is being processed."
@@ -232,7 +232,7 @@
     },
     "apply": {
         "title": "Apply for Your Driving Licence",
-        "subtitle": "Complete the form below. Our team will review your application within 24–48 hours.",
+        "subtitle": "Complete the form below. Our team will review your application as soon as possible.",
         "sections": {
             "personal": "Personal Information",
             "contact": "Contact Details",
@@ -262,17 +262,18 @@
             "comments": "Additional Comments",
             "commentsPlaceholder": "Any additional information relevant to your application...",
             "dateOfBirth": "Date of Birth",
+            "dateOfBirthPlaceholder": "DD/MM/YYYY",
             "nationality": "Nationality",
             "address": "Street Address",
             "postalCode": "Postal Code",
             "previousLicensePlaceholder": "e.g. France, Germany...",
-            "documentsIntro": "Please upload the following documents. Accepted formats: JPG, PNG, PDF (max 5 MB each).",
-            "proofOfIdentity": "Proof of Identity",
-            "proofOfIdentityHint": "passport / national ID card",
-            "proofOfAddress": "Proof of Address",
-            "proofOfAddressHint": "utility bill / bank statement",
-            "photo": "Passport Photo",
-            "photoHint": "white background",
+            "documentsIntro": "Please upload the following 3 documents. Accepted formats: JPG, PNG, PDF (max 5 MB each).",
+            "proofOfIdentity": "Photo of Your Identity Document",
+            "proofOfIdentityHint": "front of national ID card or passport",
+            "proofOfAddress": "Photo of Your Signature",
+            "proofOfAddressHint": "handwritten signature on white paper",
+            "photo": "4×4 Identity Photo",
+            "photoHint": "white background, recent photo",
             "uploadClick": "Click to upload",
             "uploaded": "Uploaded",
             "uploadHint": "JPG · PNG · PDF · max 5 MB"
@@ -301,7 +302,7 @@
         "submitting": "Submitting...",
         "success": {
             "title": "Application Submitted!",
-            "message": "Thank you. Your application has been received and is currently under review. Our team will contact you within 24–48 hours."
+            "message": "Thank you. Your application has been received and is currently under review. Our team will contact you shortly."
         },
         "nav": {
             "back": "Back",
