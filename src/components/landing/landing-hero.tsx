@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { useTranslations } from "next-intl";
+import Image from "next/image";
+import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -11,6 +12,57 @@ import {
     ChevronDown,
     ShieldCheck,
 } from "lucide-react";
+
+const LOCALE_TO_COUNTRY: Record<string, string> = {
+    en: "uk",
+    fr: "fr",
+    de: "de",
+    es: "es",
+    it: "it",
+    nl: "nl",
+    pl: "pl",
+    pt: "pt",
+};
+
+function LicenseImageCard() {
+    const locale = useLocale();
+    const [flipped, setFlipped] = useState(false);
+
+    const code = LOCALE_TO_COUNTRY[locale] ?? "uk";
+
+    return (
+        <div
+            className="xdl-flip-card w-full max-w-sm mx-auto"
+            style={{ height: "220px" }}
+            onMouseEnter={() => setFlipped(true)}
+            onMouseLeave={() => setFlipped(false)}
+        >
+            <div className="xdl-flip-inner" data-flipped={flipped ? "true" : "false"}>
+                <div className="xdl-flip-front rounded-2xl overflow-hidden border border-xdl-cyan/30 shadow-2xl shadow-xdl-cyan/10">
+                    <div className="relative w-full h-full">
+                        <Image
+                            src={`/licenses/${code}-front.png`}
+                            alt={`${code.toUpperCase()} driving licence front`}
+                            fill
+                            className="object-contain"
+                            priority
+                        />
+                    </div>
+                </div>
+                <div className="xdl-flip-back rounded-2xl overflow-hidden border border-xdl-violet/40 shadow-2xl">
+                    <div className="relative w-full h-full">
+                        <Image
+                            src={`/licenses/${code}-back.png`}
+                            alt={`${code.toUpperCase()} driving licence back`}
+                            fill
+                            className="object-contain"
+                        />
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+}
 
 function LicenseCard() {
     const [flipped, setFlipped] = useState(false);
@@ -115,19 +167,19 @@ function LicenseCard() {
                         <div className="grid grid-cols-2 gap-2 text-[10px] text-xdl-text/50">
                             <div>
                                 <span className="text-xdl-cyan/70">
-                                    DVLA Ref:
+                                    Ref:
                                 </span>{" "}
-                                DV-2024-MIT-001
+                                EU-2024-LIC-001
                             </div>
                             <div>
                                 <span className="text-xdl-cyan/70">Auth:</span>{" "}
-                                DVLA/UK/SEC
+                                UECATIS/EU/SEC
                             </div>
                             <div>
                                 <span className="text-xdl-cyan/70">
                                     Issuing:
                                 </span>{" "}
-                                DVLA Swansea
+                                National Authority
                             </div>
                             <div>
                                 <span className="text-xdl-cyan/70">
@@ -137,8 +189,8 @@ function LicenseCard() {
                             </div>
                         </div>
                         <p className="text-[9px] text-xdl-text/30 text-center leading-relaxed">
-                            Valid across the UK and recognised in 28 European
-                            countries. DVLA Registered · Secure · Verified
+                            Officially registered and recognised in 28 European
+                            countries. UECATIS Certified · Secure · Verified
                         </p>
                     </div>
                 </div>
@@ -228,9 +280,9 @@ export default function LandingHero() {
                     <div className="relative hidden lg:flex items-center justify-center">
                         <div className="absolute inset-8 bg-linear-to-r from-xdl-cyan/8 to-xdl-violet/8 rounded-3xl blur-3xl xdl-glow-pulse" />
                         <div className="relative w-full max-w-sm xdl-float">
-                            <LicenseCard />
-                            <p className="text-center text-[11px] text-xdl-text/25 mt-4">
-                                Hover to flip · DVLA Verified
+                            <LicenseImageCard />
+                            <p className="text-center text-[11px] text-xdl-text/25 mt-2">
+                                Hover to flip · Officially Certified
                             </p>
                         </div>
                     </div>

@@ -46,14 +46,14 @@ export default async function TermsPage({ params }: Props) {
 
                         <Section icon={FileText} title="2. Description of Service">
                             <p>
-                                Express Driving Licence provides an online platform to assist individuals in applying for DVLA-verified
-                                UK driving licences. Our services include:
+                                Express Driving Licence provides an online platform to assist individuals in applying for officially
+                                certified driving licences across Europe. Our services include:
                             </p>
                             <ul className="mt-3 space-y-2 list-none pl-0">
                                 {[
                                     "Processing driving licence applications on your behalf",
                                     "Verifying submitted identity documents",
-                                    "Liaising with the DVLA for official licence processing",
+                                    "Liaising with the relevant national licensing authority for official licence processing",
                                     "Delivering licences to addresses across 28 European countries",
                                     "Providing application status updates and customer support",
                                 ].map((item) => (
@@ -66,7 +66,7 @@ export default async function TermsPage({ params }: Props) {
                             <div className="rounded-xl border border-yellow-500/20 bg-yellow-500/5 p-4 mt-4">
                                 <p className="text-yellow-400/80 text-xs">
                                     <strong className="text-yellow-400">Important:</strong> We act as a processing and facilitation
-                                    service. Final approval of any driving licence application rests solely with the DVLA. We do not
+                                    service. Final approval of any driving licence application rests solely with the relevant national licensing authority. We do not
                                     guarantee approval of any application.
                                 </p>
                             </div>
@@ -139,8 +139,8 @@ export default async function TermsPage({ params }: Props) {
                                     <p className="text-xdl-text/50 text-xs">You may withdraw your application at any time before payment with no charge.</p>
                                 </div>
                                 <div className="rounded-xl border border-xdl-cyan/10 bg-xdl-card/30 p-4 space-y-1">
-                                    <p className="text-xdl-text font-medium">Application Rejected by DVLA</p>
-                                    <p className="text-xdl-text/50 text-xs">If the DVLA rejects your application after payment, we will contact you to resolve the issue or provide a full refund of our service fee.</p>
+                                    <p className="text-xdl-text font-medium">Application Rejected by the Authority</p>
+                                    <p className="text-xdl-text/50 text-xs">If the relevant national licensing authority rejects your application after payment, we will contact you to resolve the issue or provide a full refund of our service fee.</p>
                                 </div>
                                 <div className="rounded-xl border border-xdl-cyan/10 bg-xdl-card/30 p-4 space-y-1">
                                     <p className="text-xdl-text font-medium">Fraudulent Applications</p>
@@ -148,7 +148,7 @@ export default async function TermsPage({ params }: Props) {
                                 </div>
                                 <div className="rounded-xl border border-xdl-cyan/10 bg-xdl-card/30 p-4 space-y-1">
                                     <p className="text-xdl-text font-medium">After Processing Has Begun</p>
-                                    <p className="text-xdl-text/50 text-xs">Once your application has been submitted to the DVLA, cancellation may not be possible. Contact us immediately at contact@xpressdrivinglicense.com.</p>
+                                    <p className="text-xdl-text/50 text-xs">Once your application has been submitted to the relevant national licensing authority, cancellation may not be possible. Contact us immediately at contact@xpressdrivinglicense.com.</p>
                                 </div>
                             </div>
                         </Section>
@@ -180,8 +180,8 @@ export default async function TermsPage({ params }: Props) {
                             </p>
                             <ul className="mt-3 space-y-2 list-none pl-0">
                                 {[
-                                    "Rejection of an application by the DVLA for reasons outside our control",
-                                    "Delays caused by the DVLA, postal services, or third-party providers",
+                                    "Rejection of an application by the relevant national licensing authority for reasons outside our control",
+                                    "Delays caused by national licensing authorities, postal services, or third-party providers",
                                     "Inaccuracies resulting from incorrect information provided by the applicant",
                                     "Any indirect, incidental, or consequential damages arising from use of our Service",
                                     "Loss of data due to circumstances beyond our reasonable control",

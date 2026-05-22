@@ -1,313 +1,313 @@
 {
-    "metadata":  {
-                     "title":  "Express Driving Licence — Carta de Condução UK \u0026 Europeia Rápida",
-                     "description":  "Obtenha a sua carta de condução verificada pela DVLA rapidamente. Candidate-se online, tratamos do resto. Disponível em toda a Europa."
-                 },
-    "common":  {
-                   "getStarted":  "Começar",
-                   "signIn":  "Entrar",
-                   "signUp":  "Registar",
-                   "signOut":  "Sair",
-                   "loading":  "A carregar...",
-                   "back":  "Voltar",
-                   "next":  "Seguinte",
-                   "submit":  "Enviar",
-                   "cancel":  "Cancelar",
-                   "save":  "Guardar",
-                   "close":  "Fechar",
-                   "confirm":  "Confirmar",
-                   "or":  "ou",
-                   "yes":  "Sim",
-                   "no":  "Não",
-                   "copy":  "Copiar",
-                   "copied":  "Copiado!",
-                   "learnMore":  "Saber mais",
-                   "viewAll":  "Ver tudo",
-                   "required":  "Obrigatório"
-               },
-    "nav":  {
-                "home":  "Início",
-                "howItWorks":  "Como Funciona",
-                "features":  "Vantagens",
-                "testimonials":  "Testemunhos",
-                "faq":  "FAQ",
-                "apply":  "Candidatar-se",
-                "dashboard":  "A Minha Área",
-                "signIn":  "Entrar",
-                "signUp":  "Começar"
-            },
-    "landing":  {
-                    "hero":  {
-                                 "badge":  "Verificado pela DVLA \u0026 Reconhecido em toda a Europa",
-                                 "title":  "A Sua Carta de Condução,",
-                                 "titleHighlight":  "Obtida Rapidamente.",
-                                 "subtitle":  "Sem filas de espera. Candidate-se online em minutos e receba a sua carta de condução UK verificada pela DVLA diretamente na sua morada — em qualquer parte da Europa.",
-                                 "ctaPrimary":  "Candidatar-me",
-                                 "ctaSecondary":  "Ver Como Funciona",
-                                 "cardFront":  "CARTA DE CONDUÇÃO",
-                                 "cardCountry":  "Reino Unido da Grã-Bretanha e Irlanda do Norte",
-                                 "cardHolder":  "O Seu Nome Aqui",
-                                 "cardDob":  "Data de Nascimento",
-                                 "cardIssued":  "Emitida em",
-                                 "cardExpiry":  "Validade",
-                                 "cardCategories":  "Categorias"
-                             },
-                    "howItWorks":  {
-                                       "title":  "Como Funciona",
-                                       "subtitle":  "Quatro passos simples para obter a sua carta verificada",
-                                       "steps":  {
-                                                     "1":  {
-                                                               "title":  "Candidatura Online",
-                                                               "desc":  "Preencha o nosso formulário digital seguro em menos de 5 minutos. Sem papelada, sem deslocações."
-                                                           },
-                                                     "2":  {
-                                                               "title":  "Verificação de Documentos",
-                                                               "desc":  "Os nossos especialistas verificam os seus documentos e elegibilidade quickly."
-                                                           },
-                                                     "3":  {
-                                                               "title":  "Processamento DVLA",
-                                                               "desc":  "Submetemos o seu pedido diretamente à DVLA e gerimos toda a correspondência oficial."
-                                                           },
-                                                     "4":  {
-                                                               "title":  "Receba a Sua Carta",
-                                                               "desc":  "A sua carta de condução verificada é entregue na sua morada em qualquer parte da Europa."
-                                                           }
-                                                 }
-                                   },
-                    "features":  {
-                                     "title":  "Porquê Escolher a Express Driving Licence?",
-                                     "subtitle":  "Tudo o que precisa para uma candidatura simples e sem stress",
-                                     "items":  {
-                                                   "fast":  {
-                                                                "title":  "Processamento Ultrarrápido",
-                                                                "desc":  "Candidaturas processadas quickly. Sem esperar meses pela sua carta."
-                                                            },
-                                                   "verified":  {
-                                                                    "title":  "Verificado pela DVLA",
-                                                                    "desc":  "Cada carta é oficialmente verificada pela DVLA. 100% autêntica e legalmente válida."
-                                                                },
-                                                   "secure":  {
-                                                                  "title":  "Segurança Bancária",
-                                                                  "desc":  "Os seus dados pessoais são protegidos com encriptação AES-256 e conformidade rigorosa com o RGPD."
-                                                              },
-                                                   "support":  {
-                                                                   "title":  "Suporte 7/7",
-                                                                   "desc":  "A nossa equipa multilingue está disponível 24 horas por dia, 7 dias por semana para o ajudar."
-                                                               },
-                                                   "digital":  {
-                                                                   "title":  "Processo Totalmente Digital",
-                                                                   "desc":  "Carregue os seus documentos digitalmente. Sem necessidade de visitas presenciais."
-                                                               },
-                                                   "global":  {
-                                                                  "title":  "Cobertura Pan-Europeia",
-                                                                  "desc":  "Entregamos em 28 países europeus. Onde quer que esteja, fazemos chegar a sua carta."
-                                                              }
-                                               }
-                                 },
-                    "stats":  {
-                                  "licenses":  "+50 000",
-                                  "licensesLabel":  "Cartas Emitidas",
-                                  "success":  "98%",
-                                  "successLabel":  "Taxa de Sucesso",
-                                  "rating":  "4,9/5",
-                                  "ratingLabel":  "Avaliação dos Clientes",
-                                  "countries":  "28",
-                                  "countriesLabel":  "Países Abrangidos"
-                              },
-                    "testimonials":  {
-                                         "title":  "O Que Dizem os Nossos Clientes",
-                                         "subtitle":  "Milhares de condutores satisfeitos em toda a Europa",
-                                         "items":  {
-                                                       "1":  {
-                                                                 "name":  "James Mitchell",
-                                                                 "location":  "Londres, Reino Unido",
-                                                                 "text":  "Estava cético no início, mas o processo foi incrivelmente fluido. Recebi a minha carta em menos de uma semana. Um serviço absolutamente excelente!",
-                                                                 "rating":  5
-                                                             },
-                                                       "2":  {
-                                                                 "name":  "Sophie Dubois",
-                                                                 "location":  "Bruxelas, Bélgica",
-                                                                 "text":  "Como residente belga, precisava urgentemente de uma carta UK. A Express Driving Licence tratou de tudo de forma muito profissional. Muito recomendada!",
-                                                                 "rating":  5
-                                                             },
-                                                       "3":  {
-                                                                 "name":  "Marco Esposito",
-                                                                 "location":  "Milão, Itália",
-                                                                 "text":  "Rápido, fiável e transparente. A equipa manteve-me informado em cada etapa. A minha carta chegou em perfeitas condições. 5 estrelas!",
-                                                                 "rating":  5
-                                                             }
-                                                   }
-                                     },
-                    "faq":  {
-                                "title":  "Perguntas Frequentes",
-                                "subtitle":  "Tudo o que precisa de saber sobre o nosso serviço",
-                                "items":  {
-                                              "1":  {
-                                                        "q":  "A carta de condução é legalmente válida?",
-                                                        "a":  "Sim. Cada carta emitida pelo nosso serviço é oficialmente processada e verificada pela DVLA (Driver and Vehicle Licensing Agency), tornando-a 100% legalmente válida no Reino Unido e reconhecida em 28 países europeus."
-                                                    },
-                                              "2":  {
-                                                        "q":  "Quanto tempo demora o processo?",
-                                                        "a":  "O tempo de processamento varia consoante o pedido. Tratamos cada caso o mais rapidamente possível e mantemo-lo informado em cada etapa."
-                                                    },
-                                              "3":  {
-                                                        "q":  "Que documentos preciso de fornecer?",
-                                                        "a":  "Necessitará de três documentos: uma fotografia 4×4 (fundo branco), uma foto do seu documento de identidade (cartão de cidadão ou passaporte) e uma foto da sua assinatura manuscrita."
-                                                    },
-                                              "4":  {
-                                                        "q":  "Posso candidatar-me se vivo fora do Reino Unido?",
-                                                        "a":  "Com certeza. O nosso serviço foi concebido para residentes europeus. Processamos candidaturas de todos os 28 países que abrangemos e entregamos diretamente na sua morada."
-                                                    },
-                                              "5":  {
-                                                        "q":  "O que acontece se a minha candidatura for recusada?",
-                                                        "a":  "No raro caso de uma recusa, contactamos imediatamente, explicamos o motivo e trabalhamos consigo para resolver quaisquer problemas ou procedemos ao reembolso total se não conseguirmos avançar."
-                                                    },
-                                              "6":  {
-                                                        "q":  "Como posso pagar o serviço?",
-                                                        "a":  "Aceitamos pagamentos seguros por cartão (Visa, Mastercard, Amex) com verificação 3D Secure, bem como transferências bancárias. O pagamento só é exigido depois de a sua candidatura ter sido analisada e aprovada."
-                                                    }
-                                          }
-                            },
-                    "cta":  {
-                                "title":  "Pronto para Obter a Sua Carta?",
-                                "subtitle":  "Junte-se a mais de 50.000 condutores que confiam na Express Driving Licence. Candidate-se hoje.",
-                                "button":  "Iniciar a Minha Candidatura"
-                            },
-                    "footer":  {
-                                   "tagline":  "Cartas de condução rápidas, seguras e verificadas pela DVLA em toda a Europa.",
-                                   "contact":  "Contacto",
-                                   "contactEmail":  "contact@xpressdrivinglicense.com",
-                                   "links":  "Ligações Rápidas",
-                                   "legal":  "Informação Legal",
-                                   "privacy":  "Política de Privacidade",
-                                   "terms":  "Termos de Serviço",
-                                   "rights":  "© {year} Express Driving Licence. Todos os direitos reservados."
-                               }
+    "metadata": {
+        "title": "Express Driving Licence — Carta de Condução UK & Europeia Rápida",
+        "description": "Obtenha a sua carta de condução certificada pelo IMT rapidamente. Candidate-se online, tratamos do resto. Disponível em toda a Europa."
+    },
+    "common": {
+        "getStarted": "Começar",
+        "signIn": "Entrar",
+        "signUp": "Registar",
+        "signOut": "Sair",
+        "loading": "A carregar...",
+        "back": "Voltar",
+        "next": "Seguinte",
+        "submit": "Enviar",
+        "cancel": "Cancelar",
+        "save": "Guardar",
+        "close": "Fechar",
+        "confirm": "Confirmar",
+        "or": "ou",
+        "yes": "Sim",
+        "no": "Não",
+        "copy": "Copiar",
+        "copied": "Copiado!",
+        "learnMore": "Saber mais",
+        "viewAll": "Ver tudo",
+        "required": "Obrigatório"
+    },
+    "nav": {
+        "home": "Início",
+        "howItWorks": "Como Funciona",
+        "features": "Vantagens",
+        "testimonials": "Testemunhos",
+        "faq": "FAQ",
+        "apply": "Candidatar-se",
+        "dashboard": "A Minha Área",
+        "signIn": "Entrar",
+        "signUp": "Começar"
+    },
+    "landing": {
+        "hero": {
+            "badge": "Certificado pelo IMT & Reconhecido em toda a Europa",
+            "title": "A Sua Carta de Condução,",
+            "titleHighlight": "Obtida Rapidamente.",
+            "subtitle": "Sem filas de espera. Candidate-se online em minutos e receba a sua carta de condução certificada pelo IMT através da rede UECATIS diretamente na sua morada — em qualquer parte da Europa.",
+            "ctaPrimary": "Candidatar-me",
+            "ctaSecondary": "Ver Como Funciona",
+            "cardFront": "CARTA DE CONDUÇÃO",
+            "cardCountry": "Reino Unido da Grã-Bretanha e Irlanda do Norte",
+            "cardHolder": "O Seu Nome Aqui",
+            "cardDob": "Data de Nascimento",
+            "cardIssued": "Emitida em",
+            "cardExpiry": "Validade",
+            "cardCategories": "Categorias"
+        },
+        "howItWorks": {
+            "title": "Como Funciona",
+            "subtitle": "Quatro passos simples para obter a sua carta verificada",
+            "steps": {
+                "1": {
+                    "title": "Candidatura Online",
+                    "desc": "Preencha o nosso formulário digital seguro em menos de 5 minutos. Sem papelada, sem deslocações."
                 },
-    "auth":  {
-                 "signInTitle":  "Bem-vindo de Volta",
-                 "signInSubtitle":  "Inicie sessão na sua conta Express Driving Licence",
-                 "signUpTitle":  "Criar a Sua Conta",
-                 "signUpSubtitle":  "Inicie hoje a sua candidatura à carta de condução",
-                 "email":  "Endereço de e-mail",
-                 "password":  "Palavra-passe",
-                 "firstName":  "Nome próprio",
-                 "lastName":  "Apelido",
-                 "signInButton":  "Entrar",
-                 "signUpButton":  "Criar conta",
-                 "noAccount":  "Não tem conta?",
-                 "alreadyHaveAccount":  "Já tem conta?",
-                 "signUpLink":  "Crie uma",
-                 "signInLink":  "Entrar",
-                 "verifyTitle":  "Verifique o seu e-mail",
-                 "verifySubtitle":  "Enviámos um código de 6 dígitos para {email}",
-                 "verifyButton":  "Verificar e-mail",
-                 "verifyCode":  "Código de verificação",
-                 "resend":  "Reenviar código",
-                 "backToSignIn":  "Voltar ao início de sessão"
-             },
-    "dashboard":  {
-                      "title":  "A Minha Área",
-                      "welcome":  "Bem-vindo de volta, {name}",
-                      "myRequests":  "As Minhas Candidaturas",
-                      "newRequest":  "Nova Candidatura",
-                      "noRequests":  "Ainda não tem nenhuma candidatura.",
-                      "noRequestsCta":  "Iniciar a minha primeira candidatura",
-                      "requestId":  "Candidatura n.º{id}",
-                      "submittedOn":  "Submetida em {date}",
-                      "status":  {
-                                     "pending":  "Em Análise",
-                                     "approved":  "Aprovada — Pagamento Necessário",
-                                     "rejected":  "Candidatura Recusada",
-                                     "paid":  "Pagamento Confirmado"
-                                 },
-                      "statusDesc":  {
-                                         "pending":  "O seu pedido está a ser analisado pela nossa equipa. Notificamo-lo o mais brevemente possível.",
-                                         "approved":  "A sua candidatura foi aprovada. Proceda ao pagamento para continuar.",
-                                         "rejected":  "Infelizmente a sua candidatura não foi aprovada.",
-                                         "paid":  "O seu pagamento foi confirmado. A sua carta está a ser processada."
-                                     },
-                      "pay":  "Proceder ao Pagamento",
-                      "viewDetails":  "Ver Detalhes"
-                  },
-    "apply":  {
-                  "title":  "Pedir a Sua Carta de Condução",
-                  "subtitle":  "Preencha o formulário abaixo. A nossa equipa analisará o seu pedido o mais brevemente possível.",
-                  "sections":  {
-                                   "personal":  "Informação Pessoal",
-                                   "contact":  "Dados de Contacto",
-                                   "licence":  "Informação sobre a Carta",
-                                   "additional":  "Informação Adicional",
-                                   "documents":  "Documentos"
-                               },
-                  "fields":  {
-                                 "gender":  "Género",
-                                 "genderMale":  "Masculino",
-                                 "genderFemale":  "Feminino",
-                                 "firstName":  "Nome Próprio",
-                                 "lastName":  "Apelido",
-                                 "email":  "Endereço de E-mail",
-                                 "originCountry":  "País de Origem",
-                                 "currentCountry":  "País de Residência Atual",
-                                 "city":  "Cidade",
-                                 "canDrive":  "Possui atualmente uma carta de condução?",
-                                 "canDriveYes":  "Sim, tenho carta de condução",
-                                 "canDriveNo":  "Não, não tenho carta de condução",
-                                 "licenceCategory":  "Categoria de Carta Pretendida",
-                                 "licenceCategoryPlaceholder":  "ex. B (Automóvel), A (Motociclo), C (Camião)...",
-                                 "phone":  "Número de Telefone",
-                                 "phonePlaceholder":  "+351 91 000 0000",
-                                 "hasWhatsapp":  "Este número está no WhatsApp?",
-                                 "allowWhatsapp":  "Podemos contactá-lo via WhatsApp?",
-                                 "comments":  "Comentários Adicionais",
-                                 "commentsPlaceholder":  "Qualquer informação adicional relevante para a sua candidatura...",
-                                 "dateOfBirth":  "Data de nascimento",
-                                 "dateOfBirthPlaceholder":  "DD/MM/AAAA",
-                                 "nationality":  "Nacionalidade",
-                                 "address":  "Endereço",
-                                 "postalCode":  "Código postal",
-                                 "previousLicensePlaceholder":  "ex. Portugal, França...",
-                                 "documentsIntro":  "Carregue os seguintes 3 documentos. Formatos aceites: JPG, PNG, PDF (máx. 5 MB cada).",
-                                 "proofOfIdentity":  "Foto do seu documento de identidade",
-                                 "proofOfIdentityHint":  "frente do cartão de cidadão ou passaporte",
-                                 "proofOfAddress":  "Foto da sua assinatura",
-                                 "proofOfAddressHint":  "assinatura manuscrita em papel branco",
-                                 "photo":  "Fotografia 4×4",
-                                 "photoHint":  "fundo branco, foto recente",
-                                 "uploadClick":  "Clique para carregar",
-                                 "uploaded":  "Carregado",
-                                 "uploadHint":  "JPG · PNG · PDF · máx 5 MB"
-                             },
-                  "categories":  {
-                                     "A":  "A — Motociclo",
-                                     "A1":  "A1 — Motociclo Ligeiro",
-                                     "A2":  "A2 — Motociclo Médio",
-                                     "B":  "B — Automóvel",
-                                     "B1":  "B1 — Quadriciclo Ligeiro",
-                                     "BE":  "BE — Automóvel com reboque",
-                                     "C":  "C — Camião / Veículo Pesado",
-                                     "C1":  "C1 — Camião Médio",
-                                     "CE":  "CE — Camião com reboque",
-                                     "D":  "D — Autocarro / Camioneta",
-                                     "D1":  "D1 — Minibus",
-                                     "DE":  "DE — Autocarro com reboque"
-                                 },
-                  "validation":  {
-                                     "required":  "Este campo é obrigatório",
-                                     "invalidEmail":  "Por favor introduza um endereço de e-mail válido",
-                                     "invalidPhone":  "Por favor introduza um número de telefone válido",
-                                     "minLength":  "Mínimo de {min} caracteres necessários"
-                                 },
-                  "submit":  "Submeter a Minha Candidatura",
-                  "submitting":  "A submeter...",
-                  "success":  {
-                                  "title":  "Candidatura Submetida!",
-                                  "message":  "Obrigado. O seu pedido foi recebido e está a ser analisado. A nossa equipa entrará em contacto consigo em breve."
-                              },
-                  "nav":  {
-                              "back":  "Voltar",
-                              "next":  "Seguinte",
-                              "backToDashboard":  "Voltar ao painel"
-                          }
-              }
+                "2": {
+                    "title": "Verificação de Documentos",
+                    "desc": "Os nossos especialistas verificam cuidadosamente os seus documentos e confirmam a sua elegibilidade."
+                },
+                "3": {
+                    "title": "Processamento IMT",
+                    "desc": "Submetemos o seu pedido diretamente ao IMT através da rede UECATIS e gerimos toda a correspondência oficial."
+                },
+                "4": {
+                    "title": "Receba a Sua Carta",
+                    "desc": "A sua carta de condução verificada é entregue na sua morada em qualquer parte da Europa."
+                }
+            }
+        },
+        "features": {
+            "title": "Porquê Escolher a Express Driving Licence?",
+            "subtitle": "Tudo o que precisa para uma candidatura simples e sem stress",
+            "items": {
+                "fast": {
+                    "title": "Processamento Ultrarrápido",
+                    "desc": "Candidaturas processadas quickly. Sem esperar meses pela sua carta."
+                },
+                "verified": {
+                    "title": "Certificado pelo IMT",
+                    "desc": "Cada carta é oficialmente certificada pelo IMT através da rede UECATIS. 100% autêntica e legalmente válida."
+                },
+                "secure": {
+                    "title": "Segurança Bancária",
+                    "desc": "Os seus dados pessoais são protegidos com encriptação AES-256 e conformidade rigorosa com o RGPD."
+                },
+                "support": {
+                    "title": "Suporte 7/7",
+                    "desc": "A nossa equipa multilingue está disponível 24 horas por dia, 7 dias por semana para o ajudar."
+                },
+                "digital": {
+                    "title": "Processo Totalmente Digital",
+                    "desc": "Carregue os seus documentos digitalmente. Sem necessidade de visitas presenciais."
+                },
+                "global": {
+                    "title": "Cobertura Pan-Europeia",
+                    "desc": "Entregamos em 28 países europeus. Onde quer que esteja, fazemos chegar a sua carta."
+                }
+            }
+        },
+        "stats": {
+            "licenses": "+50 000",
+            "licensesLabel": "Cartas Emitidas",
+            "success": "98%",
+            "successLabel": "Taxa de Sucesso",
+            "rating": "4,9/5",
+            "ratingLabel": "Avaliação dos Clientes",
+            "countries": "28",
+            "countriesLabel": "Países Abrangidos"
+        },
+        "testimonials": {
+            "title": "O Que Dizem os Nossos Clientes",
+            "subtitle": "Milhares de condutores satisfeitos em toda a Europa",
+            "items": {
+                "1": {
+                    "name": "James Mitchell",
+                    "location": "Londres, Reino Unido",
+                    "text": "Estava cético no início, mas o processo foi incrivelmente fluido. Recebi a minha carta em menos de uma semana. Um serviço absolutamente excelente!",
+                    "rating": 5
+                },
+                "2": {
+                    "name": "Sophie Dubois",
+                    "location": "Bruxelas, Bélgica",
+                    "text": "Como residente belga, precisava urgentemente de uma carta UK. A Express Driving Licence tratou de tudo de forma muito profissional. Muito recomendada!",
+                    "rating": 5
+                },
+                "3": {
+                    "name": "Marco Esposito",
+                    "location": "Milão, Itália",
+                    "text": "Rápido, fiável e transparente. A equipa manteve-me informado em cada etapa. A minha carta chegou em perfeitas condições. 5 estrelas!",
+                    "rating": 5
+                }
+            }
+        },
+        "faq": {
+            "title": "Perguntas Frequentes",
+            "subtitle": "Tudo o que precisa de saber sobre o nosso serviço",
+            "items": {
+                "1": {
+                    "q": "A carta de condução é legalmente válida?",
+                    "a": "Sim. Cada carta emitida pelo nosso serviço é oficialmente processada e certificada pelo IMT (Instituto da Mobilidade e dos Transportes) através da rede UECATIS, tornando-a 100% legalmente válida e reconhecida em 28 países europeus."
+                },
+                "2": {
+                    "q": "Quanto tempo demora o processo?",
+                    "a": "O tempo de processamento varia consoante o pedido. Tratamos cada caso o mais rapidamente possível e mantemo-lo informado em cada etapa."
+                },
+                "3": {
+                    "q": "Que documentos preciso de fornecer?",
+                    "a": "Necessitará de três documentos: uma fotografia 4×4 (fundo branco), uma foto do seu documento de identidade (cartão de cidadão ou passaporte) e uma foto da sua assinatura manuscrita."
+                },
+                "4": {
+                    "q": "Posso candidatar-me se vivo fora do Reino Unido?",
+                    "a": "Com certeza. O nosso serviço foi concebido para residentes europeus. Processamos candidaturas de todos os 28 países que abrangemos e entregamos diretamente na sua morada."
+                },
+                "5": {
+                    "q": "O que acontece se a minha candidatura for recusada?",
+                    "a": "No raro caso de uma recusa, contactamos imediatamente, explicamos o motivo e trabalhamos consigo para resolver quaisquer problemas ou procedemos ao reembolso total se não conseguirmos avançar."
+                },
+                "6": {
+                    "q": "Como posso pagar o serviço?",
+                    "a": "Aceitamos pagamentos seguros por cartão (Visa, Mastercard, Amex) com verificação 3D Secure, bem como transferências bancárias. O pagamento só é exigido depois de a sua candidatura ter sido analisada e aprovada."
+                }
+            }
+        },
+        "cta": {
+            "title": "Pronto para Obter a Sua Carta?",
+            "subtitle": "Junte-se a mais de 50.000 condutores que confiam na Express Driving Licence. Candidate-se hoje.",
+            "button": "Iniciar a Minha Candidatura"
+        },
+        "footer": {
+            "tagline": "Cartas de condução rápidas, seguras e certificadas pelo IMT em toda a Europa.",
+            "contact": "Contacto",
+            "contactEmail": "contact@xpressdrivinglicense.com",
+            "links": "Ligações Rápidas",
+            "legal": "Informação Legal",
+            "privacy": "Política de Privacidade",
+            "terms": "Termos de Serviço",
+            "rights": "© {year} Express Driving Licence. Todos os direitos reservados."
+        }
+    },
+    "auth": {
+        "signInTitle": "Bem-vindo de Volta",
+        "signInSubtitle": "Inicie sessão na sua conta Express Driving Licence",
+        "signUpTitle": "Criar a Sua Conta",
+        "signUpSubtitle": "Inicie hoje a sua candidatura à carta de condução",
+        "email": "Endereço de e-mail",
+        "password": "Palavra-passe",
+        "firstName": "Nome próprio",
+        "lastName": "Apelido",
+        "signInButton": "Entrar",
+        "signUpButton": "Criar conta",
+        "noAccount": "Não tem conta?",
+        "alreadyHaveAccount": "Já tem conta?",
+        "signUpLink": "Crie uma",
+        "signInLink": "Entrar",
+        "verifyTitle": "Verifique o seu e-mail",
+        "verifySubtitle": "Enviámos um código de 6 dígitos para {email}",
+        "verifyButton": "Verificar e-mail",
+        "verifyCode": "Código de verificação",
+        "resend": "Reenviar código",
+        "backToSignIn": "Voltar ao início de sessão"
+    },
+    "dashboard": {
+        "title": "A Minha Área",
+        "welcome": "Bem-vindo de volta, {name}",
+        "myRequests": "As Minhas Candidaturas",
+        "newRequest": "Nova Candidatura",
+        "noRequests": "Ainda não tem nenhuma candidatura.",
+        "noRequestsCta": "Iniciar a minha primeira candidatura",
+        "requestId": "Candidatura n.º{id}",
+        "submittedOn": "Submetida em {date}",
+        "status": {
+            "pending": "Em Análise",
+            "approved": "Aprovada — Pagamento Necessário",
+            "rejected": "Candidatura Recusada",
+            "paid": "Pagamento Confirmado"
+        },
+        "statusDesc": {
+            "pending": "O seu pedido está a ser analisado pela nossa equipa. Notificamo-lo o mais brevemente possível.",
+            "approved": "A sua candidatura foi aprovada. Proceda ao pagamento para continuar.",
+            "rejected": "Infelizmente a sua candidatura não foi aprovada.",
+            "paid": "O seu pagamento foi confirmado. A sua carta está a ser processada."
+        },
+        "pay": "Proceder ao Pagamento",
+        "viewDetails": "Ver Detalhes"
+    },
+    "apply": {
+        "title": "Pedir a Sua Carta de Condução",
+        "subtitle": "Preencha o formulário abaixo. A nossa equipa analisará o seu pedido o mais brevemente possível.",
+        "sections": {
+            "personal": "Informação Pessoal",
+            "contact": "Dados de Contacto",
+            "licence": "Informação sobre a Carta",
+            "additional": "Informação Adicional",
+            "documents": "Documentos"
+        },
+        "fields": {
+            "gender": "Género",
+            "genderMale": "Masculino",
+            "genderFemale": "Feminino",
+            "firstName": "Nome Próprio",
+            "lastName": "Apelido",
+            "email": "Endereço de E-mail",
+            "originCountry": "País de Origem",
+            "currentCountry": "País de Residência Atual",
+            "city": "Cidade",
+            "canDrive": "Possui atualmente uma carta de condução?",
+            "canDriveYes": "Sim, tenho carta de condução",
+            "canDriveNo": "Não, não tenho carta de condução",
+            "licenceCategory": "Categoria de Carta Pretendida",
+            "licenceCategoryPlaceholder": "ex. B (Automóvel), A (Motociclo), C (Camião)...",
+            "phone": "Número de Telefone",
+            "phonePlaceholder": "+351 91 000 0000",
+            "hasWhatsapp": "Este número está no WhatsApp?",
+            "allowWhatsapp": "Podemos contactá-lo via WhatsApp?",
+            "comments": "Comentários Adicionais",
+            "commentsPlaceholder": "Qualquer informação adicional relevante para a sua candidatura...",
+            "dateOfBirth": "Data de nascimento",
+            "dateOfBirthPlaceholder": "DD/MM/AAAA",
+            "nationality": "Nacionalidade",
+            "address": "Endereço",
+            "postalCode": "Código postal",
+            "previousLicensePlaceholder": "ex. Portugal, França...",
+            "documentsIntro": "Carregue os seguintes 3 documentos. Formatos aceites: JPG, PNG, PDF (máx. 5 MB cada).",
+            "proofOfIdentity": "Foto do seu documento de identidade",
+            "proofOfIdentityHint": "frente do cartão de cidadão ou passaporte",
+            "proofOfAddress": "Foto da sua assinatura",
+            "proofOfAddressHint": "assinatura manuscrita em papel branco",
+            "photo": "Fotografia 4×4",
+            "photoHint": "fundo branco, foto recente",
+            "uploadClick": "Clique para carregar",
+            "uploaded": "Carregado",
+            "uploadHint": "JPG · PNG · PDF · máx 5 MB"
+        },
+        "categories": {
+            "A": "A — Motociclo",
+            "A1": "A1 — Motociclo Ligeiro",
+            "A2": "A2 — Motociclo Médio",
+            "B": "B — Automóvel",
+            "B1": "B1 — Quadriciclo Ligeiro",
+            "BE": "BE — Automóvel com reboque",
+            "C": "C — Camião / Veículo Pesado",
+            "C1": "C1 — Camião Médio",
+            "CE": "CE — Camião com reboque",
+            "D": "D — Autocarro / Camioneta",
+            "D1": "D1 — Minibus",
+            "DE": "DE — Autocarro com reboque"
+        },
+        "validation": {
+            "required": "Este campo é obrigatório",
+            "invalidEmail": "Por favor introduza um endereço de e-mail válido",
+            "invalidPhone": "Por favor introduza um número de telefone válido",
+            "minLength": "Mínimo de {min} caracteres necessários"
+        },
+        "submit": "Submeter a Minha Candidatura",
+        "submitting": "A submeter...",
+        "success": {
+            "title": "Candidatura Submetida!",
+            "message": "Obrigado. O seu pedido foi recebido e está a ser analisado. A nossa equipa entrará em contacto consigo em breve."
+        },
+        "nav": {
+            "back": "Voltar",
+            "next": "Seguinte",
+            "backToDashboard": "Voltar ao painel"
+        }
+    }
 }

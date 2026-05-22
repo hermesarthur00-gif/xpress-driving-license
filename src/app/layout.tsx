@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     keywords: [
         "driving licence",
         "permis de conduire",
-        "DVLA",
+        "UECATIS",
         "driving license application",
         "express licence",
     ],

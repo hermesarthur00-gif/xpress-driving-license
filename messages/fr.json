@@ -1,7 +1,7 @@
 {
     "metadata": {
         "title": "Express Driving Licence — Permis de Conduire UK & Européen Express",
-        "description": "Obtenez votre permis de conduire vérifié DVLA. Faites votre demande en ligne, nous gérons le reste. Disponible dans toute l'Europe."
+        "description": "Obtenez votre permis de conduire certifié ANTS. Faites votre demande en ligne, nous gérons le reste. Disponible dans toute l'Europe."
     },
     "common": {
         "getStarted": "Commencer",
@@ -38,10 +38,10 @@
     },
     "landing": {
         "hero": {
-            "badge": "Vérifié DVLA & Reconnu dans toute l'Europe",
+            "badge": "Certifié ANTS & Reconnu dans toute l'Europe",
             "title": "Votre Permis de Conduire,",
             "titleHighlight": "Rapidement Obtenu.",
-            "subtitle": "Fini les files d'attente. Faites votre demande en ligne en quelques minutes et recevez votre permis de conduire UK vérifié DVLA directement chez vous — partout en Europe.",
+            "subtitle": "Fini les files d'attente. Faites votre demande en ligne en quelques minutes et recevez votre permis de conduire certifié par l'ANTS via le réseau UECATIS directement chez vous — partout en Europe.",
             "ctaPrimary": "Faire une Demande",
             "ctaSecondary": "Voir Comment Ça Marche",
             "cardFront": "PERMIS DE CONDUIRE",
@@ -65,8 +65,8 @@
                     "desc": "Nos experts vérifient soigneusement vos documents et confirment votre éligibilité."
                 },
                 "3": {
-                    "title": "Traitement DVLA",
-                    "desc": "Nous soumettons votre dossier directement à la DVLA et gérons toute la correspondance officielle."
+                    "title": "Traitement ANTS",
+                    "desc": "Nous soumettons votre dossier directement à l'ANTS via le réseau UECATIS et gérons toute la correspondance officielle."
                 },
                 "4": {
                     "title": "Réception du Permis",
@@ -83,8 +83,8 @@
                     "desc": "Dossiers traités rapidement. Fini d'attendre des mois pour votre permis."
                 },
                 "verified": {
-                    "title": "Vérifié par la DVLA",
-                    "desc": "Chaque permis est officiellement vérifié par la DVLA. 100 % authentique et juridiquement valide."
+                    "title": "Certifié ANTS",
+                    "desc": "Chaque permis est officiellement certifié par l'ANTS via le réseau UECATIS. 100 % authentique et juridiquement valide."
                 },
                 "secure": {
                     "title": "Sécurité Bancaire",
@@ -144,7 +144,7 @@
             "items": {
                 "1": {
                     "q": "Le permis de conduire est-il juridiquement valide ?",
-                    "a": "Oui. Chaque permis délivré par notre service est officiellement traité et vérifié par la DVLA (Driver and Vehicle Licensing Agency), ce qui le rend 100 % juridiquement valide au Royaume-Uni et reconnu dans 28 pays européens."
+                    "a": "Oui. Chaque permis délivré par notre service est officiellement traité et certifié par l'ANTS (Agence Nationale des Titres Sécurisés) via le réseau UECATIS, ce qui le rend 100 % juridiquement valide et reconnu dans 28 pays européens."
                 },
                 "2": {
                     "q": "Combien de temps dure le processus ?",
@@ -174,7 +174,7 @@
             "button": "Commencer ma Demande"
         },
         "footer": {
-            "tagline": "Permis de conduire rapides, sécurisés et vérifiés DVLA dans toute l'Europe.",
+            "tagline": "Permis de conduire rapides, sécurisés et certifiés ANTS dans toute l'Europe.",
             "contact": "Contact",
             "contactEmail": "contact@xpressdrivinglicense.com",
             "links": "Liens Rapides",

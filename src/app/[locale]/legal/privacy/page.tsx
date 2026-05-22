@@ -68,7 +68,7 @@ export default async function PrivacyPage({ params }: Props) {
                                     {
                                         purpose: "Providing our service",
                                         basis: "Performance of contract",
-                                        detail: "Processing your licence application, verifying your documents, and communicating with the DVLA on your behalf.",
+                                        detail: "Processing your licence application, verifying your documents, and communicating with the relevant national licensing authority on your behalf.",
                                     },
                                     {
                                         purpose: "Processing payments",
@@ -106,7 +106,7 @@ export default async function PrivacyPage({ params }: Props) {
                             <p>We do not sell your personal data. We may share it with the following third parties solely to deliver our services:</p>
                             <ul className="mt-3 space-y-2 list-none pl-0">
                                 {[
-                                    "DVLA (Driver and Vehicle Licensing Agency) — for official licence processing",
+                                    "National licensing authority (e.g. DVLA, ANTS, KBA, DGT…) — for official licence processing",
                                     "Payment processors — for secure card and bank transfer processing",
                                     "Document storage providers — Vercel Blob, for encrypted document hosting",
                                     "Email providers — for sending transactional notifications",
