@@ -6,7 +6,8 @@ import { routing } from "@/i18n/routing";
 import prisma from "@/lib/prisma";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Plus, Zap, FileText, Clock, CheckCircle2, XCircle, CreditCard, BadgeCheck } from "lucide-react";
+import { Plus, FileText, Clock, CheckCircle2, XCircle, CreditCard, BadgeCheck } from "lucide-react";
+import Image from "next/image";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -44,9 +45,7 @@ export default async function DashboardPage({ params }: Props) {
                 {/* Header */}
                 <div className="flex items-center justify-between mb-10">
                     <div className="flex items-center gap-3">
-                        <div className="w-9 h-9 rounded-xl bg-linear-to-br from-xdl-cyan to-xdl-violet flex items-center justify-center">
-                            <Zap className="w-4 h-4 text-black fill-black" />
-                        </div>
+                        <Image src="/logo.jpg" alt="Express Driving Licence" width={36} height={36} className="rounded-xl object-cover" />
                         <div>
                             <h1 className="text-xl font-bold text-xdl-text">{t("title")}</h1>
                             <p className="text-xs text-xdl-text/40">{t("myRequests")}</p>

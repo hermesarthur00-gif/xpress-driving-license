@@ -8,7 +8,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { InputOTP, InputOTPGroup, InputOTPSlot } from "@/components/ui/input-otp";
-import { Zap, Eye, EyeOff, Mail, ArrowRight } from "lucide-react";
+import { Eye, EyeOff, Mail, ArrowRight } from "lucide-react";
+import Image from "next/image";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
 
@@ -72,9 +73,7 @@ export default function SignUpPage() {
             <div className="w-full max-w-md relative z-10">
                 {/* Logo */}
                 <Link href="/" className="flex items-center justify-center gap-2 mb-8 w-fit mx-auto">
-                    <div className="w-9 h-9 rounded-xl bg-linear-to-br from-xdl-cyan to-xdl-violet flex items-center justify-center">
-                        <Zap className="w-4.5 h-4.5 text-black fill-black" />
-                    </div>
+                    <Image src="/logo.jpg" alt="Express Driving Licence" width={36} height={36} className="rounded-xl object-cover" />
                     <span className="font-bold text-base bg-linear-to-r from-xdl-cyan to-xdl-violet bg-clip-text text-transparent">
                         Express Driving Licence
                     </span>

@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { Zap, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
+import Image from "next/image";
 import { IconBrandFacebook, IconBrandInstagram, IconBrandWhatsapp } from "@tabler/icons-react";
 
 export default function LandingFooter() {
@@ -27,9 +28,7 @@ export default function LandingFooter() {
                     {/* Brand */}
                     <div className="space-y-3">
                         <Link href="/" className="flex items-center gap-2 w-fit">
-                            <div className="w-8 h-8 rounded-lg bg-linear-to-br from-xdl-cyan to-xdl-violet flex items-center justify-center">
-                                <Zap className="w-4 h-4 text-black fill-black" />
-                            </div>
+                            <Image src="/logo.jpg" alt="Express Driving Licence" width={32} height={32} className="rounded-lg object-cover" />
                             <span className="font-bold text-sm bg-linear-to-r from-xdl-cyan to-xdl-violet bg-clip-text text-transparent">
                                 Express Driving Licence
                             </span>

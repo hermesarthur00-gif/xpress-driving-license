@@ -7,7 +7,8 @@ import { SignedIn, SignedOut } from "@clerk/nextjs";
 import UserMenu from "@/components/user-menu";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Menu, Zap } from "lucide-react";
+import { Menu } from "lucide-react";
+import Image from "next/image";
 
 export default function LandingHeader() {
     const t = useTranslations();
@@ -27,9 +28,7 @@ export default function LandingHeader() {
 
                 {/* Logo */}
                 <Link href="/" className="flex items-center gap-2 shrink-0">
-                    <div className="w-8 h-8 rounded-lg bg-linear-to-br from-xdl-cyan to-xdl-violet flex items-center justify-center">
-                        <Zap className="w-4 h-4 text-black fill-black" />
-                    </div>
+                    <Image src="/logo.jpg" alt="Express Driving Licence" width={32} height={32} className="rounded-lg object-cover" />
                     <span className="font-bold text-sm tracking-tight bg-linear-to-r from-xdl-cyan to-xdl-violet bg-clip-text text-transparent hidden sm:block">
                         Express Driving Licence
                     </span>
@@ -110,9 +109,7 @@ export default function LandingHeader() {
                         <SheetContent side="right" className="bg-xdl-deeper border-xdl-cyan/10 w-64">
                             <div className="flex flex-col gap-6 pt-8">
                                 <div className="flex items-center gap-2">
-                                    <div className="w-7 h-7 rounded-lg bg-linear-to-br from-xdl-cyan to-xdl-violet flex items-center justify-center">
-                                        <Zap className="w-3.5 h-3.5 text-black fill-black" />
-                                    </div>
+                                    <Image src="/logo.jpg" alt="Express Driving Licence" width={28} height={28} className="rounded-lg object-cover" />
                                     <span className="font-bold text-sm text-xdl-text">
                                         Express Driving Licence
                                     </span>

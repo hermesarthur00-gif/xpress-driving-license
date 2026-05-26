@@ -11,7 +11,8 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { toast } from "sonner";
-import { ArrowLeft, ArrowRight, CheckCircle, Upload, Loader2, Zap, FileText, User, MapPin, Car } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle, Upload, Loader2, FileText, User, MapPin, Car } from "lucide-react";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -180,9 +181,7 @@ export default function ApplyPage() {
                     <Link href="/dashboard" className="text-xdl-text/40 hover:text-xdl-text/70 transition-colors">
                         <ArrowLeft className="w-5 h-5" />
                     </Link>
-                    <div className="w-8 h-8 rounded-lg bg-linear-to-br from-xdl-cyan to-xdl-violet flex items-center justify-center">
-                        <Zap className="w-4 h-4 text-black fill-black" />
-                    </div>
+                    <Image src="/logo.jpg" alt="Express Driving Licence" width={32} height={32} className="rounded-lg object-cover" />
                     <div>
                         <h1 className="text-lg font-bold text-xdl-text leading-tight">{t("title")}</h1>
                         <p className="text-xs text-xdl-text/40">{t("subtitle")}</p>
