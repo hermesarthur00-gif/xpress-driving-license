@@ -2,23 +2,29 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Mail } from "lucide-react";
 import Image from "next/image";
-import { IconBrandFacebook, IconBrandInstagram, IconBrandWhatsapp } from "@tabler/icons-react";
+import {
+    IconBrandFacebook,
+    IconBrandInstagram,
+    IconBrandWhatsapp,
+} from "@tabler/icons-react";
 
 export default function LandingFooter() {
     const t = useTranslations("landing.footer");
+    const nav = useTranslations("nav");
     const year = new Date().getFullYear();
 
     const navLinks = [
-        { label: "How It Works",  href: "#how-it-works" },
-        { label: "Features",      href: "#features" },
-        { label: "Testimonials",  href: "#testimonials" },
-        { label: "FAQ",           href: "#faq" },
+        { label: nav("howItWorks"), href: "#how-it-works" },
+        { label: nav("features"),   href: "#features" },
+        { label: nav("testimonials"), href: "#testimonials" },
+        { label: nav("faq"),        href: "#faq" },
+        { label: nav("about"),      href: "/about" },
     ];
 
     const socialLinks = [
-        { icon: IconBrandFacebook,  href: "#", label: "Facebook" },
+        { icon: IconBrandFacebook, href: "#", label: "Facebook" },
         { icon: IconBrandInstagram, href: "#", label: "Instagram" },
-        { icon: IconBrandWhatsapp,  href: "#", label: "WhatsApp" },
+        { icon: IconBrandWhatsapp, href: "#", label: "WhatsApp" },
     ];
 
     return (
@@ -27,8 +33,17 @@ export default function LandingFooter() {
                 <div className="grid md:grid-cols-3 gap-10 mb-10">
                     {/* Brand */}
                     <div className="space-y-3">
-                        <Link href="/" className="flex items-center gap-2 w-fit">
-                            <Image src="/logo.jpg" alt="Express Driving Licence" width={32} height={32} className="rounded-lg object-cover" />
+                        <Link
+                            href="/"
+                            className="flex items-center gap-2 w-fit"
+                        >
+                            <Image
+                                src="/logo.jpg"
+                                alt="Express Driving Licence"
+                                width={32}
+                                height={32}
+                                className="rounded-lg object-cover"
+                            />
                             <span className="font-bold text-sm bg-linear-to-r from-xdl-cyan to-xdl-violet bg-clip-text text-transparent">
                                 Express Driving Licence
                             </span>
@@ -58,13 +73,13 @@ export default function LandingFooter() {
                         </p>
                         <nav className="flex flex-col gap-2">
                             {navLinks.map((link) => (
-                                <a
+                                <Link
                                     key={link.href}
                                     href={link.href}
                                     className="text-sm text-xdl-text/45 hover:text-xdl-cyan transition-colors w-fit"
                                 >
                                     {link.label}
-                                </a>
+                                </Link>
                             ))}
                         </nav>
                     </div>
@@ -82,16 +97,28 @@ export default function LandingFooter() {
                             {t("contactEmail")}
                         </a>
                         <div className="flex flex-col gap-2 pt-1">
-                            <Link href="/about" className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit">
+                            <Link
+                                href="/about"
+                                className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit"
+                            >
                                 {t("about")}
                             </Link>
-                            <Link href="/legal/privacy" className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit">
+                            <Link
+                                href="/legal/privacy"
+                                className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit"
+                            >
                                 {t("privacy")}
                             </Link>
-                            <Link href="/legal/terms" className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit">
+                            <Link
+                                href="/legal/terms"
+                                className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit"
+                            >
                                 {t("terms")}
                             </Link>
-                            <Link href="/legal/mentions" className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit">
+                            <Link
+                                href="/legal/mentions"
+                                className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit"
+                            >
                                 {t("legal")}
                             </Link>
                         </div>
