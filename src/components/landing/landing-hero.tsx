@@ -37,7 +37,10 @@ function LicenseImageCard() {
             onMouseEnter={() => setFlipped(true)}
             onMouseLeave={() => setFlipped(false)}
         >
-            <div className="xdl-flip-inner" data-flipped={flipped ? "true" : "false"}>
+            <div
+                className="xdl-flip-inner"
+                data-flipped={flipped ? "true" : "false"}
+            >
                 <div className="xdl-flip-front rounded-2xl overflow-hidden border border-xdl-cyan/30 shadow-2xl shadow-xdl-cyan/10">
                     <div className="relative w-full h-full">
                         <Image
@@ -166,9 +169,7 @@ function LicenseCard() {
                         </div>
                         <div className="grid grid-cols-2 gap-2 text-[10px] text-xdl-text/50">
                             <div>
-                                <span className="text-xdl-cyan/70">
-                                    Ref:
-                                </span>{" "}
+                                <span className="text-xdl-cyan/70">Ref:</span>{" "}
                                 EU-2024-LIC-001
                             </div>
                             <div>
@@ -277,7 +278,7 @@ export default function LandingHero() {
                     </div>
 
                     {/* Right — license card */}
-                    <div className="relative hidden lg:flex items-center justify-center">
+                    <div className="relative flex items-center justify-center">
                         <div className="absolute inset-8 bg-linear-to-r from-xdl-cyan/8 to-xdl-violet/8 rounded-3xl blur-3xl xdl-glow-pulse" />
                         <div className="relative w-full max-w-sm xdl-float">
                             <LicenseImageCard />
