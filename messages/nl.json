@@ -34,7 +34,8 @@
         "apply": "Nu Aanvragen",
         "dashboard": "Mijn Omgeving",
         "signIn": "Inloggen",
-        "signUp": "Aan de slag"
+        "signUp": "Aan de slag",
+        "about": "Over ons"
     },
     "landing": {
         "hero": {
@@ -181,7 +182,8 @@
             "legal": "Juridisch",
             "privacy": "Privacybeleid",
             "terms": "Gebruiksvoorwaarden",
-            "rights": "© {year} Express Driving Licence. Alle rechten voorbehouden."
+            "rights": "© {year} Express Driving Licence. Alle rechten voorbehouden.",
+            "about": "Over ons"
         }
     },
     "auth": {
@@ -308,6 +310,47 @@
             "back": "Terug",
             "next": "Volgende",
             "backToDashboard": "Terug naar dashboard"
+        }
+    },
+    "about": {
+        "meta": {
+            "title": "Over ons — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Ons Verhaal",
+            "title": "Rijbewijs",
+            "titleHighlight": "Vereenvoudigd",
+            "subtitle": "Wij verbinden Europeanen met hun nationale rijbewijsautoriteit — snel, veilig en zonder de papierwerk-nachtmerrie."
+        },
+        "mission": {
+            "label": "Onze Missie",
+            "title": "Toegang tot officiële rijbewijzen vereenvoudigen",
+            "body": "Express Driving Licence is opgericht om de barrières tussen burgers en hun nationale rijbewijsautoriteit weg te nemen. Of u nu verhuisd bent, uw rijbewijs verloren heeft of een vervanging nodig heeft — wij regelen het hele proces, van documentenverzameling tot officiële indiening via de RDW en UECATIS."
+        },
+        "values": {
+            "label": "Onze Waarden",
+            "official": {
+                "title": "Officieel en Gecertificeerd",
+                "desc": "Elk rijbewijs wordt verwerkt via de RDW en het UECATIS-netwerk. Geen grijze gebieden, geen shortcuts."
+            },
+            "secure": {
+                "title": "Veiligheid by Design",
+                "desc": "Uw documenten en persoonlijke gegevens zijn beveiligd met bankwaardige encryptie en worden nooit gedeeld met derden."
+            },
+            "human": {
+                "title": "Menselijke Ondersteuning",
+                "desc": "Ons team staat bij elke stap van uw aanvraag klaar — echte mensen, geen geautomatiseerde doodlopende wegen."
+            }
+        },
+        "stats": {
+            "licences": "Rijbewijzen Verwerkt",
+            "countries": "Landen Gedekt",
+            "success": "Slagingspercentage"
+        },
+        "cta": {
+            "title": "Klaar om te beginnen?",
+            "subtitle": "Sluit u aan bij meer dan 50.000 Europeanen die hun rijbewijs bij ons hebben verkregen.",
+            "button": "Mijn aanvraag starten"
         }
     }
 }

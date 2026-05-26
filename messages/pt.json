@@ -34,7 +34,8 @@
         "apply": "Candidatar-se",
         "dashboard": "A Minha Área",
         "signIn": "Entrar",
-        "signUp": "Começar"
+        "signUp": "Começar",
+        "about": "Sobre nós"
     },
     "landing": {
         "hero": {
@@ -181,7 +182,8 @@
             "legal": "Informação Legal",
             "privacy": "Política de Privacidade",
             "terms": "Termos de Serviço",
-            "rights": "© {year} Express Driving Licence. Todos os direitos reservados."
+            "rights": "© {year} Express Driving Licence. Todos os direitos reservados.",
+            "about": "Sobre nós"
         }
     },
     "auth": {
@@ -308,6 +310,47 @@
             "back": "Voltar",
             "next": "Seguinte",
             "backToDashboard": "Voltar ao painel"
+        }
+    },
+    "about": {
+        "meta": {
+            "title": "Sobre nós — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "A Nossa História",
+            "title": "Carta de Condução",
+            "titleHighlight": "Simplificada",
+            "subtitle": "Conectamos os europeus com a sua autoridade nacional de emissão de cartas de condução — de forma rápida, segura e sem o pesadelo da burocracia."
+        },
+        "mission": {
+            "label": "A Nossa Missão",
+            "title": "Simplificar o acesso a cartas de condução oficiais",
+            "body": "A Express Driving Licence foi criada para remover as barreiras entre os cidadãos e a sua autoridade nacional de emissão de cartas de condução. Quer tenha mudado de residência, perdido a carta ou necessite de uma substituição, gerimos todo o processo — desde a recolha de documentos até à submissão oficial através do IMT e UECATIS."
+        },
+        "values": {
+            "label": "Os Nossos Valores",
+            "official": {
+                "title": "Oficial e Certificado",
+                "desc": "Cada carta é processada através do IMT e da rede UECATIS. Sem zonas cinzentas, sem atalhos."
+            },
+            "secure": {
+                "title": "Segurança por Design",
+                "desc": "Os seus documentos e dados pessoais são protegidos com encriptação de nível bancário e nunca são partilhados com terceiros."
+            },
+            "human": {
+                "title": "Suporte Humano",
+                "desc": "A nossa equipa está disponível em cada etapa da sua candidatura — pessoas reais, sem becos sem saída automatizados."
+            }
+        },
+        "stats": {
+            "licences": "Cartas Processadas",
+            "countries": "Países Cobertos",
+            "success": "Taxa de Sucesso"
+        },
+        "cta": {
+            "title": "Pronto para começar?",
+            "subtitle": "Junte-se a mais de 50 000 europeus que obtiveram a sua carta de condução connosco.",
+            "button": "Iniciar a minha candidatura"
         }
     }
 }

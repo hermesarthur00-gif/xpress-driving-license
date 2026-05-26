@@ -34,7 +34,8 @@
         "apply": "Apply Now",
         "dashboard": "My Dashboard",
         "signIn": "Sign In",
-        "signUp": "Get Started"
+        "signUp": "Get Started",
+        "about": "About Us"
     },
     "landing": {
         "hero": {
@@ -181,7 +182,8 @@
             "legal": "Legal",
             "privacy": "Privacy Policy",
             "terms": "Terms of Service",
-            "rights": "© {year} Express Driving Licence. All rights reserved."
+            "rights": "© {year} Express Driving Licence. All rights reserved.",
+            "about": "About Us"
         }
     },
     "auth": {
@@ -308,6 +310,47 @@
             "back": "Back",
             "next": "Next",
             "backToDashboard": "Back to Dashboard"
+        }
+    },
+    "about": {
+        "meta": {
+            "title": "About Us — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Our Story",
+            "title": "Driving Licence",
+            "titleHighlight": "Made Simple",
+            "subtitle": "We connect Europeans with their national licensing authority — fast, secure, and without the paperwork nightmare."
+        },
+        "mission": {
+            "label": "Our Mission",
+            "title": "Simplifying Access to Official Driving Licences",
+            "body": "Express Driving Licence was founded to remove the barriers between citizens and their national licensing authority. Whether you've relocated, lost your licence, or need a replacement, we manage the entire process — from document collection to official submission through UECATIS."
+        },
+        "values": {
+            "label": "Our Values",
+            "official": {
+                "title": "Official & Certified",
+                "desc": "Every licence is processed through UECATIS and the relevant national authority. No grey areas, no shortcuts."
+            },
+            "secure": {
+                "title": "Secure by Design",
+                "desc": "Your documents and personal data are protected with bank-grade encryption and never shared with third parties."
+            },
+            "human": {
+                "title": "Human Support",
+                "desc": "Our team is available at every step of your application — real people, no automated dead-ends."
+            }
+        },
+        "stats": {
+            "licences": "Licences Processed",
+            "countries": "Countries Covered",
+            "success": "Success Rate"
+        },
+        "cta": {
+            "title": "Ready to get started?",
+            "subtitle": "Join over 50,000 Europeans who have obtained their driving licence with us.",
+            "button": "Start My Application"
         }
     }
 }

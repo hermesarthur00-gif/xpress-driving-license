@@ -34,7 +34,8 @@
         "apply": "Fai Domanda",
         "dashboard": "La Mia Area",
         "signIn": "Accedi",
-        "signUp": "Inizia"
+        "signUp": "Inizia",
+        "about": "Chi siamo"
     },
     "landing": {
         "hero": {
@@ -181,7 +182,8 @@
             "legal": "Note Legali",
             "privacy": "Informativa sulla Privacy",
             "terms": "Termini di Servizio",
-            "rights": "© {year} Express Driving Licence. Tutti i diritti riservati."
+            "rights": "© {year} Express Driving Licence. Tutti i diritti riservati.",
+            "about": "Chi siamo"
         }
     },
     "auth": {
@@ -308,6 +310,47 @@
             "back": "Indietro",
             "next": "Avanti",
             "backToDashboard": "Torna alla dashboard"
+        }
+    },
+    "about": {
+        "meta": {
+            "title": "Chi siamo — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "La Nostra Storia",
+            "title": "Patente di Guida",
+            "titleHighlight": "Semplificata",
+            "subtitle": "Colleghiamo gli europei con la loro autorità nazionale di rilascio delle patenti — in modo rapido, sicuro e senza l'incubo della burocrazia."
+        },
+        "mission": {
+            "label": "La Nostra Missione",
+            "title": "Semplificare l'accesso alle patenti di guida ufficiali",
+            "body": "Express Driving Licence è stato creato per rimuovere le barriere tra i cittadini e la loro autorità nazionale di rilascio delle patenti. Che tu ti sia trasferito, abbia perso la patente o abbia bisogno di una sostituzione, gestiamo l'intero processo — dalla raccolta dei documenti alla presentazione ufficiale tramite la Motorizzazione Civile e UECATIS."
+        },
+        "values": {
+            "label": "I Nostri Valori",
+            "official": {
+                "title": "Ufficiale e Certificato",
+                "desc": "Ogni patente viene elaborata tramite la Motorizzazione Civile e la rete UECATIS. Nessuna zona grigia, nessuna scorciatoia."
+            },
+            "secure": {
+                "title": "Sicurezza by Design",
+                "desc": "I tuoi documenti e dati personali sono protetti con crittografia di livello bancario e non vengono mai condivisi con terze parti."
+            },
+            "human": {
+                "title": "Supporto Umano",
+                "desc": "Il nostro team è disponibile in ogni fase della tua domanda — persone reali, nessun vicolo cieco automatizzato."
+            }
+        },
+        "stats": {
+            "licences": "Patenti Elaborate",
+            "countries": "Paesi Coperti",
+            "success": "Tasso di Successo"
+        },
+        "cta": {
+            "title": "Pronto per iniziare?",
+            "subtitle": "Unisciti a oltre 50.000 europei che hanno ottenuto la loro patente con noi.",
+            "button": "Inizia la mia domanda"
         }
     }
 }

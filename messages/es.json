@@ -34,7 +34,8 @@
         "apply": "Solicitar Ahora",
         "dashboard": "Mi Panel",
         "signIn": "Iniciar Sesión",
-        "signUp": "Comenzar"
+        "signUp": "Comenzar",
+        "about": "Sobre nosotros"
     },
     "landing": {
         "hero": {
@@ -181,7 +182,8 @@
             "legal": "Legal",
             "privacy": "Política de Privacidad",
             "terms": "Términos de Servicio",
-            "rights": "© {year} Express Driving Licence. Todos los derechos reservados."
+            "rights": "© {year} Express Driving Licence. Todos los derechos reservados.",
+            "about": "Sobre nosotros"
         }
     },
     "auth": {
@@ -308,6 +310,47 @@
             "back": "Atrás",
             "next": "Siguiente",
             "backToDashboard": "Volver al panel"
+        }
+    },
+    "about": {
+        "meta": {
+            "title": "Sobre nosotros — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Nuestra Historia",
+            "title": "Carné de Conducir",
+            "titleHighlight": "Simplificado",
+            "subtitle": "Conectamos a los europeos con su autoridad nacional de expedición de permisos — de forma rápida, segura y sin la pesadilla del papeleo."
+        },
+        "mission": {
+            "label": "Nuestra Misión",
+            "title": "Simplificando el acceso a los carnés de conducir oficiales",
+            "body": "Express Driving Licence fue creado para eliminar las barreras entre los ciudadanos y su autoridad nacional de expedición de permisos. Ya sea que te hayas mudado, hayas perdido tu carné o necesites un reemplazo, gestionamos todo el proceso — desde la recopilación de documentos hasta la presentación oficial a través de la DGT y UECATIS."
+        },
+        "values": {
+            "label": "Nuestros Valores",
+            "official": {
+                "title": "Oficial y Certificado",
+                "desc": "Cada carné se tramita a través de la DGT y la red UECATIS. Sin zonas grises, sin atajos."
+            },
+            "secure": {
+                "title": "Seguridad por Diseño",
+                "desc": "Tus documentos y datos personales están protegidos con cifrado de nivel bancario y nunca se comparten con terceros."
+            },
+            "human": {
+                "title": "Soporte Humano",
+                "desc": "Nuestro equipo está disponible en cada paso de tu solicitud — personas reales, sin respuestas automatizadas."
+            }
+        },
+        "stats": {
+            "licences": "Carnés Tramitados",
+            "countries": "Países Cubiertos",
+            "success": "Tasa de Éxito"
+        },
+        "cta": {
+            "title": "¿Listo para empezar?",
+            "subtitle": "Únete a más de 50.000 europeos que han obtenido su carné de conducir con nosotros.",
+            "button": "Iniciar mi solicitud"
         }
     }
 }

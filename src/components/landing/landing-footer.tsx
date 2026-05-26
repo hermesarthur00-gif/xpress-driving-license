@@ -83,6 +83,9 @@ export default function LandingFooter() {
                             {t("contactEmail")}
                         </a>
                         <div className="flex flex-col gap-2 pt-1">
+                            <Link href="/about" className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit">
+                                {t("about")}
+                            </Link>
                             <Link href="/legal/privacy" className="text-xs text-xdl-text/30 hover:text-xdl-text/60 transition-colors w-fit">
                                 {t("privacy")}
                             </Link>

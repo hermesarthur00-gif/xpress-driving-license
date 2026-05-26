@@ -34,7 +34,8 @@
         "apply": "Złóż Wniosek",
         "dashboard": "Mój Panel",
         "signIn": "Zaloguj się",
-        "signUp": "Rozpocznij"
+        "signUp": "Rozpocznij",
+        "about": "O nas"
     },
     "landing": {
         "hero": {
@@ -181,7 +182,8 @@
             "legal": "Informacje Prawne",
             "privacy": "Polityka Prywatności",
             "terms": "Warunki Usługi",
-            "rights": "© {year} Express Driving Licence. Wszelkie prawa zastrzeżone."
+            "rights": "© {year} Express Driving Licence. Wszelkie prawa zastrzeżone.",
+            "about": "O nas"
         }
     },
     "auth": {
@@ -308,6 +310,47 @@
             "back": "Wstecz",
             "next": "Dalej",
             "backToDashboard": "Powrót do panelu"
+        }
+    },
+    "about": {
+        "meta": {
+            "title": "O nas — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Nasza Historia",
+            "title": "Prawo Jazdy",
+            "titleHighlight": "Uproszczone",
+            "subtitle": "Łączymy Europejczyków z ich krajowym organem wydającym prawa jazdy — szybko, bezpiecznie i bez koszmaru papierkowej roboty."
+        },
+        "mission": {
+            "label": "Nasza Misja",
+            "title": "Upraszczanie dostępu do oficjalnych praw jazdy",
+            "body": "Express Driving Licence powstał, aby usunąć bariery między obywatelami a ich krajowym organem wydającym prawa jazdy. Niezależnie od tego, czy przeprowadziłeś się, zgubiłeś prawo jazdy lub potrzebujesz wymiennika — zarządzamy całym procesem, od zbierania dokumentów po oficjalne złożenie wniosku za pośrednictwem CEPiK i UECATIS."
+        },
+        "values": {
+            "label": "Nasze Wartości",
+            "official": {
+                "title": "Oficjalny i Certyfikowany",
+                "desc": "Każde prawo jazdy jest przetwarzane przez CEPiK i sieć UECATIS. Żadnych szarych stref, żadnych skrótów."
+            },
+            "secure": {
+                "title": "Bezpieczeństwo przez Projekt",
+                "desc": "Twoje dokumenty i dane osobowe są chronione szyfrowaniem bankowym i nigdy nie są udostępniane osobom trzecim."
+            },
+            "human": {
+                "title": "Ludzkie Wsparcie",
+                "desc": "Nasz zespół jest dostępny na każdym etapie Twojego wniosku — prawdziwi ludzie, bez automatycznych ślepych zaułków."
+            }
+        },
+        "stats": {
+            "licences": "Praw Jazdy Przetworzonych",
+            "countries": "Krajów Objętych",
+            "success": "Wskaźnik Sukcesu"
+        },
+        "cta": {
+            "title": "Gotowy do startu?",
+            "subtitle": "Dołącz do ponad 50 000 Europejczyków, którzy uzyskali prawo jazdy z naszą pomocą.",
+            "button": "Rozpocznij mój wniosek"
         }
     }
 }

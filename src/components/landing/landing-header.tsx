@@ -18,6 +18,7 @@ export default function LandingHeader() {
         { label: t("nav.features"),   href: "#features" },
         { label: t("nav.testimonials"), href: "#testimonials" },
         { label: t("nav.faq"),        href: "#faq" },
+        { label: t("nav.about"),      href: "/about" },
     ];
 
     return (
@@ -39,15 +40,25 @@ export default function LandingHeader() {
 
                 {/* Desktop nav */}
                 <nav className="hidden lg:flex items-center gap-6">
-                    {navLinks.map((link) => (
-                        <a
-                            key={link.href}
-                            href={link.href}
-                            className="text-sm text-xdl-text/60 hover:text-xdl-cyan transition-colors"
-                        >
-                            {link.label}
-                        </a>
-                    ))}
+                    {navLinks.map((link) =>
+                        link.href.startsWith("/") ? (
+                            <Link
+                                key={link.href}
+                                href={link.href}
+                                className="text-sm text-xdl-text/60 hover:text-xdl-cyan transition-colors"
+                            >
+                                {link.label}
+                            </Link>
+                        ) : (
+                            <a
+                                key={link.href}
+                                href={link.href}
+                                className="text-sm text-xdl-text/60 hover:text-xdl-cyan transition-colors"
+                            >
+                                {link.label}
+                            </a>
+                        )
+                    )}
                 </nav>
 
                 {/* Right actions */}
@@ -107,16 +118,27 @@ export default function LandingHeader() {
                                     </span>
                                 </div>
                                 <nav className="flex flex-col gap-1">
-                                    {navLinks.map((link) => (
-                                        <a
-                                            key={link.href}
-                                            href={link.href}
-                                            onClick={() => setOpen(false)}
-                                            className="px-3 py-2 rounded-lg text-sm text-xdl-text/70 hover:text-xdl-cyan hover:bg-xdl-cyan/5 transition-colors"
-                                        >
-                                            {link.label}
-                                        </a>
-                                    ))}
+                                    {navLinks.map((link) =>
+                                        link.href.startsWith("/") ? (
+                                            <Link
+                                                key={link.href}
+                                                href={link.href}
+                                                onClick={() => setOpen(false)}
+                                                className="px-3 py-2 rounded-lg text-sm text-xdl-text/70 hover:text-xdl-cyan hover:bg-xdl-cyan/5 transition-colors"
+                                            >
+                                                {link.label}
+                                            </Link>
+                                        ) : (
+                                            <a
+                                                key={link.href}
+                                                href={link.href}
+                                                onClick={() => setOpen(false)}
+                                                className="px-3 py-2 rounded-lg text-sm text-xdl-text/70 hover:text-xdl-cyan hover:bg-xdl-cyan/5 transition-colors"
+                                            >
+                                                {link.label}
+                                            </a>
+                                        )
+                                    )}
                                 </nav>
                                 <div className="flex flex-col gap-2 pt-2 border-t border-xdl-cyan/10">
                                     <SignedOut>

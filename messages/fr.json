@@ -34,7 +34,8 @@
         "apply": "Faire une Demande",
         "dashboard": "Mon Espace",
         "signIn": "Se Connecter",
-        "signUp": "Commencer"
+        "signUp": "Commencer",
+        "about": "À propos"
     },
     "landing": {
         "hero": {
@@ -181,7 +182,8 @@
             "legal": "Mentions Légales",
             "privacy": "Politique de Confidentialité",
             "terms": "Conditions d'Utilisation",
-            "rights": "© {year} Express Driving Licence. Tous droits réservés."
+            "rights": "© {year} Express Driving Licence. Tous droits réservés.",
+            "about": "À propos"
         }
     },
     "auth": {
@@ -308,6 +310,47 @@
             "back": "Retour",
             "next": "Suivant",
             "backToDashboard": "Retour au tableau de bord"
+        }
+    },
+    "about": {
+        "meta": {
+            "title": "À propos — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Notre Histoire",
+            "title": "Permis de Conduire",
+            "titleHighlight": "Simplifié",
+            "subtitle": "Nous connectons les Européens à leur autorité nationale de délivrance de permis — rapidement, en toute sécurité, sans les tracas administratifs."
+        },
+        "mission": {
+            "label": "Notre Mission",
+            "title": "Simplifier l'accès aux permis de conduire officiels",
+            "body": "Express Driving Licence a été créé pour supprimer les obstacles entre les citoyens et leur autorité nationale de délivrance de permis. Que vous ayez déménagé, perdu votre permis ou ayez besoin d'un remplacement, nous gérons l'ensemble du processus — de la collecte des documents à la soumission officielle via l'ANTS et le réseau UECATIS."
+        },
+        "values": {
+            "label": "Nos Valeurs",
+            "official": {
+                "title": "Officiel et Certifié",
+                "desc": "Chaque permis est traité via l'ANTS et le réseau UECATIS. Aucune zone grise, aucun raccourci."
+            },
+            "secure": {
+                "title": "Sécurité par Conception",
+                "desc": "Vos documents et données personnelles sont protégés par un chiffrement de niveau bancaire et ne sont jamais partagés avec des tiers."
+            },
+            "human": {
+                "title": "Assistance Humaine",
+                "desc": "Notre équipe est disponible à chaque étape de votre demande — de vraies personnes, pas de réponses automatiques."
+            }
+        },
+        "stats": {
+            "licences": "Permis Traités",
+            "countries": "Pays Couverts",
+            "success": "Taux de Réussite"
+        },
+        "cta": {
+            "title": "Prêt à commencer ?",
+            "subtitle": "Rejoignez plus de 50 000 Européens qui ont obtenu leur permis de conduire avec nous.",
+            "button": "Commencer ma demande"
         }
     }
 }

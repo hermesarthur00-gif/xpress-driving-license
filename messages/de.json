@@ -34,7 +34,8 @@
         "apply": "Jetzt Beantragen",
         "dashboard": "Mein Bereich",
         "signIn": "Anmelden",
-        "signUp": "Loslegen"
+        "signUp": "Loslegen",
+        "about": "Über uns"
     },
     "landing": {
         "hero": {
@@ -181,7 +182,8 @@
             "legal": "Rechtliches",
             "privacy": "Datenschutzerklärung",
             "terms": "Nutzungsbedingungen",
-            "rights": "© {year} Express Driving Licence. Alle Rechte vorbehalten."
+            "rights": "© {year} Express Driving Licence. Alle Rechte vorbehalten.",
+            "about": "Über uns"
         }
     },
     "auth": {
@@ -308,6 +310,47 @@
             "back": "Zurück",
             "next": "Weiter",
             "backToDashboard": "Zurück zum Dashboard"
+        }
+    },
+    "about": {
+        "meta": {
+            "title": "Über uns — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Unsere Geschichte",
+            "title": "Führerschein",
+            "titleHighlight": "Vereinfacht",
+            "subtitle": "Wir verbinden Europäer mit ihrer nationalen Führerscheinbehörde — schnell, sicher und ohne den Papierkram-Albtraum."
+        },
+        "mission": {
+            "label": "Unsere Mission",
+            "title": "Vereinfachter Zugang zu offiziellen Führerscheinen",
+            "body": "Express Driving Licence wurde gegründet, um die Hürden zwischen Bürgern und ihrer nationalen Führerscheinbehörde zu beseitigen. Ob Sie umgezogen sind, Ihren Führerschein verloren haben oder einen Ersatz benötigen — wir übernehmen den gesamten Prozess, von der Dokumentenerfassung bis zur offiziellen Einreichung über das KBA und UECATIS."
+        },
+        "values": {
+            "label": "Unsere Werte",
+            "official": {
+                "title": "Offiziell und Zertifiziert",
+                "desc": "Jeder Führerschein wird über das KBA und das UECATIS-Netzwerk bearbeitet. Keine Graubereiche, keine Abkürzungen."
+            },
+            "secure": {
+                "title": "Sicherheit by Design",
+                "desc": "Ihre Dokumente und persönlichen Daten sind durch bankstandardmäßige Verschlüsselung geschützt und werden nie an Dritte weitergegeben."
+            },
+            "human": {
+                "title": "Menschlicher Support",
+                "desc": "Unser Team steht bei jedem Schritt Ihres Antrags zur Verfügung — echte Menschen, keine automatisierten Sackgassen."
+            }
+        },
+        "stats": {
+            "licences": "Bearbeitete Führerscheine",
+            "countries": "Abgedeckte Länder",
+            "success": "Erfolgsquote"
+        },
+        "cta": {
+            "title": "Bereit loszulegen?",
+            "subtitle": "Schließen Sie sich über 50.000 Europäern an, die ihren Führerschein mit uns erhalten haben.",
+            "button": "Meinen Antrag starten"
         }
     }
 }
