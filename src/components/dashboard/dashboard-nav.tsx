@@ -1,0 +1,60 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+import { Link, usePathname } from "@/i18n/navigation";
+import UserMenu from "@/components/user-menu";
+import { Zap, Home, LayoutDashboard, Plus } from "lucide-react";
+import LocaleSwitcher from "@/components/landing/locale-switcher";
+import { cn } from "@/lib/utils";
+
+export default function DashboardNav() {
+    const t = useTranslations("nav");
+    const pathname = usePathname();
+
+    const navLinks = [
+        { label: t("home"), href: "/", icon: Home },
+        { label: t("dashboard"), href: "/dashboard", icon: LayoutDashboard },
+        { label: t("apply"), href: "/dashboard/apply", icon: Plus },
+    ];
+
+    return (
+        <header className="fixed top-0 w-full z-50 backdrop-blur-xl bg-xdl-dark/80 border-b border-xdl-cyan/10">
+            <div className="max-w-5xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-4">
+                <Link href="/" className="flex items-center gap-2 shrink-0">
+                    <div className="w-8 h-8 rounded-lg bg-linear-to-br from-xdl-cyan to-xdl-violet flex items-center justify-center">
+                        <Zap className="w-4 h-4 text-black fill-black" />
+                    </div>
+                    <span className="font-bold text-sm bg-linear-to-r from-xdl-cyan to-xdl-violet bg-clip-text text-transparent hidden sm:block">
+                        Express Driving Licence
+                    </span>
+                    <span className="font-bold text-sm bg-linear-to-r from-xdl-cyan to-xdl-violet bg-clip-text text-transparent sm:hidden">
+                        XDL
+                    </span>
+                </Link>
+
+                <nav className="hidden sm:flex items-center gap-1">
+                    {navLinks.map(({ label, href, icon: Icon }) => (
+                        <Link
+                            key={href}
+                            href={href}
+                            className={cn(
+                                "flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm transition-colors",
+                                pathname === href
+                                    ? "bg-xdl-cyan/10 text-xdl-cyan"
+                                    : "text-xdl-text/55 hover:text-xdl-text hover:bg-white/5",
+                            )}
+                        >
+                            <Icon className="w-3.5 h-3.5" />
+                            {label}
+                        </Link>
+                    ))}
+                </nav>
+
+                <div className="flex items-center gap-3">
+                    <LocaleSwitcher />
+                    <UserMenu />
+                </div>
+            </div>
+        </header>
+    );
+}

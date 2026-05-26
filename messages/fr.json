@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "title": "Express Driving Licence — Permis de Conduire UK & Européen Express",
+        "title": "Express Driving Licence — Permis de Conduire Officiel en Europe",
         "description": "Obtenez votre permis de conduire certifié ANTS. Faites votre demande en ligne, nous gérons le reste. Disponible dans toute l'Europe."
     },
     "common": {
@@ -45,7 +45,7 @@
             "ctaPrimary": "Faire une Demande",
             "ctaSecondary": "Voir Comment Ça Marche",
             "cardFront": "PERMIS DE CONDUIRE",
-            "cardCountry": "Royaume-Uni de Grande-Bretagne et d'Irlande du Nord",
+            "cardCountry": "République Française",
             "cardHolder": "Votre Nom Ici",
             "cardDob": "Date de naissance",
             "cardIssued": "Délivré le",
@@ -119,15 +119,15 @@
             "subtitle": "Des milliers de conducteurs satisfaits à travers l'Europe",
             "items": {
                 "1": {
-                    "name": "James Mitchell",
-                    "location": "Londres, Royaume-Uni",
+                    "name": "Jean-Pierre Martin",
+                    "location": "Paris, France",
                     "text": "J'étais sceptique au départ, mais le processus était incroyablement fluide. J'ai reçu mon permis rapidement. Un service absolument remarquable !",
                     "rating": 5
                 },
                 "2": {
                     "name": "Sophie Dubois",
                     "location": "Bruxelles, Belgique",
-                    "text": "En tant que résidente belge, j'avais besoin d'un permis UK en urgence. Express Driving Licence a tout géré de manière très professionnelle. Je recommande vivement !",
+                    "text": "En tant que résidente belge, j'avais besoin d'un permis de conduire en urgence. Express Driving Licence a tout géré de manière très professionnelle. Je recommande vivement !",
                     "rating": 5
                 },
                 "3": {
@@ -155,8 +155,8 @@
                     "a": "Vous aurez besoin de trois documents : une photo d'identité format 4×4 (fond blanc), la photo de votre pièce d'identité (carte nationale d'identité ou passeport), et la photo de votre signature manuscrite."
                 },
                 "4": {
-                    "q": "Puis-je faire une demande si je vis en dehors du Royaume-Uni ?",
-                    "a": "Absolument. Notre service est conçu pour les résidents européens. Nous traitons les demandes des 28 pays que nous couvrons et livrons directement à votre adresse."
+                    "q": "Puis-je faire une demande si je vis en dehors de la France ?",
+                    "a": "Absolument. Notre service est conçu pour les résidents européens vivant dans les 28 pays que nous couvrons. Nous traitons votre dossier et livrons directement à votre adresse, où que vous soyez en Europe."
                 },
                 "5": {
                     "q": "Que se passe-t-il si ma demande est refusée ?",

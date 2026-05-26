@@ -1,7 +1,7 @@
 {
     "metadata": {
-        "title": "Express Driving Licence — Patente di Guida UK & Europea Rapida",
-        "description": "Ottieni la tua patente di guida certificata dalla Motorizzazione Civile in tempi record. Fai domanda online, pensiamo noi al resto. Disponibile in tutta Europa."
+        "title": "Express Driving Licence — Patente di Guida Ufficiale in Europa",
+        "description": "Ottieni la tua patente di guida certificata dalla Motorizzazione Civile. Fai domanda online, pensiamo noi al resto. Disponibile in tutta Europa."
     },
     "common": {
         "getStarted": "Inizia",
@@ -45,7 +45,7 @@
             "ctaPrimary": "Fai Domanda",
             "ctaSecondary": "Scopri Come Funziona",
             "cardFront": "PATENTE DI GUIDA",
-            "cardCountry": "Regno Unito di Gran Bretagna e Irlanda del Nord",
+            "cardCountry": "Repubblica Italiana",
             "cardHolder": "Il Tuo Nome Qui",
             "cardDob": "Data di Nascita",
             "cardIssued": "Rilasciata il",
@@ -119,15 +119,15 @@
             "subtitle": "Migliaia di automobilisti soddisfatti in tutta Europa",
             "items": {
                 "1": {
-                    "name": "James Mitchell",
-                    "location": "Londra, Regno Unito",
+                    "name": "Luca Romano",
+                    "location": "Roma, Italia",
                     "text": "Ero scettico all'inizio, ma il processo è stato incredibilmente fluido. Ho ricevuto la mia patente in meno di una settimana. Un servizio assolutamente eccellente!",
                     "rating": 5
                 },
                 "2": {
                     "name": "Sophie Dubois",
                     "location": "Bruxelles, Belgio",
-                    "text": "Come residente belga, avevo urgente bisogno di una patente UK. Express Driving Licence ha gestito tutto in modo molto professionale. Altamente consigliato!",
+                    "text": "Come residente belga, avevo urgente bisogno di una patente di guida. Express Driving Licence ha gestito tutto in modo molto professionale. Altamente consigliato!",
                     "rating": 5
                 },
                 "3": {
@@ -155,8 +155,8 @@
                     "a": "Avrai bisogno di tre documenti: una foto tessera 4×4 (sfondo bianco), la foto del tuo documento d'identità (carta d'identità o passaporto) e la foto della tua firma autografa."
                 },
                 "4": {
-                    "q": "Posso fare domanda se vivo fuori dal Regno Unito?",
-                    "a": "Assolutamente sì. Il nostro servizio è progettato per i residenti europei. Elaboriamo domande da tutti i 28 paesi che copriamo e consegniamo direttamente al tuo indirizzo."
+                    "q": "Posso fare domanda se vivo fuori dall'Italia?",
+                    "a": "Assolutamente sì. Il nostro servizio è progettato per i residenti europei nei 28 paesi che copriamo. Elaboriamo la tua domanda e consegniamo direttamente al tuo indirizzo, ovunque tu sia in Europa."
                 },
                 "5": {
                     "q": "Cosa succede se la mia domanda viene rifiutata?",

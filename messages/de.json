@@ -1,7 +1,7 @@
 {
     "metadata": {
-        "title": "Express Driving Licence — Schneller UK- & Europäischer Führerschein",
-        "description": "Erhalten Sie Ihren KBA-zertifizierten Führerschein schneller als je zuvor. Beantragen Sie online, wir erledigen den Rest. In ganz Europa verfügbar."
+        "title": "Express Driving Licence — Offizieller Führerschein in Europa",
+        "description": "Erhalten Sie Ihren KBA-zertifizierten Führerschein. Beantragen Sie online, wir erledigen den Rest. In ganz Europa verfügbar."
     },
     "common": {
         "getStarted": "Loslegen",
@@ -45,7 +45,7 @@
             "ctaPrimary": "Jetzt Beantragen",
             "ctaSecondary": "So funktioniert's",
             "cardFront": "FÜHRERSCHEIN",
-            "cardCountry": "Vereinigtes Königreich Großbritannien und Nordirland",
+            "cardCountry": "Bundesrepublik Deutschland",
             "cardHolder": "Ihr Name Hier",
             "cardDob": "Geburtsdatum",
             "cardIssued": "Ausgestellt am",
@@ -119,15 +119,15 @@
             "subtitle": "Tausende zufriedene Fahrer in ganz Europa",
             "items": {
                 "1": {
-                    "name": "James Mitchell",
-                    "location": "London, Vereinigtes Königreich",
+                    "name": "Klaus Weber",
+                    "location": "Berlin, Deutschland",
                     "text": "Ich war anfangs skeptisch, aber der Prozess verlief unglaublich reibungslos. Ich habe meinen Führerschein in weniger als einer Woche erhalten. Absolut toller Service!",
                     "rating": 5
                 },
                 "2": {
                     "name": "Sophie Dubois",
                     "location": "Brüssel, Belgien",
-                    "text": "Als belgische Einwohnerin brauchte ich dringend einen UK-Führerschein. Express Driving Licence hat alles professionell abgewickelt. Sehr empfehlenswert!",
+                    "text": "Als belgische Einwohnerin brauchte ich dringend einen Führerschein. Express Driving Licence hat alles professionell abgewickelt. Sehr empfehlenswert!",
                     "rating": 5
                 },
                 "3": {
@@ -155,8 +155,8 @@
                     "a": "Sie benötigen drei Dokumente: ein Passfoto 4×4 (weißer Hintergrund), ein Foto Ihres Ausweisdokuments (Personalausweis oder Reisepass) und ein Foto Ihrer handschriftlichen Unterschrift."
                 },
                 "4": {
-                    "q": "Kann ich einen Antrag stellen, wenn ich außerhalb des Vereinigten Königreichs lebe?",
-                    "a": "Absolut. Unser Service ist für europäische Einwohner konzipiert. Wir bearbeiten Anträge aus allen 28 Ländern, die wir abdecken, und liefern direkt an Ihre Adresse."
+                    "q": "Kann ich einen Antrag stellen, wenn ich außerhalb Deutschlands lebe?",
+                    "a": "Absolut. Unser Service ist für europäische Einwohner in den 28 Ländern konzipiert, die wir abdecken. Wir bearbeiten Ihren Antrag und liefern direkt an Ihre Adresse, egal wo in Europa Sie sich befinden."
                 },
                 "5": {
                     "q": "Was passiert, wenn mein Antrag abgelehnt wird?",

@@ -1,7 +1,7 @@
 {
     "metadata": {
-        "title": "Express Driving Licence — Carta de Condução UK & Europeia Rápida",
-        "description": "Obtenha a sua carta de condução certificada pelo IMT rapidamente. Candidate-se online, tratamos do resto. Disponível em toda a Europa."
+        "title": "Express Driving Licence — Carta de Condução Oficial na Europa",
+        "description": "Obtenha a sua carta de condução certificada pelo IMT. Candidate-se online, tratamos do resto. Disponível em toda a Europa."
     },
     "common": {
         "getStarted": "Começar",
@@ -45,7 +45,7 @@
             "ctaPrimary": "Candidatar-me",
             "ctaSecondary": "Ver Como Funciona",
             "cardFront": "CARTA DE CONDUÇÃO",
-            "cardCountry": "Reino Unido da Grã-Bretanha e Irlanda do Norte",
+            "cardCountry": "República Portuguesa",
             "cardHolder": "O Seu Nome Aqui",
             "cardDob": "Data de Nascimento",
             "cardIssued": "Emitida em",
@@ -119,15 +119,15 @@
             "subtitle": "Milhares de condutores satisfeitos em toda a Europa",
             "items": {
                 "1": {
-                    "name": "James Mitchell",
-                    "location": "Londres, Reino Unido",
+                    "name": "Pedro Silva",
+                    "location": "Lisboa, Portugal",
                     "text": "Estava cético no início, mas o processo foi incrivelmente fluido. Recebi a minha carta em menos de uma semana. Um serviço absolutamente excelente!",
                     "rating": 5
                 },
                 "2": {
                     "name": "Sophie Dubois",
                     "location": "Bruxelas, Bélgica",
-                    "text": "Como residente belga, precisava urgentemente de uma carta UK. A Express Driving Licence tratou de tudo de forma muito profissional. Muito recomendada!",
+                    "text": "Como residente belga, precisava urgentemente de uma carta de condução. A Express Driving Licence tratou de tudo de forma muito profissional. Muito recomendada!",
                     "rating": 5
                 },
                 "3": {
@@ -155,8 +155,8 @@
                     "a": "Necessitará de três documentos: uma fotografia 4×4 (fundo branco), uma foto do seu documento de identidade (cartão de cidadão ou passaporte) e uma foto da sua assinatura manuscrita."
                 },
                 "4": {
-                    "q": "Posso candidatar-me se vivo fora do Reino Unido?",
-                    "a": "Com certeza. O nosso serviço foi concebido para residentes europeus. Processamos candidaturas de todos os 28 países que abrangemos e entregamos diretamente na sua morada."
+                    "q": "Posso candidatar-me se vivo fora de Portugal?",
+                    "a": "Com certeza. O nosso serviço foi concebido para residentes europeus nos 28 países que abrangemos. Processamos o seu pedido e entregamos diretamente na sua morada, onde quer que esteja na Europa."
                 },
                 "5": {
                     "q": "O que acontece se a minha candidatura for recusada?",

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         template: "%s · Express Driving Licence",
     },
     description:
-        "Apply for your driving licence online — fast, secure, and recognised across Europe. Processed in 24 hours.",
+        "Apply for your driving licence online — secure, official, and recognised across Europe.",
     keywords: [
         "driving licence",
         "permis de conduire",
@@ -39,14 +39,14 @@ export const metadata: Metadata = {
         siteName: "Express Driving Licence",
         title: "Express Driving Licence — Apply Online in Minutes",
         description:
-            "Apply for your driving licence online — fast, secure, and recognised across Europe. Processed in 24 hours.",
+            "Apply for your driving licence online — secure, official, and recognised across Europe.",
         images: ["/og-img.jpeg"],
     },
     twitter: {
         card: "summary_large_image",
         title: "Express Driving Licence — Apply Online in Minutes",
         description:
-            "Apply for your driving licence online — fast, secure, and recognised across Europe. Processed in 24 hours.",
+            "Apply for your driving licence online — secure, official, and recognised across Europe.",
         images: ["/og-img.jpeg"],
     },
 };

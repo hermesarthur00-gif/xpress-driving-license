@@ -3,7 +3,8 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { SignedIn, SignedOut, UserButton } from "@clerk/nextjs";
+import { SignedIn, SignedOut } from "@clerk/nextjs";
+import UserMenu from "@/components/user-menu";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu, Zap } from "lucide-react";
@@ -81,7 +82,7 @@ export default function LandingHeader() {
                                 {t("nav.dashboard")}
                             </Button>
                         </Link>
-                        <UserButton />
+                        <UserMenu />
                     </SignedIn>
 
                     {/* Mobile menu */}

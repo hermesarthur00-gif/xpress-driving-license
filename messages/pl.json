@@ -1,7 +1,7 @@
 {
     "metadata": {
-        "title": "Express Driving Licence — Szybkie Prawo Jazdy UK & Europejskie",
-        "description": "Uzyskaj prawo jazdy zatwierdzone przez CEPiK szybciej niż kiedykolwiek. Złóż wniosek online, my zajmiemy się resztą. Dostępne w całej Europie."
+        "title": "Express Driving Licence — Oficjalne Prawo Jazdy w Europie",
+        "description": "Uzyskaj prawo jazdy zatwierdzone przez CEPiK. Złóż wniosek online, my zajmiemy się resztą. Dostępne w całej Europie."
     },
     "common": {
         "getStarted": "Rozpocznij",
@@ -45,7 +45,7 @@
             "ctaPrimary": "Złóż Wniosek",
             "ctaSecondary": "Zobacz Jak To Działa",
             "cardFront": "PRAWO JAZDY",
-            "cardCountry": "Zjednoczone Królestwo Wielkiej Brytanii i Irlandii Północnej",
+            "cardCountry": "Rzeczpospolita Polska",
             "cardHolder": "Twoje Imię i Nazwisko",
             "cardDob": "Data Urodzenia",
             "cardIssued": "Wydane dnia",
@@ -119,15 +119,15 @@
             "subtitle": "Tysiące zadowolonych kierowców w całej Europie",
             "items": {
                 "1": {
-                    "name": "James Mitchell",
-                    "location": "Londyn, Wielka Brytania",
+                    "name": "Tomasz Kowalski",
+                    "location": "Warszawa, Polska",
                     "text": "Początkowo byłem sceptyczny, ale proces przebiegł niezwykle sprawnie. Otrzymałem prawo jazdy w mniej niż tydzień. Absolutnie doskonała usługa!",
                     "rating": 5
                 },
                 "2": {
                     "name": "Sophie Dubois",
                     "location": "Bruksela, Belgia",
-                    "text": "Jako mieszkanka Belgii pilnie potrzebowałam prawa jazdy UK. Express Driving Licence załatwiło wszystko bardzo profesjonalnie. Gorąco polecam!",
+                    "text": "Jako mieszkanka Belgii pilnie potrzebowałam prawa jazdy. Express Driving Licence załatwiło wszystko bardzo profesjonalnie. Gorąco polecam!",
                     "rating": 5
                 },
                 "3": {
@@ -155,8 +155,8 @@
                     "a": "Potrzebujesz trzech dokumentów: zdjęcia do dokumentów 4×4 (białe tło), zdjęcia swojego dokumentu tożsamości (dowód osobisty lub paszport) oraz zdjęcia własnoręcznego podpisu."
                 },
                 "4": {
-                    "q": "Czy mogę złożyć wniosek, jeśli mieszkam poza Wielką Brytanią?",
-                    "a": "Absolutnie. Nasza usługa jest przeznaczona dla mieszkańców Europy. Przetwarzamy wnioski ze wszystkich 28 krajów, które obsługujemy, i dostarczamy bezpośrednio pod Twój adres."
+                    "q": "Czy mogę złożyć wniosek, jeśli mieszkam poza Polską?",
+                    "a": "Absolutnie. Nasza usługa jest przeznaczona dla europejskich mieszkańców w 28 krajach, które obsługujemy. Przetwarzamy Twój wniosek i dostarczamy bezpośrednio pod Twój adres, gdziekolwiek jesteś w Europie."
                 },
                 "5": {
                     "q": "Co się stanie, jeśli mój wniosek zostanie odrzucony?",

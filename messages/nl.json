@@ -1,7 +1,7 @@
 {
     "metadata": {
-        "title": "Express Driving Licence — Snel UK & Europees Rijbewijs",
-        "description": "Ontvang uw RDW-gecertificeerd rijbewijs sneller dan ooit. Vraag online aan, wij regelen de rest. Beschikbaar in heel Europa."
+        "title": "Express Driving Licence — Officieel Rijbewijs in Europa",
+        "description": "Ontvang uw RDW-gecertificeerd rijbewijs. Vraag online aan, wij regelen de rest. Beschikbaar in heel Europa."
     },
     "common": {
         "getStarted": "Aan de slag",
@@ -45,7 +45,7 @@
             "ctaPrimary": "Nu Aanvragen",
             "ctaSecondary": "Bekijk Hoe Het Werkt",
             "cardFront": "RIJBEWIJS",
-            "cardCountry": "Verenigd Koninkrijk van Groot-Brittannië en Noord-Ierland",
+            "cardCountry": "Koninkrijk der Nederlanden",
             "cardHolder": "Uw Naam Hier",
             "cardDob": "Geboortedatum",
             "cardIssued": "Afgegeven op",
@@ -119,15 +119,15 @@
             "subtitle": "Duizenden tevreden bestuurders in heel Europa",
             "items": {
                 "1": {
-                    "name": "James Mitchell",
-                    "location": "Londen, Verenigd Koninkrijk",
+                    "name": "Jan de Vries",
+                    "location": "Amsterdam, Nederland",
                     "text": "Ik was eerst sceptisch, maar het proces verliep ongelooflijk soepel. Ik ontving mijn rijbewijs in minder dan een week. Absolute topservice!",
                     "rating": 5
                 },
                 "2": {
                     "name": "Sophie Dubois",
                     "location": "Brussel, België",
-                    "text": "Als Belgische inwoner had ik dringend een UK rijbewijs nodig. Express Driving Licence regelde alles professioneel. Sterk aanbevolen!",
+                    "text": "Als Belgische inwoner had ik dringend een rijbewijs nodig. Express Driving Licence regelde alles professioneel. Sterk aanbevolen!",
                     "rating": 5
                 },
                 "3": {
@@ -155,8 +155,8 @@
                     "a": "U heeft drie documenten nodig: een pasfoto 4×4 (witte achtergrond), een foto van uw identiteitsbewijs (identiteitskaart of paspoort) en een foto van uw handtekening."
                 },
                 "4": {
-                    "q": "Kan ik aanvragen als ik buiten het Verenigd Koninkrijk woon?",
-                    "a": "Absoluut. Onze service is ontworpen voor Europese inwoners. We verwerken aanvragen uit alle 28 landen die we dekken en leveren rechtstreeks aan uw adres."
+                    "q": "Kan ik aanvragen als ik buiten Nederland woon?",
+                    "a": "Absoluut. Onze service is ontworpen voor Europese inwoners in de 28 landen die we dekken. We verwerken uw aanvraag en leveren rechtstreeks aan uw adres, waar u ook in Europa bent."
                 },
                 "5": {
                     "q": "Wat gebeurt er als mijn aanvraag wordt afgewezen?",

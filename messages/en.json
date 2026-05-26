@@ -1,7 +1,7 @@
 {
     "metadata": {
-        "title": "Express Driving Licence — Fast-Track UK \u0026 European Licences",
-        "description": "Get your DVLA-verified driving licence faster than ever. Apply online, we handle the rest. Available across Europe."
+        "title": "Express Driving Licence — Fast-Track UK & European Licences",
+        "description": "Get your DVLA-verified driving licence. Apply online, we handle the rest. Available across Europe."
     },
     "common": {
         "getStarted": "Get Started",
@@ -38,7 +38,7 @@
     },
     "landing": {
         "hero": {
-            "badge": "DVLA-Verified \u0026 Trusted Across Europe",
+            "badge": "DVLA-Verified & Trusted Across Europe",
             "title": "Your Driving Licence,",
             "titleHighlight": "Fast-Tracked.",
             "subtitle": "Skip the queues. Apply online in minutes and receive your DVLA-verified UK driving licence delivered straight to your door — anywhere in Europe.",
@@ -195,7 +195,7 @@
         "lastName": "Last name",
         "signInButton": "Sign In",
         "signUpButton": "Create Account",
-        "noAccount": "Don\u0027t have an account?",
+        "noAccount": "Don't have an account?",
         "alreadyHaveAccount": "Already have an account?",
         "signUpLink": "Create one",
         "signInLink": "Sign in",

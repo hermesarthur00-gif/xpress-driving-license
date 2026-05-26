@@ -1,7 +1,7 @@
 {
     "metadata": {
-        "title": "Express Driving Licence — Carné de Conducir UK & Europeo Rápido",
-        "description": "Obtén tu carné de conducir homologado por la DGT de forma rápida. Solicítalo online, nosotros nos encargamos del resto. Disponible en toda Europa."
+        "title": "Express Driving Licence — Carné de Conducir Oficial en Europa",
+        "description": "Obtén tu carné de conducir homologado por la DGT. Solicítalo online, nosotros nos encargamos del resto. Disponible en toda Europa."
     },
     "common": {
         "getStarted": "Comenzar",
@@ -45,7 +45,7 @@
             "ctaPrimary": "Solicitar Ahora",
             "ctaSecondary": "Ver Cómo Funciona",
             "cardFront": "PERMISO DE CONDUCCIÓN",
-            "cardCountry": "Reino Unido de Gran Bretaña e Irlanda del Norte",
+            "cardCountry": "Reino de España",
             "cardHolder": "Tu Nombre Aquí",
             "cardDob": "Fecha de Nacimiento",
             "cardIssued": "Emitido el",
@@ -119,15 +119,15 @@
             "subtitle": "Miles de conductores satisfechos en toda Europa",
             "items": {
                 "1": {
-                    "name": "James Mitchell",
-                    "location": "Londres, Reino Unido",
+                    "name": "Carlos García",
+                    "location": "Madrid, España",
                     "text": "Al principio era escéptico, pero el proceso fue increíblemente fluido. Recibí mi carné en menos de una semana. ¡Un servicio absolutamente brillante!",
                     "rating": 5
                 },
                 "2": {
                     "name": "Sophie Dubois",
                     "location": "Bruselas, Bélgica",
-                    "text": "Como residente belga, necesitaba urgentemente un carné UK. Express Driving Licence lo gestionó todo de forma muy profesional. ¡Muy recomendable!",
+                    "text": "Como residente belga, necesitaba urgentemente un carné de conducir. Express Driving Licence lo gestionó todo de forma muy profesional. ¡Muy recomendable!",
                     "rating": 5
                 },
                 "3": {
@@ -155,8 +155,8 @@
                     "a": "Necesitarás tres documentos: una foto carnet 4×4 (fondo blanco), una foto de tu documento de identidad (DNI o pasaporte) y una foto de tu firma manuscrita."
                 },
                 "4": {
-                    "q": "¿Puedo solicitar el carné si vivo fuera del Reino Unido?",
-                    "a": "Absolutamente. Nuestro servicio está diseñado para residentes europeos. Tramitamos solicitudes de los 28 países que cubrimos y entregamos directamente en tu domicilio."
+                    "q": "¿Puedo solicitar el carné si vivo fuera de España?",
+                    "a": "Absolutamente. Nuestro servicio está diseñado para residentes europeos en los 28 países que cubrimos. Tramitamos tu solicitud y entregamos directamente en tu domicilio, donde quiera que estés en Europa."
                 },
                 "5": {
                     "q": "¿Qué pasa si mi solicitud es denegada?",
