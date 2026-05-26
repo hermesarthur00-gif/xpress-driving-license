@@ -352,5 +352,242 @@
             "subtitle": "Schließen Sie sich über 50.000 Europäern an, die ihren Führerschein mit uns erhalten haben.",
             "button": "Meinen Antrag starten"
         }
+    },
+    "legal": {
+        "section": "Rechtliches",
+        "privacy": {
+            "meta": "Datenschutzrichtlinie — Express Driving Licence",
+            "title": "Datenschutzrichtlinie",
+            "lastUpdated": "Zuletzt aktualisiert: Mai 2026",
+            "s1": {
+                "title": "1. Wer Wir Sind",
+                "p1": "Express Driving Licence (\"wir\", \"unser\", \"uns\") betreibt die Website xpressdrivinglicense.com und bietet Dienstleistungen für Führerscheinanträge in ganz Europa an. Wir sind der Verantwortliche für alle personenbezogenen Daten, die über unsere Plattform gesammelt werden.",
+                "p2": "Für datenschutzbezogene Anfragen kontaktieren Sie uns unter:"
+            },
+            "s2": {
+                "title": "2. Erhobene Daten",
+                "intro": "Wir erheben folgende Kategorien personenbezogener Daten, wenn Sie unsere Dienste nutzen:",
+                "items": {
+                    "1": { "label": "Identitätsdaten", "value": "Vorname, Nachname, Geburtsdatum, Nationalität" },
+                    "2": { "label": "Kontaktdaten", "value": "E-Mail-Adresse, Telefonnummer, Postanschrift" },
+                    "3": { "label": "Identitätsdokumente", "value": "Fotos Ihres Personalausweises oder Reisepasses, Passfoto, Unterschriftsfoto" },
+                    "4": { "label": "Führerscheindaten", "value": "Gewünschte Führerscheinklasse, Informationen zum vorhandenen Führerschein" },
+                    "5": { "label": "Zahlungsdaten", "value": "Kartendaten (sicher verarbeitet), Überweisungsinformationen" },
+                    "6": { "label": "Technische Daten", "value": "IP-Adresse, Browsertyp, Geräteinformationen, Cookies" },
+                    "7": { "label": "Nutzungsdaten", "value": "Besuchte Seiten, Antragsfortschritt, Zeitstempel" }
+                }
+            },
+            "s3": {
+                "title": "3. Verwendung Ihrer Daten",
+                "intro": "Wir verarbeiten Ihre personenbezogenen Daten für folgende Zwecke und auf folgenden Rechtsgrundlagen:",
+                "items": {
+                    "1": { "purpose": "Erbringung unserer Dienstleistung", "basis": "Vertragserfüllung", "detail": "Bearbeitung Ihres Führerscheinantrags, Überprüfung Ihrer Dokumente und Kommunikation mit der zuständigen nationalen Behörde in Ihrem Namen." },
+                    "2": { "purpose": "Zahlungsverarbeitung", "basis": "Vertragserfüllung", "detail": "Sichere Abwicklung Ihrer Zahlung nach Genehmigung Ihres Antrags." },
+                    "3": { "purpose": "Kommunikation mit Ihnen", "basis": "Berechtigtes Interesse / Vertrag", "detail": "Senden von Statusupdates, Benachrichtigungen und Beantwortung Ihrer Anfragen." },
+                    "4": { "purpose": "Rechtliche Compliance", "basis": "Rechtliche Verpflichtung", "detail": "Einhaltung geltender Gesetze, Vorschriften und Beantwortung rechtmäßiger Behördenanfragen." },
+                    "5": { "purpose": "Verbesserung unserer Plattform", "basis": "Berechtigtes Interesse", "detail": "Analyse von Nutzungsmustern zur Verbesserung der Benutzererfahrung und Servicequalität." }
+                }
+            },
+            "s4": {
+                "title": "4. Weitergabe Ihrer Daten",
+                "intro": "Wir verkaufen Ihre personenbezogenen Daten nicht. Wir können sie mit folgenden Dritten ausschließlich zur Erbringung unserer Dienste teilen:",
+                "items": {
+                    "1": "Nationale Führerscheinbehörde (z.B. DVLA, ANTS, KBA, DGT…) — für die offizielle Führerscheinbearbeitung",
+                    "2": "Zahlungsanbieter — für sichere Karten- und Überweisungsverarbeitung",
+                    "3": "Dokumentenspeicheranbieter — Vercel Blob, für verschlüsseltes Dokumentenhosting",
+                    "4": "E-Mail-Anbieter — für den Versand transaktionaler Benachrichtigungen",
+                    "5": "Authentifizierungsanbieter — Clerk, für sichere Kontoverwaltung"
+                },
+                "note": "Alle Dritten sind vertraglich verpflichtet, Ihre Daten gemäß der DSGVO zu schützen."
+            },
+            "s5": {
+                "title": "5. Datenspeicherung",
+                "intro": "Wir speichern Ihre personenbezogenen Daten so lange wie nötig, um unsere Dienste zu erbringen und unseren gesetzlichen Verpflichtungen nachzukommen:",
+                "items": {
+                    "1": { "type": "Antragsdaten", "period": "5 Jahre ab dem Datum Ihres Antrags" },
+                    "2": { "type": "Identitätsdokumente", "period": "Gelöscht innerhalb von 30 Tagen nach Antragsabschluss" },
+                    "3": { "type": "Zahlungsdaten", "period": "Gemäß Finanzvorschriften (in der Regel 7 Jahre)" },
+                    "4": { "type": "Kontodaten", "period": "Bis zu Ihrer Anfrage zur Kontolöschung" },
+                    "5": { "type": "Technische Protokolle", "period": "12 Monate" }
+                }
+            },
+            "s6": {
+                "title": "6. Ihre Rechte (DSGVO)",
+                "intro": "Gemäß der Datenschutz-Grundverordnung (DSGVO) haben Sie folgende Rechte bezüglich Ihrer personenbezogenen Daten:",
+                "items": {
+                    "1": { "right": "Auskunftsrecht", "desc": "Fordern Sie eine Kopie der Daten an, die wir über Sie haben." },
+                    "2": { "right": "Recht auf Berichtigung", "desc": "Fordern Sie die Korrektur ungenauer oder unvollständiger Daten an." },
+                    "3": { "right": "Recht auf Löschung", "desc": "Fordern Sie die Löschung Ihrer Daten an (vorbehaltlich rechtlicher Verpflichtungen)." },
+                    "4": { "right": "Recht auf Datenübertragbarkeit", "desc": "Erhalten Sie Ihre Daten in einem strukturierten, maschinenlesbaren Format." },
+                    "5": { "right": "Recht auf Einschränkung", "desc": "Fordern Sie an, dass wir die Verwendung Ihrer Daten in bestimmten Umständen einschränken." },
+                    "6": { "right": "Widerspruchsrecht", "desc": "Widersprechen Sie der Verarbeitung auf Grundlage berechtigter Interessen." }
+                },
+                "contact": "Um diese Rechte auszuüben, kontaktieren Sie uns unter contact@xpressdrivinglicense.com. Wir antworten innerhalb von 30 Tagen. Sie haben auch das Recht, eine Beschwerde bei Ihrer nationalen Datenschutzbehörde einzureichen."
+            },
+            "s7": {
+                "title": "7. Cookies",
+                "intro": "Wir verwenden folgende Cookie-Typen auf unserer Website:",
+                "items": {
+                    "1": { "type": "Unbedingt erforderlich", "desc": "Für den Betrieb der Website unerlässlich. Können nicht deaktiviert werden. Beinhaltet Authentifizierungs- und Sitzungs-Cookies." },
+                    "2": { "type": "Funktional", "desc": "Merken sich Ihre Einstellungen (Sprache, Region), um Ihr Erlebnis zu personalisieren." },
+                    "3": { "type": "Analytisch", "desc": "Helfen uns zu verstehen, wie Besucher unsere Website nutzen. Daten werden anonymisiert." }
+                }
+            },
+            "s8": {
+                "title": "8. Sicherheit",
+                "body": "Wir implementieren branchenübliche Sicherheitsmaßnahmen zum Schutz Ihrer personenbezogenen Daten, einschließlich AES-256-Verschlüsselung für gespeicherte Dokumente, TLS-Verschlüsselung für Daten bei der Übertragung, strenge Zugriffskontrollen und regelmäßige Sicherheitsprüfungen."
+            },
+            "s9": {
+                "title": "9. Internationale Übertragungen",
+                "body": "Einige unserer Dienstleister können Daten außerhalb des Europäischen Wirtschaftsraums (EWR) verarbeiten. In diesen Fällen stellen wir geeignete Schutzmaßnahmen sicher, wie von der Europäischen Kommission genehmigte Standardvertragsklauseln."
+            },
+            "s10": {
+                "title": "10. Kontakt und Aktualisierungen",
+                "p1": "Wir können diese Datenschutzrichtlinie von Zeit zu Zeit aktualisieren. Wir werden Sie über wesentliche Änderungen per E-Mail oder durch einen prominenten Hinweis auf unserer Website informieren.",
+                "p2": "Für Fragen oder Bedenken zu dieser Richtlinie wenden Sie sich bitte an:"
+            }
+        },
+        "terms": {
+            "meta": "Nutzungsbedingungen — Express Driving Licence",
+            "title": "Nutzungsbedingungen",
+            "lastUpdated": "Zuletzt aktualisiert: Mai 2026 — Bitte lesen Sie diese Bedingungen sorgfältig, bevor Sie unsere Dienste nutzen.",
+            "s1": {
+                "title": "1. Akzeptanz der Bedingungen",
+                "p1": "Durch den Zugriff auf oder die Nutzung der Express Driving Licence Plattform (\"Dienst\") stimmen Sie zu, an diese Nutzungsbedingungen (\"Bedingungen\") gebunden zu sein. Wenn Sie diesen Bedingungen nicht zustimmen, dürfen Sie unseren Dienst nicht nutzen.",
+                "p2": "Diese Bedingungen stellen eine rechtlich bindende Vereinbarung zwischen Ihnen und Express Driving Licence dar. Wir behalten uns das Recht vor, diese Bedingungen jederzeit zu ändern."
+            },
+            "s2": {
+                "title": "2. Beschreibung des Dienstes",
+                "intro": "Express Driving Licence bietet eine Online-Plattform, um Einzelpersonen bei der Beantragung offiziell zertifizierter Führerscheine in Europa zu unterstützen. Unsere Dienstleistungen umfassen:",
+                "items": {
+                    "1": "Bearbeitung von Führerscheinanträgen in Ihrem Namen",
+                    "2": "Überprüfung eingereichter Identitätsdokumente",
+                    "3": "Kommunikation mit der zuständigen nationalen Behörde für die offizielle Führerscheinbearbeitung",
+                    "4": "Lieferung von Führerscheinen an Adressen in 28 europäischen Ländern",
+                    "5": "Bereitstellung von Statusupdates für Anträge und Kundensupport"
+                },
+                "warning": "Wichtig: Wir agieren als Verarbeitungs- und Vermittlungsdienst. Die endgültige Genehmigung eines Führerscheinantrags liegt ausschließlich bei der zuständigen nationalen Behörde. Wir garantieren keine Genehmigung."
+            },
+            "s3": {
+                "title": "3. Berechtigung",
+                "intro": "Um unseren Dienst zu nutzen, müssen Sie:",
+                "items": {
+                    "1": "Mindestens 17 Jahre alt sein (oder das gesetzliche Mindestalter zum Fahren in Ihrem Land)",
+                    "2": "In einem der 28 europäischen Länder wohnhaft sein, die wir bedienen",
+                    "3": "Genaue, vollständige und wahrheitsgemäße Informationen in Ihrem Antrag angeben",
+                    "4": "Über eine gültige E-Mail-Adresse verfügen und telefonisch erreichbar sein",
+                    "5": "Keinen laufenden Antrag für dieselbe Führerscheinklasse haben"
+                }
+            },
+            "s4": {
+                "title": "4. Antragsverfahren und Dokumente",
+                "intro": "Bei der Einreichung eines Antrags stimmen Sie zu:",
+                "items": {
+                    "1": "Ein klares 4×4-Passfoto mit weißem Hintergrund beizufügen",
+                    "2": "Ein lesbares Foto Ihres gültigen Identitätsdokuments (Personalausweis oder Reisepass) einzureichen",
+                    "3": "Ein klares Foto Ihrer handgeschriebenen Unterschrift auf weißem Papier beizufügen",
+                    "4": "Sicherzustellen, dass alle eingereichten Dokumente authentisch und unverändert sind",
+                    "5": "Zu akzeptieren, dass das Einreichen gefälschter Dokumente eine Straftat ist"
+                },
+                "note": "Unser Team prüft Ihre Dokumente und teilt Ihnen das Ergebnis per E-Mail mit. Falls zusätzliche Informationen benötigt werden, kontaktieren wir Sie vor dem weiteren Vorgehen."
+            },
+            "s5": {
+                "title": "5. Gebühren und Zahlung",
+                "intro": "Unsere Servicegebühr wird während des Antragsüberprüfungsprozesses angezeigt. Die Zahlung ist erst erforderlich, nachdem Ihr Antrag von unserem Team geprüft und genehmigt wurde.",
+                "items": {
+                    "1": { "title": "Akzeptierte Zahlungsmethoden", "detail": "Visa, Mastercard, American Express (mit 3D-Secure-Verifizierung) und Banküberweisung." },
+                    "2": { "title": "Währung", "detail": "Zahlungen werden in der auf Ihrer Zahlungsseite angezeigten Währung verarbeitet (EUR, GBP oder USD)." },
+                    "3": { "title": "Zahlungssicherheit", "detail": "Alle Kartenzahlungen sind mit 3D-Secure-Technologie gesichert. Wir speichern keine vollständigen Kartendaten." },
+                    "4": { "title": "Rechnungsstellung", "detail": "Nach erfolgreicher Zahlung wird eine Quittung an Ihre registrierte E-Mail-Adresse gesendet." }
+                }
+            },
+            "s6": {
+                "title": "6. Stornierungen und Rückerstattungen",
+                "items": {
+                    "1": { "title": "Vor der Zahlung", "detail": "Sie können Ihren Antrag jederzeit vor der Zahlung ohne Kosten zurückziehen." },
+                    "2": { "title": "Von der Behörde abgelehnter Antrag", "detail": "Wenn die zuständige Behörde Ihren Antrag nach der Zahlung ablehnt, kontaktieren wir Sie zur Lösung oder für eine vollständige Rückerstattung." },
+                    "3": { "title": "Betrügerische Anträge", "detail": "Es wird keine Rückerstattung gewährt, wenn Ihr Antrag aufgrund von betrügerischen oder ungenauen Angaben abgelehnt wird." },
+                    "4": { "title": "Nach Beginn der Bearbeitung", "detail": "Sobald Ihr Antrag bei der zuständigen Behörde eingereicht wurde, ist eine Stornierung möglicherweise nicht mehr möglich. Kontaktieren Sie uns sofort unter contact@xpressdrivinglicense.com." }
+                }
+            },
+            "s7": {
+                "title": "7. Verbotene Nutzung",
+                "intro": "Sie dürfen unseren Dienst nicht verwenden, um:",
+                "items": {
+                    "1": "Falsche, irreführende oder betrügerische Informationen oder Dokumente einzureichen",
+                    "2": "Einen Führerschein im Namen einer anderen Person ohne deren ausdrückliche Zustimmung zu beantragen",
+                    "3": "Gesetzliche oder behördliche Anforderungen bezüglich Führerscheinen zu umgehen",
+                    "4": "Zu versuchen, Teile unserer Plattform zu manipulieren oder zu hacken",
+                    "5": "Sich an Aktivitäten zu beteiligen, die gegen geltende Gesetze oder Vorschriften verstoßen"
+                },
+                "note": "Wir behalten uns das Recht vor, Konten zu kündigen und betrügerische Aktivitäten den Behörden zu melden."
+            },
+            "s8": {
+                "title": "8. Haftungsbeschränkung",
+                "intro": "Im gesetzlich maximal zulässigen Umfang haftet Express Driving Licence nicht für:",
+                "items": {
+                    "1": "Die Ablehnung eines Antrags durch die zuständige Behörde aus Gründen außerhalb unserer Kontrolle",
+                    "2": "Verzögerungen durch nationale Behörden, Postdienste oder Drittanbieter",
+                    "3": "Ungenauigkeiten aufgrund falscher Angaben des Antragstellers",
+                    "4": "Indirekte oder Folgeschäden durch die Nutzung unseres Dienstes",
+                    "5": "Datenverlust aufgrund von Umständen außerhalb unserer Kontrolle"
+                },
+                "note": "Unsere Gesamthaftung übersteigt nicht den Betrag, den Sie für den betreffenden Antrag gezahlt haben."
+            },
+            "s9": {
+                "title": "9. Anwendbares Recht",
+                "p1": "Diese Bedingungen unterliegen dem Recht von England und Wales. Alle Streitigkeiten unterliegen der ausschließlichen Zuständigkeit der Gerichte von England und Wales.",
+                "p2": "Wenn Sie Verbraucher in der Europäischen Union sind, können Sie Streitigkeiten auch an die EU-Plattform für Online-Streitbeilegung unter ec.europa.eu/odr verweisen."
+            },
+            "s10": {
+                "title": "10. Kontakt",
+                "intro": "Bei Fragen zu diesen Nutzungsbedingungen kontaktieren Sie uns bitte:"
+            }
+        },
+        "mentions": {
+            "meta": "Impressum — Express Driving Licence",
+            "title": "Impressum",
+            "subtitle": "Pflichtangaben gemäß geltendem Recht.",
+            "publisher": {
+                "title": "Herausgeber",
+                "companyName": "Firmenname",
+                "legalForm": "Rechtsform",
+                "legalFormValue": "Private Limited Company",
+                "address": "Eingetragene Adresse",
+                "addressValue": "Vereinigtes Königreich",
+                "email": "E-Mail",
+                "website": "Website"
+            },
+            "pubDir": {
+                "title": "Verantwortlicher für den Inhalt",
+                "body": "Der Verantwortliche für den Inhalt ist der gesetzliche Vertreter von Express Driving Licence. Für Anfragen kontaktieren Sie uns bitte unter:"
+            },
+            "hosting": {
+                "title": "Hosting",
+                "provider": "Hosting-Anbieter",
+                "address": "Adresse",
+                "addressValue": "440 N Barranca Ave #4133, Covina, CA 91723, USA",
+                "website": "Website",
+                "note": "Die Website und alle zugehörigen Daten werden auf der Infrastruktur von Vercel gehostet, die den DSGVO-Anforderungen entspricht."
+            },
+            "contact": {
+                "title": "Kontakt",
+                "note": "Wir bemühen uns, alle Anfragen innerhalb von 3 Werktagen zu beantworten."
+            },
+            "ip": {
+                "title": "Geistiges Eigentum",
+                "p1": "Alle Inhalte auf dieser Website sind das ausschließliche Eigentum von Express Driving Licence und durch anwendbare Gesetze zum geistigen Eigentum geschützt.",
+                "p2": "Unbefugte Vervielfältigung oder Nutzung von Inhalten ist ohne vorherige schriftliche Genehmigung streng verboten."
+            },
+            "law": {
+                "title": "Anwendbares Recht und Gerichtsstand",
+                "body": "Diese Website unterliegt dem Recht von England und Wales. Alle Streitigkeiten werden der Zuständigkeit der Gerichte von England und Wales unterworfen."
+            },
+            "mediation": {
+                "title": "Mediation und Streitbeilegung",
+                "p1": "Im Falle eines Streits können Sie uns direkt unter contact@xpressdrivinglicense.com kontaktieren.",
+                "p2": "Als Verbraucher in der Europäischen Union können Sie auch die EU-Plattform für Online-Streitbeilegung nutzen: ec.europa.eu/odr"
+            }
+        }
     }
 }

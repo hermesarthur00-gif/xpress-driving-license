@@ -352,5 +352,242 @@
             "subtitle": "Junte-se a mais de 50 000 europeus que obtiveram a sua carta de condução connosco.",
             "button": "Iniciar a minha candidatura"
         }
+    },
+    "legal": {
+        "section": "Legal",
+        "privacy": {
+            "meta": "Política de Privacidade — Express Driving Licence",
+            "title": "Política de Privacidade",
+            "lastUpdated": "Última atualização: maio de 2026",
+            "s1": {
+                "title": "1. Quem Somos",
+                "p1": "A Express Driving Licence (\"nós\", \"nosso\", \"nos\") opera o site xpressdrivinglicense.com e fornece serviços de candidatura a carta de condução em toda a Europa. Somos o responsável pelo tratamento de todos os dados pessoais recolhidos através da nossa plataforma.",
+                "p2": "Para quaisquer questões relacionadas com a privacidade, contacte-nos em:"
+            },
+            "s2": {
+                "title": "2. Dados que Recolhemos",
+                "intro": "Recolhemos as seguintes categorias de dados pessoais quando utiliza os nossos serviços:",
+                "items": {
+                    "1": { "label": "Dados de identidade", "value": "Nome próprio, apelido, data de nascimento, nacionalidade" },
+                    "2": { "label": "Dados de contacto", "value": "Endereço de e-mail, número de telefone, morada postal" },
+                    "3": { "label": "Documentos de identidade", "value": "Fotos do seu bilhete de identidade ou passaporte, foto tipo-passe, foto de assinatura" },
+                    "4": { "label": "Dados da carta", "value": "Categoria de carta pretendida, informação sobre carta existente" },
+                    "5": { "label": "Dados de pagamento", "value": "Detalhes do cartão (processados de forma segura), informações de transferência bancária" },
+                    "6": { "label": "Dados técnicos", "value": "Endereço IP, tipo de browser, informações do dispositivo, cookies" },
+                    "7": { "label": "Dados de utilização", "value": "Páginas visitadas, progresso da candidatura, timestamps" }
+                }
+            },
+            "s3": {
+                "title": "3. Como Utilizamos os Seus Dados",
+                "intro": "Tratamos os seus dados pessoais para os seguintes fins e nas seguintes bases legais:",
+                "items": {
+                    "1": { "purpose": "Prestação do nosso serviço", "basis": "Execução de contrato", "detail": "Processamento da sua candidatura, verificação dos seus documentos e comunicação com a autoridade nacional competente em seu nome." },
+                    "2": { "purpose": "Processamento de pagamentos", "basis": "Execução de contrato", "detail": "Gestão segura do seu pagamento após aprovação da candidatura." },
+                    "3": { "purpose": "Comunicação consigo", "basis": "Interesse legítimo / contrato", "detail": "Envio de atualizações de estado, notificações e resposta às suas questões." },
+                    "4": { "purpose": "Conformidade legal", "basis": "Obrigação legal", "detail": "Cumprimento das leis e regulamentos aplicáveis e resposta a pedidos legítimos das autoridades." },
+                    "5": { "purpose": "Melhoria da nossa plataforma", "basis": "Interesse legítimo", "detail": "Análise de padrões de utilização para melhorar a experiência do utilizador e a qualidade do serviço." }
+                }
+            },
+            "s4": {
+                "title": "4. Com Quem Partilhamos os Seus Dados",
+                "intro": "Não vendemos os seus dados pessoais. Podemos partilhá-los com as seguintes terceiras partes exclusivamente para fornecer os nossos serviços:",
+                "items": {
+                    "1": "Autoridade nacional de emissão de cartas (ex. DVLA, ANTS, KBA, DGT…) — para processamento oficial da carta",
+                    "2": "Processadores de pagamento — para processamento seguro de cartões e transferências",
+                    "3": "Fornecedores de armazenamento de documentos — Vercel Blob, para alojamento encriptado",
+                    "4": "Fornecedores de e-mail — para envio de notificações transacionais",
+                    "5": "Fornecedores de autenticação — Clerk, para gestão segura de contas"
+                },
+                "note": "Todas as terceiras partes estão contratualmente obrigadas a proteger os seus dados em conformidade com o RGPD."
+            },
+            "s5": {
+                "title": "5. Retenção de Dados",
+                "intro": "Conservamos os seus dados pessoais pelo tempo necessário para prestar os nossos serviços e cumprir as nossas obrigações legais:",
+                "items": {
+                    "1": { "type": "Dados de candidatura", "period": "5 anos a partir da data da sua candidatura" },
+                    "2": { "type": "Documentos de identidade", "period": "Eliminados dentro de 30 dias após conclusão da candidatura" },
+                    "3": { "type": "Dados de pagamento", "period": "Conforme exigido pelos regulamentos financeiros (normalmente 7 anos)" },
+                    "4": { "type": "Dados da conta", "period": "Até solicitar a eliminação da conta" },
+                    "5": { "type": "Registos técnicos", "period": "12 meses" }
+                }
+            },
+            "s6": {
+                "title": "6. Os Seus Direitos (RGPD)",
+                "intro": "Ao abrigo do Regulamento Geral sobre a Proteção de Dados (RGPD), tem os seguintes direitos relativamente aos seus dados pessoais:",
+                "items": {
+                    "1": { "right": "Direito de acesso", "desc": "Solicite uma cópia dos dados que detemos sobre si." },
+                    "2": { "right": "Direito de retificação", "desc": "Solicite a correção de dados inexatos ou incompletos." },
+                    "3": { "right": "Direito ao apagamento", "desc": "Solicite a eliminação dos seus dados (sujeito a obrigações legais)." },
+                    "4": { "right": "Direito à portabilidade", "desc": "Receba os seus dados num formato estruturado e legível por máquina." },
+                    "5": { "right": "Direito à limitação", "desc": "Solicite que limitemos a utilização dos seus dados em determinadas circunstâncias." },
+                    "6": { "right": "Direito de oposição", "desc": "Oponha-se ao tratamento baseado em interesses legítimos." }
+                },
+                "contact": "Para exercer estes direitos, contacte-nos em contact@xpressdrivinglicense.com. Responderemos dentro de 30 dias. Tem também o direito de apresentar uma reclamação junto da autoridade nacional de proteção de dados."
+            },
+            "s7": {
+                "title": "7. Cookies",
+                "intro": "Utilizamos os seguintes tipos de cookies no nosso site:",
+                "items": {
+                    "1": { "type": "Estritamente necessários", "desc": "Essenciais para o funcionamento do site. Não podem ser desativados. Inclui cookies de autenticação e sessão." },
+                    "2": { "type": "Funcionais", "desc": "Recordam as suas preferências (idioma, região) para personalizar a sua experiência." },
+                    "3": { "type": "Analíticos", "desc": "Ajudam-nos a compreender como os visitantes utilizam o nosso site. Os dados são anonimizados." }
+                }
+            },
+            "s8": {
+                "title": "8. Segurança",
+                "body": "Implementamos medidas de segurança conformes com os padrões da indústria para proteger os seus dados pessoais, incluindo encriptação AES-256 para documentos armazenados, encriptação TLS para dados em trânsito, controlos de acesso rigorosos e auditorias de segurança regulares."
+            },
+            "s9": {
+                "title": "9. Transferências Internacionais",
+                "body": "Alguns dos nossos fornecedores de serviços podem processar dados fora do Espaço Económico Europeu (EEE). Nesse caso, garantimos que existem salvaguardas adequadas, como as Cláusulas Contratuais Padrão aprovadas pela Comissão Europeia."
+            },
+            "s10": {
+                "title": "10. Contacto e Atualizações",
+                "p1": "Podemos atualizar esta Política de Privacidade de tempos a tempos. Notificá-lo-emos sobre alterações significativas por e-mail ou através de um aviso proeminente no nosso site.",
+                "p2": "Para quaisquer questões ou preocupações sobre esta política, contacte:"
+            }
+        },
+        "terms": {
+            "meta": "Termos de Serviço — Express Driving Licence",
+            "title": "Termos de Serviço",
+            "lastUpdated": "Última atualização: maio de 2026 — Por favor leia atentamente estes termos antes de utilizar os nossos serviços.",
+            "s1": {
+                "title": "1. Aceitação dos Termos",
+                "p1": "Ao aceder ou utilizar a plataforma Express Driving Licence (\"Serviço\"), concorda em ficar vinculado por estes Termos de Serviço (\"Termos\"). Se não concordar com estes Termos, não poderá utilizar o nosso Serviço.",
+                "p2": "Estes Termos constituem um acordo legalmente vinculativo entre si e a Express Driving Licence. Reservamo-nos o direito de modificar estes Termos em qualquer momento."
+            },
+            "s2": {
+                "title": "2. Descrição do Serviço",
+                "intro": "A Express Driving Licence disponibiliza uma plataforma online para ajudar indivíduos a candidatarem-se a cartas de condução oficialmente certificadas em toda a Europa. Os nossos serviços incluem:",
+                "items": {
+                    "1": "Processamento de candidaturas a carta de condução em seu nome",
+                    "2": "Verificação dos documentos de identidade submetidos",
+                    "3": "Liaison com a autoridade nacional competente para processamento oficial da carta",
+                    "4": "Entrega de cartas para moradas em 28 países europeus",
+                    "5": "Fornecimento de atualizações de estado das candidaturas e suporte ao cliente"
+                },
+                "warning": "Importante: Atuamos como serviço de processamento e facilitação. A aprovação final de qualquer candidatura a carta de condução cabe exclusivamente à autoridade nacional competente. Não garantimos a aprovação de qualquer candidatura."
+            },
+            "s3": {
+                "title": "3. Elegibilidade",
+                "intro": "Para utilizar o nosso Serviço, deve:",
+                "items": {
+                    "1": "Ter pelo menos 17 anos (ou a idade mínima legal para conduzir no seu país)",
+                    "2": "Residir num dos 28 países europeus que servimos",
+                    "3": "Fornecer informações precisas, completas e verdadeiras na sua candidatura",
+                    "4": "Ter um endereço de e-mail válido e estar acessível por telefone",
+                    "5": "Não ter uma candidatura pendente para a mesma categoria de carta"
+                }
+            },
+            "s4": {
+                "title": "4. Processo de Candidatura e Documentos",
+                "intro": "Ao submeter uma candidatura, concorda em:",
+                "items": {
+                    "1": "Fornecer uma fotografia de identidade clara tipo-passe 4×4 com fundo branco",
+                    "2": "Submeter uma foto legível do seu documento de identidade nacional válido (BI ou passaporte)",
+                    "3": "Fornecer uma foto clara da sua assinatura manuscrita em papel branco",
+                    "4": "Garantir que todos os documentos submetidos são autênticos e não alterados",
+                    "5": "Aceitar que a submissão de documentos fraudulentos constitui um crime"
+                },
+                "note": "A nossa equipa analisará os seus documentos e notificá-lo-á do resultado por e-mail. Se forem necessárias informações adicionais, contactá-lo-emos antes de prosseguir."
+            },
+            "s5": {
+                "title": "5. Honorários e Pagamento",
+                "intro": "A nossa taxa de serviço é apresentada durante o processo de revisão da candidatura. O pagamento só é necessário após a sua candidatura ter sido analisada e aprovada pela nossa equipa.",
+                "items": {
+                    "1": { "title": "Métodos de pagamento aceites", "detail": "Visa, Mastercard, American Express (com verificação 3D Secure) e transferência bancária." },
+                    "2": { "title": "Moeda", "detail": "Os pagamentos são processados na moeda apresentada na sua página de pagamento (EUR, GBP ou USD)." },
+                    "3": { "title": "Segurança do pagamento", "detail": "Todos os pagamentos com cartão são protegidos com tecnologia 3D Secure. Não armazenamos os detalhes completos do seu cartão." },
+                    "4": { "title": "Faturação", "detail": "Um recibo será enviado para o seu endereço de e-mail registado após pagamento bem-sucedido." }
+                }
+            },
+            "s6": {
+                "title": "6. Cancelamentos e Reembolsos",
+                "items": {
+                    "1": { "title": "Antes do pagamento", "detail": "Pode retirar a sua candidatura em qualquer momento antes do pagamento sem qualquer custo." },
+                    "2": { "title": "Candidatura rejeitada pela autoridade", "detail": "Se a autoridade nacional competente rejeitar a sua candidatura após o pagamento, contactá-lo-emos para resolver o problema ou fornecer um reembolso total." },
+                    "3": { "title": "Candidaturas fraudulentas", "detail": "Não será emitido reembolso se a sua candidatura for rejeitada devido a informações fraudulentas, incompletas ou inexatas fornecidas por si." },
+                    "4": { "title": "Após início do processamento", "detail": "Uma vez submetida a sua candidatura à autoridade nacional competente, o cancelamento pode não ser possível. Contacte-nos imediatamente em contact@xpressdrivinglicense.com." }
+                }
+            },
+            "s7": {
+                "title": "7. Utilizações Proibidas",
+                "intro": "Não pode utilizar o nosso Serviço para:",
+                "items": {
+                    "1": "Submeter informações ou documentos falsos, enganosos ou fraudulentos",
+                    "2": "Candidatar-se a uma carta em nome de outra pessoa sem o seu consentimento explícito",
+                    "3": "Contornar requisitos legais ou regulamentares relativos a cartas de condução",
+                    "4": "Tentar manipular, hackear ou explorar qualquer parte da nossa plataforma",
+                    "5": "Envolver-se em atividades que violem leis ou regulamentos aplicáveis"
+                },
+                "note": "Reservamo-nos o direito de encerrar qualquer conta e reportar atividades fraudulentas às autoridades competentes."
+            },
+            "s8": {
+                "title": "8. Limitação de Responsabilidade",
+                "intro": "Na medida máxima permitida por lei, a Express Driving Licence não será responsável por:",
+                "items": {
+                    "1": "Rejeição de uma candidatura pela autoridade nacional competente por razões fora do nosso controlo",
+                    "2": "Atrasos causados por autoridades nacionais, serviços postais ou fornecedores terceiros",
+                    "3": "Imprecisões resultantes de informações incorretas fornecidas pelo candidato",
+                    "4": "Quaisquer danos indiretos, incidentais ou consequenciais decorrentes do uso do nosso Serviço",
+                    "5": "Perda de dados devida a circunstâncias fora do nosso controlo razoável"
+                },
+                "note": "A nossa responsabilidade total perante si não excederá o valor pago pela candidatura em questão."
+            },
+            "s9": {
+                "title": "9. Lei Aplicável",
+                "p1": "Estes Termos são regidos pelas leis de Inglaterra e País de Gales. Quaisquer disputas serão sujeitas à jurisdição exclusiva dos tribunais de Inglaterra e País de Gales.",
+                "p2": "Se for consumidor residente na União Europeia, pode também submeter disputas à plataforma EU de Resolução de Litígios em Linha em ec.europa.eu/odr."
+            },
+            "s10": {
+                "title": "10. Contacto",
+                "intro": "Se tiver alguma questão sobre estes Termos de Serviço, contacte-nos:"
+            }
+        },
+        "mentions": {
+            "meta": "Menções Legais — Express Driving Licence",
+            "title": "Menções Legais",
+            "subtitle": "Informação obrigatória exigida pela lei aplicável.",
+            "publisher": {
+                "title": "Editor",
+                "companyName": "Nome da empresa",
+                "legalForm": "Forma jurídica",
+                "legalFormValue": "Private Limited Company",
+                "address": "Morada registada",
+                "addressValue": "Reino Unido",
+                "email": "E-mail",
+                "website": "Site"
+            },
+            "pubDir": {
+                "title": "Diretor de Publicação",
+                "body": "O diretor de publicação é o representante legal da Express Driving Licence. Para qualquer questão, contacte:"
+            },
+            "hosting": {
+                "title": "Alojamento",
+                "provider": "Fornecedor de alojamento",
+                "address": "Morada",
+                "addressValue": "440 N Barranca Ave #4133, Covina, CA 91723, USA",
+                "website": "Site",
+                "note": "O site e todos os dados associados estão alojados na infraestrutura da Vercel, em conformidade com os requisitos de residência de dados do RGPD."
+            },
+            "contact": {
+                "title": "Contacto",
+                "note": "Procuramos responder a todas as questões dentro de 3 dias úteis."
+            },
+            "ip": {
+                "title": "Propriedade Intelectual",
+                "p1": "Todo o conteúdo deste site é propriedade exclusiva da Express Driving Licence e está protegido pelas leis de propriedade intelectual aplicáveis.",
+                "p2": "A reprodução, distribuição ou utilização não autorizada de qualquer conteúdo deste site é estritamente proibida sem consentimento escrito prévio da Express Driving Licence."
+            },
+            "law": {
+                "title": "Lei Aplicável e Jurisdição",
+                "body": "Este site é regido pelas leis de Inglaterra e País de Gales. Qualquer litígio relacionado com a utilização deste site será submetido à jurisdição exclusiva dos tribunais de Inglaterra e País de Gales."
+            },
+            "mediation": {
+                "title": "Mediação e Resolução de Litígios",
+                "p1": "Em caso de litígio, pode contactar-nos diretamente em contact@xpressdrivinglicense.com para procurar uma resolução amigável.",
+                "p2": "Como consumidor residente na União Europeia, pode também utilizar a plataforma EU de Resolução de Litígios em Linha: ec.europa.eu/odr"
+            }
+        }
     }
 }

@@ -352,5 +352,242 @@
             "subtitle": "Rejoignez plus de 50 000 Européens qui ont obtenu leur permis de conduire avec nous.",
             "button": "Commencer ma demande"
         }
+    },
+    "legal": {
+        "section": "Légal",
+        "privacy": {
+            "meta": "Politique de Confidentialité — Express Driving Licence",
+            "title": "Politique de Confidentialité",
+            "lastUpdated": "Dernière mise à jour : mai 2026",
+            "s1": {
+                "title": "1. Qui Sommes-Nous",
+                "p1": "Express Driving Licence (« nous », « notre », « nos ») exploite le site xpressdrivinglicense.com et fournit des services de demande de permis de conduire à travers l'Europe. Nous agissons en tant que responsable du traitement pour toutes les données personnelles collectées via notre plateforme.",
+                "p2": "Pour toute question relative à la confidentialité, contactez-nous à :"
+            },
+            "s2": {
+                "title": "2. Données Collectées",
+                "intro": "Nous collectons les catégories suivantes de données personnelles lorsque vous utilisez nos services :",
+                "items": {
+                    "1": { "label": "Données d'identité", "value": "Prénom, nom, date de naissance, nationalité" },
+                    "2": { "label": "Données de contact", "value": "Adresse e-mail, numéro de téléphone, adresse postale" },
+                    "3": { "label": "Documents d'identité", "value": "Photos de votre carte d'identité ou passeport, photo d'identité, photo de signature" },
+                    "4": { "label": "Données de permis", "value": "Catégorie de permis souhaitée, informations sur le permis existant" },
+                    "5": { "label": "Données de paiement", "value": "Coordonnées bancaires (traitées de manière sécurisée), informations de virement" },
+                    "6": { "label": "Données techniques", "value": "Adresse IP, type de navigateur, informations sur l'appareil, cookies" },
+                    "7": { "label": "Données d'utilisation", "value": "Pages visitées, progression de la demande, horodatages" }
+                }
+            },
+            "s3": {
+                "title": "3. Utilisation de Vos Données",
+                "intro": "Nous traitons vos données personnelles aux fins suivantes et sur les bases légales suivantes :",
+                "items": {
+                    "1": { "purpose": "Fourniture de notre service", "basis": "Exécution du contrat", "detail": "Traitement de votre demande de permis, vérification de vos documents et communication avec l'autorité nationale compétente en votre nom." },
+                    "2": { "purpose": "Traitement des paiements", "basis": "Exécution du contrat", "detail": "Gestion sécurisée de votre paiement une fois votre demande approuvée." },
+                    "3": { "purpose": "Communication avec vous", "basis": "Intérêt légitime / contrat", "detail": "Envoi de mises à jour de statut, de notifications et réponse à vos demandes." },
+                    "4": { "purpose": "Conformité légale", "basis": "Obligation légale", "detail": "Respect des lois et réglementations applicables et réponse aux demandes légales des autorités." },
+                    "5": { "purpose": "Amélioration de notre plateforme", "basis": "Intérêt légitime", "detail": "Analyse des tendances d'utilisation pour améliorer l'expérience utilisateur et la qualité du service." }
+                }
+            },
+            "s4": {
+                "title": "4. Partage de Vos Données",
+                "intro": "Nous ne vendons pas vos données personnelles. Nous pouvons les partager avec les tiers suivants uniquement pour fournir nos services :",
+                "items": {
+                    "1": "Autorité nationale de délivrance des permis (ex. DVLA, ANTS, KBA, DGT…) — pour le traitement officiel du permis",
+                    "2": "Prestataires de paiement — pour le traitement sécurisé des cartes et virements bancaires",
+                    "3": "Fournisseurs de stockage de documents — Vercel Blob, pour l'hébergement chiffré des documents",
+                    "4": "Fournisseurs de messagerie — pour l'envoi de notifications transactionnelles",
+                    "5": "Fournisseurs d'authentification — Clerk, pour la gestion sécurisée des comptes"
+                },
+                "note": "Tous les tiers sont contractuellement tenus de protéger vos données conformément au RGPD."
+            },
+            "s5": {
+                "title": "5. Conservation des Données",
+                "intro": "Nous conservons vos données personnelles aussi longtemps que nécessaire pour fournir nos services et respecter nos obligations légales :",
+                "items": {
+                    "1": { "type": "Données de demande", "period": "5 ans à compter de la date de votre demande" },
+                    "2": { "type": "Documents d'identité", "period": "Supprimés dans les 30 jours suivant la finalisation de la demande" },
+                    "3": { "type": "Données de paiement", "period": "Conformément aux réglementations financières (généralement 7 ans)" },
+                    "4": { "type": "Données du compte", "period": "Jusqu'à votre demande de suppression de compte" },
+                    "5": { "type": "Journaux techniques", "period": "12 mois" }
+                }
+            },
+            "s6": {
+                "title": "6. Vos Droits (RGPD)",
+                "intro": "En vertu du Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants concernant vos données personnelles :",
+                "items": {
+                    "1": { "right": "Droit d'accès", "desc": "Demandez une copie des données que nous détenons à votre sujet." },
+                    "2": { "right": "Droit de rectification", "desc": "Demandez la correction de données inexactes ou incomplètes." },
+                    "3": { "right": "Droit à l'effacement", "desc": "Demandez la suppression de vos données (sous réserve des obligations légales)." },
+                    "4": { "right": "Droit à la portabilité", "desc": "Recevez vos données dans un format structuré et lisible par machine." },
+                    "5": { "right": "Droit à la limitation", "desc": "Demandez que nous limitions l'utilisation de vos données dans certaines circonstances." },
+                    "6": { "right": "Droit d'opposition", "desc": "Opposez-vous au traitement basé sur l'intérêt légitime." }
+                },
+                "contact": "Pour exercer l'un de ces droits, contactez-nous à contact@xpressdrivinglicense.com. Nous répondrons dans les 30 jours. Vous avez également le droit de déposer une plainte auprès de votre autorité nationale de protection des données."
+            },
+            "s7": {
+                "title": "7. Cookies",
+                "intro": "Nous utilisons les types de cookies suivants sur notre site web :",
+                "items": {
+                    "1": { "type": "Strictement nécessaires", "desc": "Essentiels au fonctionnement du site. Ne peuvent être désactivés. Inclut les cookies d'authentification et de session." },
+                    "2": { "type": "Fonctionnels", "desc": "Mémorisent vos préférences (langue, région) pour personnaliser votre expérience." },
+                    "3": { "type": "Analytiques", "desc": "Nous aident à comprendre comment les visiteurs utilisent notre site pour l'améliorer. Les données sont anonymisées." }
+                }
+            },
+            "s8": {
+                "title": "8. Sécurité",
+                "body": "Nous mettons en œuvre des mesures de sécurité conformes aux normes industrielles pour protéger vos données personnelles, notamment le chiffrement AES-256 pour les documents stockés, le chiffrement TLS pour les données en transit, des contrôles d'accès stricts et des audits de sécurité réguliers. Aucune méthode de transmission sur internet n'est cependant sécurisée à 100%."
+            },
+            "s9": {
+                "title": "9. Transferts Internationaux",
+                "body": "Certains de nos prestataires peuvent traiter des données en dehors de l'Espace Économique Européen (EEE). Dans ce cas, nous nous assurons que des garanties appropriées sont en place, telles que des Clauses Contractuelles Types approuvées par la Commission européenne."
+            },
+            "s10": {
+                "title": "10. Contact et Mises à Jour",
+                "p1": "Nous pouvons mettre à jour cette Politique de Confidentialité de temps à autre. Nous vous informerons des changements importants par e-mail ou par un avis prominent sur notre site.",
+                "p2": "Pour toute question ou préoccupation concernant cette politique, veuillez contacter :"
+            }
+        },
+        "terms": {
+            "meta": "Conditions d'Utilisation — Express Driving Licence",
+            "title": "Conditions d'Utilisation",
+            "lastUpdated": "Dernière mise à jour : mai 2026 — Veuillez lire attentivement ces conditions avant d'utiliser nos services.",
+            "s1": {
+                "title": "1. Acceptation des Conditions",
+                "p1": "En accédant ou en utilisant la plateforme Express Driving Licence (« Service »), vous acceptez d'être lié par ces Conditions d'Utilisation (« Conditions »). Si vous n'acceptez pas ces Conditions, vous ne pouvez pas utiliser notre Service.",
+                "p2": "Ces Conditions constituent un accord juridiquement contraignant entre vous et Express Driving Licence. Nous nous réservons le droit de modifier ces Conditions à tout moment. L'utilisation continue du Service après des modifications constitue une acceptation des Conditions mises à jour."
+            },
+            "s2": {
+                "title": "2. Description du Service",
+                "intro": "Express Driving Licence fournit une plateforme en ligne pour aider les particuliers à demander des permis de conduire officiellement certifiés à travers l'Europe. Nos services comprennent :",
+                "items": {
+                    "1": "Traitement des demandes de permis de conduire en votre nom",
+                    "2": "Vérification des documents d'identité soumis",
+                    "3": "Liaison avec l'autorité nationale compétente pour le traitement officiel du permis",
+                    "4": "Livraison des permis à des adresses dans 28 pays européens",
+                    "5": "Fourniture de mises à jour de statut des demandes et support client"
+                },
+                "warning": "Important : Nous agissons en tant que service de traitement et de facilitation. L'approbation finale de toute demande de permis de conduire relève uniquement de l'autorité nationale compétente. Nous ne garantissons pas l'approbation de toute demande."
+            },
+            "s3": {
+                "title": "3. Éligibilité",
+                "intro": "Pour utiliser notre Service, vous devez :",
+                "items": {
+                    "1": "Avoir au moins 17 ans (ou l'âge légal minimum pour conduire dans votre pays)",
+                    "2": "Résider dans l'un des 28 pays européens que nous desservons",
+                    "3": "Fournir des informations exactes, complètes et véridiques dans votre demande",
+                    "4": "Disposer d'une adresse e-mail valide et être joignable par téléphone",
+                    "5": "Ne pas avoir de demande en attente pour la même catégorie de permis"
+                }
+            },
+            "s4": {
+                "title": "4. Processus de Demande et Documents",
+                "intro": "Lors de la soumission d'une demande, vous acceptez de :",
+                "items": {
+                    "1": "Fournir une photo d'identité claire de type passeport 4×4 sur fond blanc",
+                    "2": "Soumettre une photo lisible de votre document d'identité national valide (carte d'identité ou passeport)",
+                    "3": "Fournir une photo claire de votre signature manuscrite sur papier blanc",
+                    "4": "Vous assurer que tous les documents soumis sont authentiques et non altérés",
+                    "5": "Accepter que la soumission de documents frauduleux constitue une infraction pénale"
+                },
+                "note": "Notre équipe examinera vos documents et vous notifiera du résultat par e-mail. Si des informations supplémentaires sont requises, nous vous contacterons avant de poursuivre."
+            },
+            "s5": {
+                "title": "5. Tarifs et Paiement",
+                "intro": "Nos frais de service sont affichés lors du processus de révision de la demande. Le paiement n'est requis qu'après que votre demande a été examinée et approuvée par notre équipe.",
+                "items": {
+                    "1": { "title": "Méthodes de paiement acceptées", "detail": "Visa, Mastercard, American Express (avec vérification 3D Secure) et virement bancaire." },
+                    "2": { "title": "Devise", "detail": "Les paiements sont traités dans la devise affichée sur votre page de paiement (EUR, GBP ou USD)." },
+                    "3": { "title": "Sécurité des paiements", "detail": "Tous les paiements par carte sont sécurisés par la technologie 3D Secure. Nous ne stockons pas vos coordonnées de carte complètes." },
+                    "4": { "title": "Facturation", "detail": "Un reçu sera envoyé à votre adresse e-mail enregistrée après un paiement réussi." }
+                }
+            },
+            "s6": {
+                "title": "6. Annulations et Remboursements",
+                "items": {
+                    "1": { "title": "Avant le paiement", "detail": "Vous pouvez retirer votre demande à tout moment avant le paiement sans frais." },
+                    "2": { "title": "Demande rejetée par l'autorité", "detail": "Si l'autorité nationale compétente rejette votre demande après le paiement, nous vous contacterons pour résoudre le problème ou vous rembourser intégralement nos frais de service." },
+                    "3": { "title": "Demandes frauduleuses", "detail": "Aucun remboursement ne sera effectué si votre demande est rejetée en raison d'informations frauduleuses, incomplètes ou inexactes fournies par vous." },
+                    "4": { "title": "Après le début du traitement", "detail": "Une fois votre demande soumise à l'autorité nationale compétente, l'annulation peut ne plus être possible. Contactez-nous immédiatement à contact@xpressdrivinglicense.com." }
+                }
+            },
+            "s7": {
+                "title": "7. Utilisations Interdites",
+                "intro": "Vous ne pouvez pas utiliser notre Service pour :",
+                "items": {
+                    "1": "Soumettre des informations ou documents faux, trompeurs ou frauduleux",
+                    "2": "Demander un permis au nom d'une autre personne sans son consentement explicite",
+                    "3": "Contourner toute exigence légale ou réglementaire relative aux permis de conduire",
+                    "4": "Tenter de manipuler, pirater ou exploiter toute partie de notre plateforme",
+                    "5": "S'engager dans toute activité qui viole les lois ou réglementations applicables"
+                },
+                "note": "Nous nous réservons le droit de résilier tout compte et de signaler toute activité frauduleuse aux autorités compétentes."
+            },
+            "s8": {
+                "title": "8. Limitation de Responsabilité",
+                "intro": "Dans la mesure maximale permise par la loi, Express Driving Licence ne sera pas responsable de :",
+                "items": {
+                    "1": "Le rejet d'une demande par l'autorité nationale compétente pour des raisons hors de notre contrôle",
+                    "2": "Les retards causés par les autorités nationales, les services postaux ou les prestataires tiers",
+                    "3": "Les inexactitudes résultant d'informations incorrectes fournies par le demandeur",
+                    "4": "Tout dommage indirect, accessoire ou consécutif résultant de l'utilisation de notre Service",
+                    "5": "La perte de données due à des circonstances au-delà de notre contrôle raisonnable"
+                },
+                "note": "Notre responsabilité totale envers vous dans le cadre du Service ne dépassera pas le montant que vous avez payé pour la demande concernée."
+            },
+            "s9": {
+                "title": "9. Droit Applicable",
+                "p1": "Ces Conditions sont régies et interprétées conformément aux lois de l'Angleterre et du Pays de Galles. Tout litige découlant de ces Conditions sera soumis à la juridiction exclusive des tribunaux d'Angleterre et du Pays de Galles.",
+                "p2": "Si vous êtes un consommateur résidant dans l'Union européenne, vous pouvez également soumettre des litiges à la plateforme EU de Règlement en Ligne des Litiges à ec.europa.eu/odr."
+            },
+            "s10": {
+                "title": "10. Contact",
+                "intro": "Si vous avez des questions sur ces Conditions d'Utilisation, veuillez nous contacter :"
+            }
+        },
+        "mentions": {
+            "meta": "Mentions Légales — Express Driving Licence",
+            "title": "Mentions Légales",
+            "subtitle": "Informations obligatoires requises par la loi applicable.",
+            "publisher": {
+                "title": "Éditeur",
+                "companyName": "Raison sociale",
+                "legalForm": "Forme juridique",
+                "legalFormValue": "Société à responsabilité limitée",
+                "address": "Adresse enregistrée",
+                "addressValue": "Royaume-Uni",
+                "email": "E-mail",
+                "website": "Site web"
+            },
+            "pubDir": {
+                "title": "Directeur de Publication",
+                "body": "Le directeur de publication est le représentant légal d'Express Driving Licence. Pour toute demande, veuillez contacter :"
+            },
+            "hosting": {
+                "title": "Hébergement",
+                "provider": "Hébergeur",
+                "address": "Adresse",
+                "addressValue": "440 N Barranca Ave #4133, Covina, CA 91723, USA",
+                "website": "Site web",
+                "note": "Le site web et toutes les données associées sont hébergés sur l'infrastructure de Vercel, conforme aux exigences de résidence des données RGPD."
+            },
+            "contact": {
+                "title": "Contact",
+                "note": "Nous nous efforçons de répondre à toutes les demandes dans les 3 jours ouvrables."
+            },
+            "ip": {
+                "title": "Propriété Intellectuelle",
+                "p1": "Tout le contenu de ce site web — y compris, sans s'y limiter, les textes, graphiques, logos, icônes, images et logiciels — est la propriété exclusive d'Express Driving Licence et est protégé par les lois applicables en matière de propriété intellectuelle.",
+                "p2": "La reproduction, la distribution ou l'utilisation non autorisée de tout contenu de ce site web est strictement interdite sans le consentement écrit préalable d'Express Driving Licence."
+            },
+            "law": {
+                "title": "Loi Applicable et Juridiction",
+                "body": "Ce site web et son contenu sont régis par les lois de l'Angleterre et du Pays de Galles. Tout litige relatif à l'utilisation de ce site web sera soumis à la juridiction exclusive des tribunaux d'Angleterre et du Pays de Galles."
+            },
+            "mediation": {
+                "title": "Médiation et Résolution des Litiges",
+                "p1": "En cas de litige, vous pouvez nous contacter directement à contact@xpressdrivinglicense.com pour rechercher une résolution amiable.",
+                "p2": "En tant que consommateur résidant dans l'Union européenne, vous pouvez également utiliser la plateforme EU de Règlement en Ligne des Litiges : ec.europa.eu/odr"
+            }
+        }
     }
 }

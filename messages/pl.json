@@ -352,5 +352,242 @@
             "subtitle": "Dołącz do ponad 50 000 Europejczyków, którzy uzyskali prawo jazdy z naszą pomocą.",
             "button": "Rozpocznij mój wniosek"
         }
+    },
+    "legal": {
+        "section": "Prawne",
+        "privacy": {
+            "meta": "Polityka Prywatności — Express Driving Licence",
+            "title": "Polityka Prywatności",
+            "lastUpdated": "Ostatnia aktualizacja: maj 2026",
+            "s1": {
+                "title": "1. Kim Jesteśmy",
+                "p1": "Express Driving Licence (\"my\", \"nasz\", \"nas\") prowadzi stronę xpressdrivinglicense.com i świadczy usługi związane z wnioskami o prawo jazdy w całej Europie. Jesteśmy administratorem wszystkich danych osobowych zebranych za pośrednictwem naszej platformy.",
+                "p2": "W przypadku pytań dotyczących prywatności prosimy o kontakt pod adresem:"
+            },
+            "s2": {
+                "title": "2. Gromadzone Dane",
+                "intro": "Gromadzimy następujące kategorie danych osobowych podczas korzystania z naszych usług:",
+                "items": {
+                    "1": { "label": "Dane tożsamości", "value": "Imię, nazwisko, data urodzenia, narodowość" },
+                    "2": { "label": "Dane kontaktowe", "value": "Adres e-mail, numer telefonu, adres pocztowy" },
+                    "3": { "label": "Dokumenty tożsamości", "value": "Zdjęcia dowodu osobistego lub paszportu, zdjęcie paszportowe, zdjęcie podpisu" },
+                    "4": { "label": "Dane prawa jazdy", "value": "Żądana kategoria prawa jazdy, informacje o istniejącym prawie jazdy" },
+                    "5": { "label": "Dane płatności", "value": "Dane karty (przetwarzane bezpiecznie), informacje o przelewie bankowym" },
+                    "6": { "label": "Dane techniczne", "value": "Adres IP, typ przeglądarki, informacje o urządzeniu, pliki cookie" },
+                    "7": { "label": "Dane użytkowania", "value": "Odwiedzone strony, postęp wniosku, znaczniki czasu" }
+                }
+            },
+            "s3": {
+                "title": "3. Jak Wykorzystujemy Twoje Dane",
+                "intro": "Przetwarzamy Twoje dane osobowe w następujących celach i na następujących podstawach prawnych:",
+                "items": {
+                    "1": { "purpose": "Świadczenie naszej usługi", "basis": "Wykonanie umowy", "detail": "Przetwarzanie wniosku o prawo jazdy, weryfikacja dokumentów i komunikacja z właściwym krajowym organem wydającym prawo jazdy w Twoim imieniu." },
+                    "2": { "purpose": "Przetwarzanie płatności", "basis": "Wykonanie umowy", "detail": "Bezpieczna obsługa płatności po zatwierdzeniu wniosku." },
+                    "3": { "purpose": "Komunikacja z Tobą", "basis": "Uzasadniony interes / umowa", "detail": "Wysyłanie aktualizacji statusu, powiadomień i odpowiadanie na Twoje zapytania." },
+                    "4": { "purpose": "Zgodność z prawem", "basis": "Obowiązek prawny", "detail": "Przestrzeganie obowiązujących przepisów i odpowiadanie na zgodne z prawem żądania organów władzy." },
+                    "5": { "purpose": "Ulepszanie naszej platformy", "basis": "Uzasadniony interes", "detail": "Analiza wzorców użytkowania w celu poprawy doświadczenia użytkownika i jakości usług." }
+                }
+            },
+            "s4": {
+                "title": "4. Z Kim Dzielimy Twoje Dane",
+                "intro": "Nie sprzedajemy Twoich danych osobowych. Możemy je udostępniać następującym stronom trzecim wyłącznie w celu świadczenia naszych usług:",
+                "items": {
+                    "1": "Krajowy organ wydający prawa jazdy (np. DVLA, ANTS, KBA, DGT…) — do oficjalnego przetwarzania prawa jazdy",
+                    "2": "Podmioty przetwarzające płatności — do bezpiecznego przetwarzania kart i przelewów",
+                    "3": "Dostawcy przechowywania dokumentów — Vercel Blob, do zaszyfrowanego hostingu dokumentów",
+                    "4": "Dostawcy poczty e-mail — do wysyłania powiadomień transakcyjnych",
+                    "5": "Dostawcy uwierzytelniania — Clerk, do bezpiecznego zarządzania kontem"
+                },
+                "note": "Wszystkie strony trzecie są umownie zobowiązane do ochrony Twoich danych zgodnie z RODO."
+            },
+            "s5": {
+                "title": "5. Przechowywanie Danych",
+                "intro": "Przechowujemy Twoje dane osobowe tak długo, jak jest to konieczne do świadczenia naszych usług i wywiązania się z naszych zobowiązań prawnych:",
+                "items": {
+                    "1": { "type": "Dane wniosku", "period": "5 lat od daty złożenia wniosku" },
+                    "2": { "type": "Dokumenty tożsamości", "period": "Usunięte w ciągu 30 dni od zakończenia wniosku" },
+                    "3": { "type": "Dane płatności", "period": "Zgodnie z wymogami przepisów finansowych (zazwyczaj 7 lat)" },
+                    "4": { "type": "Dane konta", "period": "Do momentu żądania usunięcia konta" },
+                    "5": { "type": "Dzienniki techniczne", "period": "12 miesięcy" }
+                }
+            },
+            "s6": {
+                "title": "6. Twoje Prawa (RODO)",
+                "intro": "Na mocy Ogólnego Rozporządzenia o Ochronie Danych (RODO) przysługują Ci następujące prawa dotyczące Twoich danych osobowych:",
+                "items": {
+                    "1": { "right": "Prawo dostępu", "desc": "Zażądaj kopii danych, które przechowujemy na Twój temat." },
+                    "2": { "right": "Prawo do sprostowania", "desc": "Zażądaj poprawienia niedokładnych lub niekompletnych danych." },
+                    "3": { "right": "Prawo do usunięcia", "desc": "Zażądaj usunięcia Twoich danych (z zastrzeżeniem zobowiązań prawnych)." },
+                    "4": { "right": "Prawo do przenoszenia danych", "desc": "Otrzymaj swoje dane w ustrukturyzowanym, odczytywalnym maszynowo formacie." },
+                    "5": { "right": "Prawo do ograniczenia przetwarzania", "desc": "Zażądaj, abyśmy ograniczyli sposób wykorzystywania Twoich danych w określonych okolicznościach." },
+                    "6": { "right": "Prawo sprzeciwu", "desc": "Sprzeciwi się przetwarzaniu opartemu na uzasadnionym interesie." }
+                },
+                "contact": "Aby skorzystać z tych praw, skontaktuj się z nami pod adresem contact@xpressdrivinglicense.com. Odpowiemy w ciągu 30 dni. Masz również prawo złożyć skargę do krajowego organu ochrony danych."
+            },
+            "s7": {
+                "title": "7. Pliki Cookie",
+                "intro": "Na naszej stronie internetowej używamy następujących rodzajów plików cookie:",
+                "items": {
+                    "1": { "type": "Ściśle niezbędne", "desc": "Niezbędne do funkcjonowania strony. Nie można ich wyłączyć. Obejmuje pliki cookie uwierzytelniania i sesji." },
+                    "2": { "type": "Funkcjonalne", "desc": "Zapamiętują Twoje preferencje (język, region), aby spersonalizować Twoje doświadczenie." },
+                    "3": { "type": "Analityczne", "desc": "Pomagają nam zrozumieć, jak odwiedzający korzystają z naszej strony, abyśmy mogli ją ulepszyć. Dane są anonimizowane." }
+                }
+            },
+            "s8": {
+                "title": "8. Bezpieczeństwo",
+                "body": "Wdrażamy standardowe w branży środki bezpieczeństwa w celu ochrony Twoich danych osobowych, w tym szyfrowanie AES-256 dla przechowywanych dokumentów, szyfrowanie TLS dla danych w tranzycie, ścisłe kontrole dostępu i regularne audyty bezpieczeństwa."
+            },
+            "s9": {
+                "title": "9. Transfery Międzynarodowe",
+                "body": "Niektórzy nasi dostawcy usług mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym (EOG). W takim przypadku zapewniamy odpowiednie zabezpieczenia, takie jak Standardowe Klauzule Umowne zatwierdzone przez Komisję Europejską."
+            },
+            "s10": {
+                "title": "10. Kontakt i Aktualizacje",
+                "p1": "Od czasu do czasu możemy aktualizować tę Politykę Prywatności. Powiadomimy Cię o istotnych zmianach pocztą e-mail lub przez wyraźne powiadomienie na naszej stronie.",
+                "p2": "W przypadku pytań lub wątpliwości dotyczących tej polityki prosimy o kontakt:"
+            }
+        },
+        "terms": {
+            "meta": "Warunki Korzystania z Usługi — Express Driving Licence",
+            "title": "Warunki Korzystania z Usługi",
+            "lastUpdated": "Ostatnia aktualizacja: maj 2026 — Prosimy o uważne przeczytanie tych warunków przed skorzystaniem z naszych usług.",
+            "s1": {
+                "title": "1. Akceptacja Warunków",
+                "p1": "Uzyskując dostęp do platformy Express Driving Licence (\"Usługa\") lub korzystając z niej, zgadzasz się być związany niniejszymi Warunkami Korzystania z Usługi (\"Warunki\"). Jeśli nie zgadzasz się z tymi Warunkami, nie możesz korzystać z naszej Usługi.",
+                "p2": "Niniejsze Warunki stanowią prawnie wiążącą umowę między Tobą a Express Driving Licence. Zastrzegamy sobie prawo do modyfikowania tych Warunków w dowolnym momencie."
+            },
+            "s2": {
+                "title": "2. Opis Usługi",
+                "intro": "Express Driving Licence udostępnia platformę internetową pomagającą osobom ubiegać się o oficjalnie certyfikowane prawa jazdy w całej Europie. Nasze usługi obejmują:",
+                "items": {
+                    "1": "Przetwarzanie wniosków o prawo jazdy w Twoim imieniu",
+                    "2": "Weryfikację złożonych dokumentów tożsamości",
+                    "3": "Kontakt z właściwym krajowym organem wydającym prawo jazdy do oficjalnego przetwarzania",
+                    "4": "Dostarczanie praw jazdy pod adresy w 28 krajach europejskich",
+                    "5": "Dostarczanie aktualizacji statusu wniosków i obsługi klienta"
+                },
+                "warning": "Ważne: Działamy jako serwis przetwarzający i ułatwiający. Ostateczna akceptacja każdego wniosku o prawo jazdy spoczywa wyłącznie na właściwym krajowym organie. Nie gwarantujemy akceptacji żadnego wniosku."
+            },
+            "s3": {
+                "title": "3. Wymagania",
+                "intro": "Aby korzystać z naszej Usługi, musisz:",
+                "items": {
+                    "1": "Mieć co najmniej 17 lat (lub minimalny prawny wiek do prowadzenia pojazdów w swoim kraju)",
+                    "2": "Zamieszkiwać w jednym z 28 krajów europejskich, które obsługujemy",
+                    "3": "Podać dokładne, kompletne i prawdziwe informacje we wniosku",
+                    "4": "Posiadać ważny adres e-mail i być dostępnym telefonicznie",
+                    "5": "Nie mieć oczekującego wniosku dla tej samej kategorii prawa jazdy"
+                }
+            },
+            "s4": {
+                "title": "4. Proces Składania Wniosku i Dokumenty",
+                "intro": "Składając wniosek, zgadzasz się na:",
+                "items": {
+                    "1": "Dostarczenie wyraźnego zdjęcia tożsamości 4×4 w stylu paszportowym z białym tłem",
+                    "2": "Złożenie czytelnego zdjęcia ważnego krajowego dokumentu tożsamości (dowód osobisty lub paszport)",
+                    "3": "Dostarczenie wyraźnego zdjęcia własnoręcznego podpisu na białym papierze",
+                    "4": "Zapewnienie, że wszystkie złożone dokumenty są autentyczne i niezmienione",
+                    "5": "Akceptację faktu, że złożenie fałszywych dokumentów jest przestępstwem"
+                },
+                "note": "Nasz zespół sprawdzi Twoje dokumenty i powiadomi Cię o wyniku e-mailem. Jeśli potrzebne będą dodatkowe informacje, skontaktujemy się z Tobą przed przystąpieniem do dalszych działań."
+            },
+            "s5": {
+                "title": "5. Opłaty i Płatność",
+                "intro": "Nasza opłata za usługę jest wyświetlana podczas procesu przeglądu wniosku. Płatność jest wymagana dopiero po sprawdzeniu i zatwierdzeniu wniosku przez nasz zespół.",
+                "items": {
+                    "1": { "title": "Akceptowane metody płatności", "detail": "Visa, Mastercard, American Express (z weryfikacją 3D Secure) i przelew bankowy." },
+                    "2": { "title": "Waluta", "detail": "Płatności są przetwarzane w walucie wyświetlanej na stronie płatności (EUR, GBP lub USD)." },
+                    "3": { "title": "Bezpieczeństwo płatności", "detail": "Wszystkie płatności kartą są zabezpieczone technologią 3D Secure. Nie przechowujemy pełnych danych karty." },
+                    "4": { "title": "Fakturowanie", "detail": "Paragon zostanie wysłany na zarejestrowany adres e-mail po pomyślnym dokonaniu płatności." }
+                }
+            },
+            "s6": {
+                "title": "6. Anulowania i Zwroty",
+                "items": {
+                    "1": { "title": "Przed płatnością", "detail": "Możesz wycofać wniosek w dowolnym momencie przed płatnością bez żadnych opłat." },
+                    "2": { "title": "Wniosek odrzucony przez organ", "detail": "Jeśli właściwy krajowy organ odrzuci Twój wniosek po dokonaniu płatności, skontaktujemy się z Tobą, aby rozwiązać problem lub zapewnić pełny zwrot naszej opłaty za usługę." },
+                    "3": { "title": "Fałszywe wnioski", "detail": "Zwrot nie zostanie dokonany, jeśli wniosek zostanie odrzucony z powodu fałszywych, niekompletnych lub niedokładnych informacji podanych przez Ciebie." },
+                    "4": { "title": "Po rozpoczęciu przetwarzania", "detail": "Po złożeniu wniosku w właściwym krajowym organie anulowanie może nie być możliwe. Skontaktuj się z nami natychmiast pod adresem contact@xpressdrivinglicense.com." }
+                }
+            },
+            "s7": {
+                "title": "7. Zabronione Użycie",
+                "intro": "Nie wolno Ci korzystać z naszej Usługi, aby:",
+                "items": {
+                    "1": "Składać fałszywych, wprowadzających w błąd lub nieuczciwych informacji lub dokumentów",
+                    "2": "Ubiegać się o prawo jazdy w imieniu innej osoby bez jej wyraźnej zgody",
+                    "3": "Obchodzić wymogi prawne lub regulacyjne dotyczące praw jazdy",
+                    "4": "Próbować manipulować, hakować lub wykorzystywać jakąkolwiek część naszej platformy",
+                    "5": "Angażować się w działania naruszające obowiązujące przepisy prawa lub regulacje"
+                },
+                "note": "Zastrzegamy sobie prawo do zamknięcia każdego konta i zgłoszenia fałszywej działalności odpowiednim organom."
+            },
+            "s8": {
+                "title": "8. Ograniczenie Odpowiedzialności",
+                "intro": "W maksymalnym zakresie dozwolonym przez prawo Express Driving Licence nie ponosi odpowiedzialności za:",
+                "items": {
+                    "1": "Odrzucenie wniosku przez właściwy krajowy organ z przyczyn poza naszą kontrolą",
+                    "2": "Opóźnienia spowodowane przez krajowe organy, usługi pocztowe lub zewnętrznych dostawców",
+                    "3": "Nieścisłości wynikające z nieprawidłowych informacji podanych przez wnioskodawcę",
+                    "4": "Wszelkie pośrednie, przypadkowe lub wynikowe szkody wynikające z korzystania z naszej Usługi",
+                    "5": "Utratę danych z powodu okoliczności poza naszą rozsądną kontrolą"
+                },
+                "note": "Nasza całkowita odpowiedzialność wobec Ciebie nie przekroczy kwoty zapłaconej za dany wniosek."
+            },
+            "s9": {
+                "title": "9. Prawo Właściwe",
+                "p1": "Niniejsze Warunki podlegają prawu Anglii i Walii. Wszelkie spory będą podlegać wyłącznej jurysdykcji sądów Anglii i Walii.",
+                "p2": "Jeśli jesteś konsumentem zamieszkałym w Unii Europejskiej, możesz również kierować spory do platformy UE ds. Internetowego Rozstrzygania Sporów pod adresem ec.europa.eu/odr."
+            },
+            "s10": {
+                "title": "10. Kontakt",
+                "intro": "W przypadku pytań dotyczących tych Warunków Korzystania z Usługi prosimy o kontakt:"
+            }
+        },
+        "mentions": {
+            "meta": "Informacje Prawne — Express Driving Licence",
+            "title": "Informacje Prawne",
+            "subtitle": "Obowiązkowe informacje wymagane przez obowiązujące przepisy prawa.",
+            "publisher": {
+                "title": "Wydawca",
+                "companyName": "Nazwa firmy",
+                "legalForm": "Forma prawna",
+                "legalFormValue": "Private Limited Company",
+                "address": "Adres rejestrowy",
+                "addressValue": "Zjednoczone Królestwo",
+                "email": "E-mail",
+                "website": "Strona internetowa"
+            },
+            "pubDir": {
+                "title": "Dyrektor Publikacji",
+                "body": "Dyrektorem publikacji jest przedstawiciel prawny Express Driving Licence. W przypadku pytań prosimy o kontakt:"
+            },
+            "hosting": {
+                "title": "Hosting",
+                "provider": "Dostawca hostingu",
+                "address": "Adres",
+                "addressValue": "440 N Barranca Ave #4133, Covina, CA 91723, USA",
+                "website": "Strona internetowa",
+                "note": "Strona internetowa i wszystkie powiązane dane są hostowane na infrastrukturze Vercel, zgodnie z wymogami RODO dotyczącymi przechowywania danych."
+            },
+            "contact": {
+                "title": "Kontakt",
+                "note": "Staramy się odpowiadać na wszystkie zapytania w ciągu 3 dni roboczych."
+            },
+            "ip": {
+                "title": "Własność Intelektualna",
+                "p1": "Wszystkie treści na tej stronie internetowej są wyłączną własnością Express Driving Licence i są chronione obowiązującymi przepisami dotyczącymi własności intelektualnej.",
+                "p2": "Nieautoryzowane reprodukowanie, rozpowszechnianie lub używanie jakichkolwiek treści z tej strony jest surowo zabronione bez uprzedniej pisemnej zgody Express Driving Licence."
+            },
+            "law": {
+                "title": "Prawo Właściwe i Jurysdykcja",
+                "body": "Ta strona internetowa podlega prawu Anglii i Walii. Wszelkie spory związane z korzystaniem z tej strony będą podlegać wyłącznej jurysdykcji sądów Anglii i Walii."
+            },
+            "mediation": {
+                "title": "Mediacja i Rozstrzyganie Sporów",
+                "p1": "W przypadku sporu możesz skontaktować się z nami bezpośrednio pod adresem contact@xpressdrivinglicense.com, aby szukać polubownego rozwiązania.",
+                "p2": "Jako konsument zamieszkały w Unii Europejskiej możesz również skorzystać z platformy UE ds. Internetowego Rozstrzygania Sporów: ec.europa.eu/odr"
+            }
+        }
     }
 }
