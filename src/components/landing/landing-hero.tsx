@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
@@ -24,11 +24,50 @@ const LOCALE_TO_COUNTRY: Record<string, string> = {
     pt: "pt",
 };
 
+function subscribeMQ(cb: () => void) {
+    const mq = window.matchMedia("(hover: none)");
+    mq.addEventListener("change", cb);
+    return () => mq.removeEventListener("change", cb);
+}
+
 function LicenseImageCard() {
     const locale = useLocale();
     const [flipped, setFlipped] = useState(false);
-
     const code = LOCALE_TO_COUNTRY[locale] ?? "uk";
+
+    const isMobile = useSyncExternalStore(
+        subscribeMQ,
+        () => window.matchMedia("(hover: none)").matches,
+        () => false,
+    );
+
+    if (isMobile) {
+        return (
+            <div
+                className="relative w-full max-w-sm mx-auto cursor-pointer rounded-2xl overflow-hidden shadow-2xl shadow-xdl-cyan/10"
+                style={{ height: "220px" }}
+                onClick={() => setFlipped((prev) => !prev)}
+            >
+                <div className={`absolute inset-0 transition-opacity duration-300 ${flipped ? "opacity-0" : "opacity-100"}`}>
+                    <Image
+                        src={`/licenses/${code}-front.png`}
+                        alt={`${code.toUpperCase()} driving licence front`}
+                        fill
+                        className="object-contain"
+                        priority
+                    />
+                </div>
+                <div className={`absolute inset-0 transition-opacity duration-300 ${flipped ? "opacity-100" : "opacity-0"}`}>
+                    <Image
+                        src={`/licenses/${code}-back.png`}
+                        alt={`${code.toUpperCase()} driving licence back`}
+                        fill
+                        className="object-contain"
+                    />
+                </div>
+            </div>
+        );
+    }
 
     return (
         <div
@@ -36,7 +75,6 @@ function LicenseImageCard() {
             style={{ height: "220px" }}
             onPointerEnter={(e) => { if (e.pointerType === "mouse") setFlipped(true); }}
             onPointerLeave={(e) => { if (e.pointerType === "mouse") setFlipped(false); }}
-            onClick={() => { if (!window.matchMedia("(hover: hover)").matches) setFlipped((prev) => !prev); }}
         >
             <div
                 className="xdl-flip-inner"
