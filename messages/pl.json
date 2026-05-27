@@ -377,6 +377,11 @@
             "button": "Rozpocznij mój wniosek"
         }
     },
+    "notFound": {
+        "title": "Strona nie znaleziona",
+        "subtitle": "Strona, której szukasz, nie istnieje lub została przeniesiona.",
+        "button": "Powrót do strony głównej"
+    },
     "legal": {
         "section": "Prawne",
         "privacy": {

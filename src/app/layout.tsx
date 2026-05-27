@@ -40,14 +40,14 @@ export const metadata: Metadata = {
         title: "Express Driving Licence — Apply Online in Minutes",
         description:
             "Apply for your driving licence online — secure, official, and recognised across Europe.",
-        images: ["/og-img.jpeg"],
+        images: ["/about1.jpg"],
     },
     twitter: {
         card: "summary_large_image",
         title: "Express Driving Licence — Apply Online in Minutes",
         description:
             "Apply for your driving licence online — secure, official, and recognised across Europe.",
-        images: ["/og-img.jpeg"],
+        images: ["/about1.jpg"],
     },
 };
 

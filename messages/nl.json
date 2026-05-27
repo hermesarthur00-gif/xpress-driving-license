@@ -377,6 +377,11 @@
             "button": "Mijn aanvraag starten"
         }
     },
+    "notFound": {
+        "title": "Pagina niet gevonden",
+        "subtitle": "De pagina die u zoekt bestaat niet of is verplaatst.",
+        "button": "Terug naar home"
+    },
     "legal": {
         "section": "Juridisch",
         "privacy": {

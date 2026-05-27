@@ -377,6 +377,11 @@
             "button": "Meinen Antrag starten"
         }
     },
+    "notFound": {
+        "title": "Seite nicht gefunden",
+        "subtitle": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+        "button": "Zurück zur Startseite"
+    },
     "legal": {
         "section": "Rechtliches",
         "privacy": {

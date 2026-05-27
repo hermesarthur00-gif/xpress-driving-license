@@ -377,6 +377,11 @@
             "button": "Inizia la mia domanda"
         }
     },
+    "notFound": {
+        "title": "Pagina non trovata",
+        "subtitle": "La pagina che stai cercando non esiste o è stata spostata.",
+        "button": "Torna alla home"
+    },
     "legal": {
         "section": "Legale",
         "privacy": {

@@ -375,6 +375,11 @@
             "button": "Commencer ma demande"
         }
     },
+    "notFound": {
+        "title": "Page introuvable",
+        "subtitle": "La page que vous recherchez n'existe pas ou a été déplacée.",
+        "button": "Retour à l'accueil"
+    },
     "legal": {
         "section": "Légal",
         "privacy": {

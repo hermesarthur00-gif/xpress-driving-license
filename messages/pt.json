@@ -377,6 +377,11 @@
             "button": "Iniciar a minha candidatura"
         }
     },
+    "notFound": {
+        "title": "Página não encontrada",
+        "subtitle": "A página que está à procura não existe ou foi movida.",
+        "button": "Voltar à página inicial"
+    },
     "legal": {
         "section": "Legal",
         "privacy": {
