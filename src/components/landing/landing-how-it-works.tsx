@@ -1,12 +1,17 @@
 import { useTranslations } from "next-intl";
 import { Card, CardContent } from "@/components/ui/card";
-import { ClipboardList, ScanSearch, Settings2, PackageCheck } from "lucide-react";
+import {
+    ClipboardList,
+    ScanSearch,
+    Settings2,
+    PackageCheck,
+} from "lucide-react";
 
 const stepIcons = [ClipboardList, ScanSearch, Settings2, PackageCheck];
 
 export default function LandingHowItWorks() {
     const t = useTranslations("landing.howItWorks");
-    const steps = [1, 2, 3, 4] as const;
+    const steps = [1, 2, 3] as const;
 
     return (
         <section
@@ -26,7 +31,7 @@ export default function LandingHowItWorks() {
                     </p>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 relative">
                     {/* Connector line (desktop) */}
                     <div className="hidden lg:block absolute top-8 left-[12.5%] right-[12.5%] h-px bg-linear-to-r from-transparent via-xdl-cyan/15 to-transparent" />
 
