@@ -30,19 +30,13 @@ function LicenseImageCard() {
 
     const code = LOCALE_TO_COUNTRY[locale] ?? "uk";
 
-    const handleClick = () => {
-        if (typeof window !== "undefined" && window.matchMedia("(hover: none)").matches) {
-            setFlipped((prev) => !prev);
-        }
-    };
-
     return (
         <div
             className="xdl-flip-card w-full max-w-sm mx-auto cursor-pointer"
             style={{ height: "220px" }}
-            onMouseEnter={() => setFlipped(true)}
-            onMouseLeave={() => setFlipped(false)}
-            onClick={handleClick}
+            onPointerEnter={(e) => { if (e.pointerType === "mouse") setFlipped(true); }}
+            onPointerLeave={(e) => { if (e.pointerType === "mouse") setFlipped(false); }}
+            onClick={() => { if (!window.matchMedia("(hover: hover)").matches) setFlipped((prev) => !prev); }}
         >
             <div
                 className="xdl-flip-inner"
