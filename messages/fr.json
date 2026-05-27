@@ -298,7 +298,8 @@
             "required": "Ce champ est obligatoire",
             "invalidEmail": "Veuillez saisir une adresse e-mail valide",
             "invalidPhone": "Veuillez saisir un numéro de téléphone valide",
-            "minLength": "Minimum {min} caractères requis"
+            "minLength": "Minimum {min} caractères requis",
+            "uploadRequired": "Veuillez télécharger ce document"
         },
         "submit": "Soumettre ma Demande",
         "submitting": "Envoi en cours...",

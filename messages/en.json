@@ -298,7 +298,8 @@
             "required": "This field is required",
             "invalidEmail": "Please enter a valid email address",
             "invalidPhone": "Please enter a valid phone number",
-            "minLength": "Minimum {min} characters required"
+            "minLength": "Minimum {min} characters required",
+            "uploadRequired": "Please upload this document"
         },
         "submit": "Submit Application",
         "submitting": "Submitting...",

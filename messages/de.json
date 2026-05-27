@@ -298,7 +298,8 @@
             "required": "Dieses Feld ist erforderlich",
             "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
             "invalidPhone": "Bitte geben Sie eine gültige Telefonnummer ein",
-            "minLength": "Mindestens {min} Zeichen erforderlich"
+            "minLength": "Mindestens {min} Zeichen erforderlich",
+            "uploadRequired": "Bitte laden Sie dieses Dokument hoch"
         },
         "submit": "Antrag Einreichen",
         "submitting": "Wird eingereicht...",

@@ -298,7 +298,8 @@
             "required": "Dit veld is verplicht",
             "invalidEmail": "Voer een geldig e-mailadres in",
             "invalidPhone": "Voer een geldig telefoonnummer in",
-            "minLength": "Minimaal {min} tekens vereist"
+            "minLength": "Minimaal {min} tekens vereist",
+            "uploadRequired": "Upload dit document"
         },
         "submit": "Mijn Aanvraag Indienen",
         "submitting": "Wordt ingediend...",

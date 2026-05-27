@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef } from "react";
+import { useState, useRef, useMemo } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { useAuth } from "@clerk/nextjs";
 import { useForm } from "react-hook-form";
@@ -18,26 +18,24 @@ import { cn } from "@/lib/utils";
 
 const CATEGORIES = ["A","A1","A2","B","B1","BE","C","C1","CE","D","D1","DE"] as const;
 
-const schema = z.object({
-    firstName:              z.string().min(1),
-    lastName:               z.string().min(1),
-    dateOfBirth:            z.string().regex(/^\d{2}\/\d{2}\/\d{4}$/),
-    nationality:            z.string().min(1),
-    email:                  z.string().email(),
-    phone:                  z.string().min(5),
-    address:                z.string().min(1),
-    city:                   z.string().min(1),
-    postalCode:             z.string().min(1),
-    country:                z.string().min(1),
-    category:               z.enum(CATEGORIES),
-    hasPreviousLicense:     z.boolean(),
-    previousLicenseCountry: z.string().optional(),
-    proofOfIdentityUrl:     z.string().url(),
-    proofOfAddressUrl:      z.string().url(),
-    photoUrl:               z.string().url(),
-});
-
-type FormData = z.infer<typeof schema>;
+type FormData = {
+    firstName:              string;
+    lastName:               string;
+    dateOfBirth:            string;
+    nationality:            string;
+    email:                  string;
+    phone:                  string;
+    address:                string;
+    city:                   string;
+    postalCode:             string;
+    country:                string;
+    category:               typeof CATEGORIES[number];
+    hasPreviousLicense:     boolean;
+    previousLicenseCountry?: string;
+    proofOfIdentityUrl:     string;
+    proofOfAddressUrl:      string;
+    photoUrl:               string;
+};
 
 const STEPS = [
     { id: 1, icon: User,     labelKey: "sections.personal" },
@@ -120,13 +118,37 @@ export default function ApplyPage() {
     const locale = useLocale();
     const { userId } = useAuth();
 
+    const schema = useMemo(() => z.object({
+        firstName:              z.string().min(1, t("validation.required")),
+        lastName:               z.string().min(1, t("validation.required")),
+        dateOfBirth:            z.string().regex(/^\d{2}\/\d{2}\/\d{4}$/, t("validation.required")),
+        nationality:            z.string().min(1, t("validation.required")),
+        email:                  z.email({ error: t("validation.invalidEmail") }),
+        phone:                  z.string().min(5, t("validation.invalidPhone")),
+        address:                z.string().min(1, t("validation.required")),
+        city:                   z.string().min(1, t("validation.required")),
+        postalCode:             z.string().min(1, t("validation.required")),
+        country:                z.string().min(1, t("validation.required")),
+        category:               z.enum(CATEGORIES, { error: t("validation.required") }),
+        hasPreviousLicense:     z.boolean(),
+        previousLicenseCountry: z.string().optional(),
+        proofOfIdentityUrl:     z.string().min(1, t("validation.uploadRequired")),
+        proofOfAddressUrl:      z.string().min(1, t("validation.uploadRequired")),
+        photoUrl:               z.string().min(1, t("validation.uploadRequired")),
+    }), [t]);
+
     const [step, setStep]         = useState(1);
     const [submitting, setSubmitting] = useState(false);
     const [done, setDone]         = useState(false);
 
     const { register, handleSubmit, setValue, watch, formState: { errors } } = useForm<FormData>({
         resolver: zodResolver(schema),
-        defaultValues: { hasPreviousLicense: false },
+        defaultValues: {
+            hasPreviousLicense:  false,
+            proofOfIdentityUrl:  "",
+            proofOfAddressUrl:   "",
+            photoUrl:            "",
+        },
     });
 
     const hasPrevious = watch("hasPreviousLicense");
@@ -143,7 +165,12 @@ export default function ApplyPage() {
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ ...data, locale }),
             });
-            if (!res.ok) { const e = await res.json(); throw new Error(e.error); }
+            if (!res.ok) {
+                const e = await res.json();
+                const fieldErrors = e.details?.fieldErrors as Record<string, string[]> | undefined;
+                const firstFieldError = fieldErrors && Object.values(fieldErrors)[0]?.[0];
+                throw new Error(firstFieldError ?? e.error ?? "Submission failed");
+            }
             setDone(true);
         } catch (err: any) {
             toast.error(err.message ?? "Submission failed. Please try again.");

@@ -298,7 +298,8 @@
             "required": "Este campo é obrigatório",
             "invalidEmail": "Por favor introduza um endereço de e-mail válido",
             "invalidPhone": "Por favor introduza um número de telefone válido",
-            "minLength": "Mínimo de {min} caracteres necessários"
+            "minLength": "Mínimo de {min} caracteres necessários",
+            "uploadRequired": "Por favor carregue este documento"
         },
         "submit": "Submeter a Minha Candidatura",
         "submitting": "A submeter...",

@@ -298,7 +298,8 @@
             "required": "To pole jest wymagane",
             "invalidEmail": "Proszę wpisać prawidłowy adres e-mail",
             "invalidPhone": "Proszę wpisać prawidłowy numer telefonu",
-            "minLength": "Wymagane minimum {min} znaków"
+            "minLength": "Wymagane minimum {min} znaków",
+            "uploadRequired": "Prześlij ten dokument"
         },
         "submit": "Złóż Mój Wniosek",
         "submitting": "Wysyłanie...",
