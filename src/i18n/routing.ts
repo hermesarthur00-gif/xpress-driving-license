@@ -1,7 +1,7 @@
 import { defineRouting } from "next-intl/routing";
 
 export const routing = defineRouting({
-    locales: ["en", "fr", "it", "pt", "de", "es", "nl", "pl"],
+    locales: ["en", "fr", "it", "pt", "de", "es", "nl", "pl", "be", "ch"],
     defaultLocale: "en",
     localePrefix: "always",
 });
@@ -9,13 +9,13 @@ export const routing = defineRouting({
 export type Locale = (typeof routing.locales)[number];
 
 // Market → locale mapping reference:
-// UK        → en (default)
-// France    → fr
-// Belgium   → fr (Wallonia) + nl (Flanders)
-// Switzerland → de (DE-CH) + fr (FR-CH) + it (IT-CH)
-// Italy     → it
-// Portugal  → pt
-// Germany   → de
-// Spain     → es
+// UK          → en (default)
+// France      → fr
+// Belgium     → be (nl, FOD)
+// Switzerland → ch (de, ASTRA)
+// Italy       → it
+// Portugal    → pt
+// Germany     → de
+// Spain       → es
 // Netherlands → nl
-// Poland    → pl
+// Poland      → pl

@@ -1,0 +1,627 @@
+{
+    "metadata": {
+        "title": "Express Driving Licence — Offizieller Führerschein in der Schweiz",
+        "description": "Erhalten Sie Ihren ASTRA-zertifizierten Führerschein. Beantragen Sie online, wir erledigen den Rest. In der Schweiz und ganz Europa verfügbar."
+    },
+    "common": {
+        "getStarted": "Loslegen",
+        "signIn": "Anmelden",
+        "signUp": "Registrieren",
+        "signOut": "Abmelden",
+        "loading": "Wird geladen...",
+        "back": "Zurück",
+        "next": "Weiter",
+        "submit": "Absenden",
+        "cancel": "Abbrechen",
+        "save": "Speichern",
+        "close": "Schließen",
+        "confirm": "Bestätigen",
+        "or": "oder",
+        "yes": "Ja",
+        "no": "Nein",
+        "copy": "Kopieren",
+        "copied": "Kopiert!",
+        "learnMore": "Mehr erfahren",
+        "viewAll": "Alle anzeigen",
+        "required": "Pflichtfeld"
+    },
+    "nav": {
+        "home": "Startseite",
+        "howItWorks": "So funktioniert's",
+        "features": "Vorteile",
+        "testimonials": "Kundenstimmen",
+        "faq": "FAQ",
+        "apply": "Jetzt Beantragen",
+        "dashboard": "Mein Bereich",
+        "signIn": "Anmelden",
+        "signUp": "Loslegen",
+        "about": "Über uns"
+    },
+    "landing": {
+        "hero": {
+            "badge": "ASTRA-Zertifiziert & In der Schweiz anerkannt",
+            "title": "Ihr Führerschein,",
+            "titleHighlight": "legal & authentisch",
+            "subtitle": "Die ausgestellten Führerscheine werden offiziell vom Bundesamt für Strassen (ASTRA) anerkannt und in der nationalen schweizerischen Datenbank registriert.",
+            "ctaPrimary": "Jetzt Beantragen",
+            "ctaSecondary": "So funktioniert's",
+            "statClients": "Zufriedene Kunden",
+            "statAvailable": "Verfügbar",
+            "statVerified": "Verifiziert",
+            "cardFront": "FÜHRERAUSWEIS",
+            "cardCountry": "Schweizerische Eidgenossenschaft",
+            "cardHolder": "Ihr Name Hier",
+            "cardDob": "Geburtsdatum",
+            "cardIssued": "Ausgestellt am",
+            "cardExpiry": "Ablaufdatum",
+            "cardCategories": "Kategorien"
+        },
+        "howItWorks": {
+            "preTitle": "Ablauf",
+            "title": "So Funktioniert's",
+            "subtitle": "Vier einfache Schritte zu Ihrem verifizierten Führerschein",
+            "steps": {
+                "1": {
+                    "title": "Online Beantragen",
+                    "desc": "Füllen Sie unser sicheres digitales Formular in weniger als 5 Minuten aus. Kein Papierkram, kein Behördengang."
+                },
+                "2": {
+                    "title": "Dokumentenprüfung",
+                    "desc": "Unsere Experten prüfen Ihre Dokumente sorgfältig und bestätigen Ihre Eignung."
+                },
+                "3": {
+                    "title": "ASTRA-Bearbeitung",
+                    "desc": "Wir reichen Ihren Antrag direkt beim Bundesamt für Strassen (ASTRA) ein und kümmern uns um die gesamte offizielle Korrespondenz."
+                },
+                "4": {
+                    "title": "Führerschein Erhalten",
+                    "desc": "Ihr verifizierter Führerschein wird an Ihre Adresse in der Schweiz oder in Europa geliefert."
+                }
+            }
+        },
+        "features": {
+            "preTitle": "Warum wir",
+            "title": "Warum Express Driving Licence Wählen?",
+            "subtitle": "Alles, was Sie für eine reibungslose Führerscheinbeantragung benötigen",
+            "items": {
+                "fast": {
+                    "title": "Schnelle Bearbeitung",
+                    "desc": "Anträge schnell bearbeitet. Keine monatelangen Wartezeiten mehr."
+                },
+                "verified": {
+                    "title": "ASTRA-Zertifiziert",
+                    "desc": "Jeder Führerschein wird offiziell durch das Bundesamt für Strassen (ASTRA) zertifiziert. 100% authentisch und rechtsgültig."
+                },
+                "secure": {
+                    "title": "Banksicherheit",
+                    "desc": "Ihre persönlichen Daten werden mit AES-256-Verschlüsselung und strikter DSG-Konformität geschützt."
+                },
+                "support": {
+                    "title": "7/7 Kundensupport",
+                    "desc": "Unser mehrsprachiges Support-Team steht Ihnen rund um die Uhr zur Verfügung."
+                },
+                "digital": {
+                    "title": "Vollständig Digital",
+                    "desc": "Laden Sie Ihre Dokumente digital hoch. Kein physischer Behördenbesuch erforderlich."
+                },
+                "global": {
+                    "title": "Schweizweite und Europäische Abdeckung",
+                    "desc": "Wir liefern in der Schweiz und in 28 europäischen Ländern. Egal wo Sie sind, wir bringen Ihnen Ihren Führerschein."
+                }
+            }
+        },
+        "stats": {
+            "licenses": "50.000+",
+            "licensesLabel": "Ausgestellte Führerscheine",
+            "success": "98%",
+            "successLabel": "Erfolgsquote",
+            "rating": "4,9/5",
+            "ratingLabel": "Kundenbewertung",
+            "countries": "28",
+            "countriesLabel": "Abgedeckte Länder"
+        },
+        "testimonials": {
+            "preTitle": "Bewertungen",
+            "title": "Was Unsere Kunden Sagen",
+            "subtitle": "Tausende zufriedene Fahrer in der Schweiz und ganz Europa",
+            "items": {
+                "1": {
+                    "name": "Klaus Weber",
+                    "location": "Zürich, Schweiz",
+                    "text": "Ich war anfangs skeptisch, aber der Prozess verlief unglaublich reibungslos. Ich habe meinen Führerschein schnell erhalten. Absolut toller Service!",
+                    "rating": 5
+                },
+                "2": {
+                    "name": "Sophie Dubois",
+                    "location": "Brüssel, Belgien",
+                    "text": "Als belgische Einwohnerin brauchte ich dringend einen Führerschein. Express Driving Licence hat alles professionell abgewickelt. Sehr empfehlenswert!",
+                    "rating": 5
+                },
+                "3": {
+                    "name": "Marco Esposito",
+                    "location": "Mailand, Italien",
+                    "text": "Schnell, zuverlässig und transparent. Das Team hat mich bei jedem Schritt auf dem Laufenden gehalten. Mein Führerschein kam in einwandfreiem Zustand an. 5 Sterne!",
+                    "rating": 5
+                }
+            }
+        },
+        "faq": {
+            "preTitle": "FAQ",
+            "title": "Häufig Gestellte Fragen",
+            "subtitle": "Alles, was Sie über unseren Service wissen müssen",
+            "items": {
+                "1": {
+                    "q": "Ist der Führerschein rechtsgültig?",
+                    "a": "Ja. Jeder über unseren Service ausgestellte Führerschein wird offiziell durch das Bundesamt für Strassen (ASTRA) bearbeitet und zertifiziert, was ihn 100% rechtsgültig und in der Schweiz anerkannt macht."
+                },
+                "2": {
+                    "q": "Wie lange dauert der Prozess?",
+                    "a": "Die Bearbeitungszeit hängt von Ihrem Antrag ab. Wir bearbeiten jeden Fall so schnell wie möglich und halten Sie über jeden Schritt auf dem Laufenden."
+                },
+                "3": {
+                    "q": "Welche Dokumente muss ich vorlegen?",
+                    "a": "Sie benötigen drei Dokumente: ein Passfoto 4×4 (weißer Hintergrund), ein Foto Ihres Ausweisdokuments (Personalausweis oder Reisepass) und ein Foto Ihrer handschriftlichen Unterschrift."
+                },
+                "4": {
+                    "q": "Kann ich einen Antrag stellen, wenn ich außerhalb der Schweiz lebe?",
+                    "a": "Absolut. Unser Service ist für Einwohner der Schweiz und der europäischen Länder konzipiert, die wir abdecken. Wir bearbeiten Ihren Antrag und liefern direkt an Ihre Adresse."
+                },
+                "5": {
+                    "q": "Was passiert, wenn mein Antrag abgelehnt wird?",
+                    "a": "Im seltenen Fall einer Ablehnung kontaktieren wir Sie umgehend, erklären den Grund und arbeiten mit Ihnen zusammen, um Probleme zu lösen, oder erstatten den vollen Betrag zurück, wenn wir nicht fortfahren können."
+                },
+                "6": {
+                    "q": "Wie bezahle ich den Service?",
+                    "a": "Wir akzeptieren sichere Kartenzahlungen (Visa, Mastercard, Amex) mit 3D-Secure-Verifizierung sowie Banküberweisungen. Die Zahlung ist erst erforderlich, nachdem Ihr Antrag geprüft und genehmigt wurde."
+                }
+            }
+        },
+        "cta": {
+            "title": "Bereit, Ihren Führerschein zu Erhalten?",
+            "subtitle": "Schließen Sie sich über 50.000 Fahrern an, die Express Driving Licence vertrauen. Beantragen Sie heute Ihren Führerschein.",
+            "button": "Meinen Antrag Starten"
+        },
+        "footer": {
+            "tagline": "Schnelle, sichere und ASTRA-zertifizierte Führerscheine in der Schweiz und ganz Europa.",
+            "contact": "Kontakt",
+            "contactEmail": "contact@xpressdrivinglicense.com",
+            "links": "Schnelllinks",
+            "legal": "Rechtliches",
+            "privacy": "Datenschutzerklärung",
+            "terms": "Nutzungsbedingungen",
+            "rights": "© {year} Express Driving Licence. Alle Rechte vorbehalten.",
+            "about": "Über uns"
+        }
+    },
+    "auth": {
+        "signInTitle": "Willkommen Zurück",
+        "signInSubtitle": "Melden Sie sich bei Ihrem Express Driving Licence Konto an",
+        "signUpTitle": "Konto Erstellen",
+        "signUpSubtitle": "Starten Sie noch heute Ihren Führerscheinantrag",
+        "email": "E-Mail-Adresse",
+        "password": "Passwort",
+        "firstName": "Vorname",
+        "lastName": "Nachname",
+        "signInButton": "Anmelden",
+        "signUpButton": "Konto erstellen",
+        "noAccount": "Noch kein Konto?",
+        "alreadyHaveAccount": "Bereits ein Konto?",
+        "signUpLink": "Jetzt registrieren",
+        "signInLink": "Anmelden",
+        "verifyTitle": "E-Mail prüfen",
+        "verifySubtitle": "Wir haben einen 6-stelligen Code an {email} gesendet",
+        "verifyButton": "E-Mail bestätigen",
+        "verifyCode": "Bestätigungscode",
+        "resend": "Code erneut senden",
+        "backToSignIn": "Zurück zur Anmeldung"
+    },
+    "dashboard": {
+        "title": "Mein Bereich",
+        "welcome": "Willkommen zurück, {name}",
+        "myRequests": "Meine Anträge",
+        "newRequest": "Neuer Antrag",
+        "noRequests": "Sie haben noch keine Anträge.",
+        "noRequestsCta": "Meinen ersten Antrag starten",
+        "requestId": "Antrag Nr. {id}",
+        "submittedOn": "Eingereicht am {date}",
+        "status": {
+            "pending": "In Prüfung",
+            "approved": "Genehmigt — Zahlung Erforderlich",
+            "rejected": "Antrag Abgelehnt",
+            "paid": "Zahlung Bestätigt"
+        },
+        "statusDesc": {
+            "pending": "Ihr Antrag wird von unserem Team geprüft. Wir werden Sie so schnell wie möglich benachrichtigen.",
+            "approved": "Ihr Antrag wurde genehmigt. Bitte fahren Sie mit der Zahlung fort, um fortzufahren.",
+            "rejected": "Leider wurde Ihr Antrag nicht genehmigt.",
+            "paid": "Ihre Zahlung wurde bestätigt. Ihr Führerschein wird bearbeitet."
+        },
+        "pay": "Zur Zahlung",
+        "viewDetails": "Details Anzeigen"
+    },
+    "apply": {
+        "title": "Führerschein Beantragen",
+        "subtitle": "Füllen Sie das Formular aus. Unser Team wird Ihren Antrag so bald wie möglich prüfen.",
+        "sections": {
+            "personal": "Persönliche Angaben",
+            "contact": "Kontaktdaten",
+            "licence": "Führerscheininformationen",
+            "additional": "Zusätzliche Informationen",
+            "documents": "Dokumente"
+        },
+        "fields": {
+            "gender": "Geschlecht",
+            "genderMale": "Männlich",
+            "genderFemale": "Weiblich",
+            "firstName": "Vorname",
+            "lastName": "Nachname",
+            "email": "E-Mail-Adresse",
+            "originCountry": "Herkunftsland",
+            "currentCountry": "Aktuelles Wohnsitzland",
+            "city": "Stadt",
+            "canDrive": "Besitzen Sie derzeit einen Führerschein?",
+            "canDriveYes": "Ja, ich besitze einen Führerschein",
+            "canDriveNo": "Nein, ich besitze keinen Führerschein",
+            "licenceCategory": "Gewünschte Führerscheinkategorie",
+            "licenceCategoryPlaceholder": "z.B. B (PKW), A (Motorrad), C (LKW)...",
+            "phone": "Telefonnummer",
+            "phonePlaceholder": "+41 7 00 000 00 00",
+            "hasWhatsapp": "Ist diese Nummer auf WhatsApp?",
+            "allowWhatsapp": "Dürfen wir Sie per WhatsApp kontaktieren?",
+            "comments": "Zusätzliche Kommentare",
+            "commentsPlaceholder": "Weitere relevante Informationen zu Ihrem Antrag...",
+            "dateOfBirth": "Geburtsdatum",
+            "dateOfBirthPlaceholder": "TT/MM/JJJJ",
+            "nationality": "Nationalität",
+            "address": "Adresse",
+            "postalCode": "Postleitzahl",
+            "previousLicensePlaceholder": "z.B. Schweiz, Deutschland...",
+            "documentsIntro": "Laden Sie bitte die folgenden 3 Dokumente hoch. Akzeptierte Formate: JPG, PNG, PDF (max. 5 MB je Datei).",
+            "proofOfIdentity": "Foto Ihres Ausweisdokuments",
+            "proofOfIdentityHint": "Vorderseite Personalausweis oder Reisepass",
+            "proofOfAddress": "Foto Ihrer Unterschrift",
+            "proofOfAddressHint": "handschriftliche Unterschrift auf weißem Papier",
+            "photo": "Passfoto 4×4",
+            "photoHint": "weißer Hintergrund, aktuelles Foto",
+            "uploadClick": "Zum Hochladen klicken",
+            "uploaded": "Hochgeladen",
+            "uploadHint": "JPG · PNG · PDF · max 5 MB"
+        },
+        "categories": {
+            "A": "A — Motorrad",
+            "A1": "A1 — Leichtkraftrad",
+            "A2": "A2 — Mittelkraftrad",
+            "B": "B — PKW",
+            "B1": "B1 — Leichtes Vierrad",
+            "BE": "BE — PKW mit Anhänger",
+            "C": "C — LKW / Sattelzug",
+            "C1": "C1 — Mittlerer LKW",
+            "CE": "CE — LKW mit Anhänger",
+            "D": "D — Bus / Reisebus",
+            "D1": "D1 — Kleinbus",
+            "DE": "DE — Bus mit Anhänger"
+        },
+        "validation": {
+            "required": "Dieses Feld ist erforderlich",
+            "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+            "invalidPhone": "Bitte geben Sie eine gültige Telefonnummer ein",
+            "minLength": "Mindestens {min} Zeichen erforderlich",
+            "uploadRequired": "Bitte laden Sie dieses Dokument hoch"
+        },
+        "submit": "Antrag Einreichen",
+        "submitting": "Wird eingereicht...",
+        "success": {
+            "title": "Antrag Eingereicht!",
+            "message": "Vielen Dank. Ihr Antrag ist eingegangen und wird gerade bearbeitet. Unser Team wird sich bald bei Ihnen melden."
+        },
+        "nav": {
+            "back": "Zurück",
+            "next": "Weiter",
+            "backToDashboard": "Zurück zum Dashboard"
+        }
+    },
+    "about": {
+        "meta": { "title": "Über uns — Express Driving Licence" },
+        "hero": {
+            "badge": "Über uns",
+            "title": "Express Driving",
+            "titleHighlight": "Licence",
+            "subtitle": "Eine Plattform spezialisiert auf administrative Begleitung und Unterstützung bei Führerscheinverfahren in der Schweiz und ganz Europa."
+        },
+        "s1": {
+            "label": "01 — Wer wir sind",
+            "title": "Eine Moderne Europäische Plattform",
+            "body": "Xpress Driving License ist eine europäische Plattform, die auf administrative Unterstützung und Begleitung bei Mobilitäts- und Führerscheinverfahren in Europa spezialisiert ist. Unser Ziel ist es, unseren Nutzern eine moderne, strukturierte und zugängliche Lösung anzubieten, die oft langwierige, komplexe und stressige Verfahren vereinfachen kann. Dank eines erfahrenen Teams und eines serviceorientierten Ansatzes bieten wir persönliche Begleitung, sichere Nachverfolgung und maßgeschneiderte Unterstützung für jede Situation. Heute betreut unsere Plattform Nutzer aus mehreren europäischen Ländern, mit absolutem Vorrang für Vertraulichkeit, Reaktionsfähigkeit und die Qualität des angebotenen Dienstes."
+        },
+        "s2": {
+            "label": "02 — Unsere Mission",
+            "title": "Verfahren Vereinfachen",
+            "body": "Unsere Mission ist es, die administrativen Verfahren im Zusammenhang mit dem Führerschein für Nutzer in der Schweiz und ganz Europa einfacher, zugänglicher und besser begleitet zu machen. Wir möchten eine moderne und effiziente Erfahrung durch eine intuitive Plattform, reaktionsschnellen Support und persönliche Begleitung bei jedem Schritt des Prozesses bieten. Wir glauben, dass eine klare, strukturierte und menschliche Begleitung administrativen Stress reduziert und die Nutzererfahrung erheblich verbessert. Unsere Priorität ist es, einen zuverlässigen, diskreten und organisierten Service anzubieten, der die realen Bedürfnisse unserer Kunden in einem sicheren digitalen Umfeld erfüllt."
+        },
+        "s3": {
+            "label": "03 — Was wir tun",
+            "title": "Unsere Dienstleistungen",
+            "body": "Xpress Driving License unterstützt Nutzer bei verschiedenen administrativen Verfahren und Dienstleistungen im Zusammenhang mit Führerscheinen und europäischer Mobilität. Wir stellen auch ein modernes Kundenportal zur Verfügung, das es Nutzern ermöglicht, den Fortschritt ihrer Verfahren zu verfolgen, Benachrichtigungen zu erhalten und einfach auf ihre Informationen zuzugreifen.",
+            "items": {
+                "1": "Persönliche Begleitung",
+                "2": "Sichere Nachverfolgung der Akten",
+                "3": "Dokumentenunterstützung",
+                "4": "Länderspezifische administrative Informationen",
+                "5": "Mehrsprachiger Kundensupport"
+            }
+        },
+        "s4": {
+            "label": "04 — Unsere Vision",
+            "title": "Eine Europäische Referenz",
+            "body": "Unsere Vision ist es, eine europäische Referenz in der digitalen Unterstützung für administrative Mobilitäts- und Führerscheinverfahren zu werden. Wir möchten eine moderne, innovative und zugängliche Plattform aufbauen, die Nutzer effektiv mit zuverlässigen und strukturierten Begleitlösungen verbinden kann. In einer zunehmend digitalen Welt glauben wir, dass es wesentlich ist, schnelle, transparente und einfach zu nutzende Dienste anzubieten, während ein hohes Maß an Vertraulichkeit und menschlicher Unterstützung aufrechterhalten wird."
+        },
+        "s5": {
+            "label": "05 — Unsere Werte",
+            "title": "Was Uns Antreibt",
+            "body": "Bei Xpress Driving License basieren unsere Werte auf Vertrauen, Vertraulichkeit, Transparenz und Servicequalität.",
+            "items": {
+                "1": { "title": "Vertrauen", "desc": "Unsere Beziehung zu Kunden basiert auf Ehrlichkeit und Zuverlässigkeit bei jedem Schritt." },
+                "2": { "title": "Vertraulichkeit", "desc": "Ihre persönlichen Daten und Dokumente werden mit den höchsten Sicherheitsstandards geschützt." },
+                "3": { "title": "Transparenz", "desc": "Wir kommunizieren klar über unsere Prozesse, Zeitpläne und Gebühren — keine Überraschungen." },
+                "4": { "title": "Servicequalität", "desc": "Wir verbessern uns kontinuierlich, um eine professionelle, reibungslose und effiziente Erfahrung zu bieten." }
+            }
+        },
+        "s6": {
+            "label": "06 — Unsere Erfahrung",
+            "title": "Bewährte Erfolgsbilanz",
+            "body": "Dankzij onze ervaring in administratieve begeleiding en digitale diensten met betrekking tot Europese mobiliteit hebben we een modern platform ontwikkeld dat is ontworpen om effectief te voldoen aan de behoeften van onze gebruikers. Dank unserer Erfahrung in der administrativen Begleitung und den digitalen Dienstleistungen im Zusammenhang mit europäischer Mobilität haben wir eine moderne Plattform entwickelt, die darauf ausgelegt ist, die Bedürfnisse unserer Nutzer effektiv zu erfüllen. Unser Team arbeitet täglich mit einem auf Effizienz, Vertraulichkeit und Nutzerzufriedenheit ausgerichteten Ansatz."
+        },
+        "stats": {
+            "licences": "Bearbeitete Führerscheine",
+            "countries": "Abgedeckte Länder",
+            "success": "Erfolgsquote"
+        },
+        "cta": {
+            "title": "Bereit loszulegen?",
+            "subtitle": "Schließen Sie sich über 50.000 Europäern an, die ihren Führerschein mit uns erhalten haben.",
+            "button": "Meinen Antrag starten"
+        }
+    },
+    "notFound": {
+        "title": "Seite nicht gefunden",
+        "subtitle": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+        "button": "Zurück zur Startseite"
+    },
+    "legal": {
+        "section": "Rechtliches",
+        "privacy": {
+            "meta": "Datenschutzerklärung — Express Driving Licence",
+            "title": "Datenschutzerklärung",
+            "lastUpdated": "Zuletzt aktualisiert: Mai 2026",
+            "s1": {
+                "title": "1. Wer Wir Sind",
+                "p1": "Express Driving Licence (\"wir\", \"unser\", \"uns\") betreibt die Website xpressdrivinglicense.com und bietet Dienstleistungen für Führerscheinanträge in der Schweiz und ganz Europa an. Wir sind der Verantwortliche für alle personenbezogenen Daten, die über unsere Plattform gesammelt werden.",
+                "p2": "Für datenschutzbezogene Anfragen kontaktieren Sie uns unter:"
+            },
+            "s2": {
+                "title": "2. Erhobene Daten",
+                "intro": "Wir erheben folgende Kategorien personenbezogener Daten, wenn Sie unsere Dienste nutzen:",
+                "items": {
+                    "1": { "label": "Identitätsdaten", "value": "Vorname, Nachname, Geburtsdatum, Nationalität" },
+                    "2": { "label": "Kontaktdaten", "value": "E-Mail-Adresse, Telefonnummer, Postanschrift" },
+                    "3": { "label": "Identitätsdokumente", "value": "Fotos Ihres Personalausweises oder Reisepasses, Passfoto, Unterschriftsfoto" },
+                    "4": { "label": "Führerscheindaten", "value": "Gewünschte Führerscheinkategorie, Informationen zum vorhandenen Führerschein" },
+                    "5": { "label": "Zahlungsdaten", "value": "Kartendaten (sicher verarbeitet), Überweisungsinformationen" },
+                    "6": { "label": "Technische Daten", "value": "IP-Adresse, Browsertyp, Geräteinformationen, Cookies" },
+                    "7": { "label": "Nutzungsdaten", "value": "Besuchte Seiten, Antragsfortschritt, Zeitstempel" }
+                }
+            },
+            "s3": {
+                "title": "3. Verwendung Ihrer Daten",
+                "intro": "Wir verarbeiten Ihre personenbezogenen Daten für folgende Zwecke und auf folgenden Rechtsgrundlagen:",
+                "items": {
+                    "1": { "purpose": "Erbringung unserer Dienstleistung", "basis": "Vertragserfüllung", "detail": "Bearbeitung Ihres Führerscheinantrags, Überprüfung Ihrer Dokumente und Kommunikation mit dem ASTRA in Ihrem Namen." },
+                    "2": { "purpose": "Zahlungsverarbeitung", "basis": "Vertragserfüllung", "detail": "Sichere Abwicklung Ihrer Zahlung nach Genehmigung Ihres Antrags." },
+                    "3": { "purpose": "Kommunikation mit Ihnen", "basis": "Berechtigtes Interesse / Vertrag", "detail": "Senden von Statusupdates, Benachrichtigungen und Beantwortung Ihrer Anfragen." },
+                    "4": { "purpose": "Rechtliche Compliance", "basis": "Rechtliche Verpflichtung", "detail": "Einhaltung geltender Gesetze, Vorschriften und Beantwortung rechtmäßiger Behördenanfragen." },
+                    "5": { "purpose": "Verbesserung unserer Plattform", "basis": "Berechtigtes Interesse", "detail": "Analyse von Nutzungsmustern zur Verbesserung der Benutzererfahrung und Servicequalität." }
+                }
+            },
+            "s4": {
+                "title": "4. Weitergabe Ihrer Daten",
+                "intro": "Wir verkaufen Ihre personenbezogenen Daten nicht. Wir können sie mit folgenden Dritten ausschließlich zur Erbringung unserer Dienste teilen:",
+                "items": {
+                    "1": "Nationale Führerscheinbehörde (ASTRA — Bundesamt für Strassen) — für die offizielle Führerscheinbearbeitung",
+                    "2": "Zahlungsanbieter — für sichere Karten- und Überweisungsverarbeitung",
+                    "3": "Dokumentenspeicheranbieter — Vercel Blob, für verschlüsseltes Dokumentenhosting",
+                    "4": "E-Mail-Anbieter — für den Versand transaktionaler Benachrichtigungen",
+                    "5": "Authentifizierungsanbieter — Clerk, für sichere Kontoverwaltung"
+                },
+                "note": "Alle Dritten sind vertraglich verpflichtet, Ihre Daten gemäß dem schweizerischen DSG zu schützen."
+            },
+            "s5": {
+                "title": "5. Datenspeicherung",
+                "intro": "Wir speichern Ihre personenbezogenen Daten so lange wie nötig, um unsere Dienste zu erbringen und unseren gesetzlichen Verpflichtungen nachzukommen:",
+                "items": {
+                    "1": { "type": "Antragsdaten", "period": "5 Jahre ab dem Datum Ihres Antrags" },
+                    "2": { "type": "Identitätsdokumente", "period": "Gelöscht innerhalb von 30 Tagen nach Antragsabschluss" },
+                    "3": { "type": "Zahlungsdaten", "period": "Gemäß Finanzvorschriften (in der Regel 10 Jahre)" },
+                    "4": { "type": "Kontodaten", "period": "Bis zu Ihrer Anfrage zur Kontolöschung" },
+                    "5": { "type": "Technische Protokolle", "period": "12 Monate" }
+                }
+            },
+            "s6": {
+                "title": "6. Ihre Rechte (DSG)",
+                "intro": "Gemäß dem Bundesgesetz über den Datenschutz (DSG) haben Sie folgende Rechte bezüglich Ihrer personenbezogenen Daten:",
+                "items": {
+                    "1": { "right": "Auskunftsrecht", "desc": "Fordern Sie eine Kopie der Daten an, die wir über Sie haben." },
+                    "2": { "right": "Recht auf Berichtigung", "desc": "Fordern Sie die Korrektur ungenauer oder unvollständiger Daten an." },
+                    "3": { "right": "Recht auf Löschung", "desc": "Fordern Sie die Löschung Ihrer Daten an (vorbehaltlich rechtlicher Verpflichtungen)." },
+                    "4": { "right": "Recht auf Datenübertragbarkeit", "desc": "Erhalten Sie Ihre Daten in einem strukturierten, maschinenlesbaren Format." },
+                    "5": { "right": "Recht auf Einschränkung", "desc": "Fordern Sie an, dass wir die Verwendung Ihrer Daten in bestimmten Umständen einschränken." },
+                    "6": { "right": "Widerspruchsrecht", "desc": "Widersprechen Sie der Verarbeitung auf Grundlage berechtigter Interessen." }
+                },
+                "contact": "Um diese Rechte auszuüben, kontaktieren Sie uns unter contact@xpressdrivinglicense.com. Wir antworten innerhalb von 30 Tagen. Sie haben auch das Recht, eine Beschwerde beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) einzureichen."
+            },
+            "s7": {
+                "title": "7. Cookies",
+                "intro": "Wir verwenden folgende Cookie-Typen auf unserer Website:",
+                "items": {
+                    "1": { "type": "Unbedingt erforderlich", "desc": "Für den Betrieb der Website unerlässlich. Können nicht deaktiviert werden. Beinhaltet Authentifizierungs- und Sitzungs-Cookies." },
+                    "2": { "type": "Funktional", "desc": "Merken sich Ihre Einstellungen (Sprache, Region), um Ihr Erlebnis zu personalisieren." },
+                    "3": { "type": "Analytisch", "desc": "Helfen uns zu verstehen, wie Besucher unsere Website nutzen. Daten werden anonymisiert." }
+                }
+            },
+            "s8": {
+                "title": "8. Sicherheit",
+                "body": "Wir implementieren branchenübliche Sicherheitsmaßnahmen zum Schutz Ihrer personenbezogenen Daten, einschließlich AES-256-Verschlüsselung für gespeicherte Dokumente, TLS-Verschlüsselung für Daten bei der Übertragung, strenge Zugriffskontrollen und regelmäßige Sicherheitsprüfungen."
+            },
+            "s9": {
+                "title": "9. Internationale Übertragungen",
+                "body": "Einige unserer Dienstleister können Daten außerhalb der Schweiz verarbeiten. In diesen Fällen stellen wir geeignete Schutzmaßnahmen gemäß den Anforderungen des schweizerischen DSG sicher."
+            },
+            "s10": {
+                "title": "10. Kontakt und Aktualisierungen",
+                "p1": "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Wir werden Sie über wesentliche Änderungen per E-Mail oder durch einen prominenten Hinweis auf unserer Website informieren.",
+                "p2": "Für Fragen oder Bedenken zu dieser Erklärung wenden Sie sich bitte an:"
+            }
+        },
+        "terms": {
+            "meta": "Nutzungsbedingungen — Express Driving Licence",
+            "title": "Nutzungsbedingungen",
+            "lastUpdated": "Zuletzt aktualisiert: Mai 2026 — Bitte lesen Sie diese Bedingungen sorgfältig, bevor Sie unsere Dienste nutzen.",
+            "s1": {
+                "title": "1. Akzeptanz der Bedingungen",
+                "p1": "Durch den Zugriff auf oder die Nutzung der Express Driving Licence Plattform (\"Dienst\") stimmen Sie zu, an diese Nutzungsbedingungen (\"Bedingungen\") gebunden zu sein. Wenn Sie diesen Bedingungen nicht zustimmen, dürfen Sie unseren Dienst nicht nutzen.",
+                "p2": "Diese Bedingungen stellen eine rechtlich bindende Vereinbarung zwischen Ihnen und Express Driving Licence dar. Wir behalten uns das Recht vor, diese Bedingungen jederzeit zu ändern."
+            },
+            "s2": {
+                "title": "2. Beschreibung des Dienstes",
+                "intro": "Express Driving Licence bietet eine Online-Plattform, um Einzelpersonen bei der Beantragung offiziell zertifizierter Führerscheine in der Schweiz und Europa zu unterstützen. Unsere Dienstleistungen umfassen:",
+                "items": {
+                    "1": "Bearbeitung von Führerscheinanträgen in Ihrem Namen",
+                    "2": "Überprüfung eingereichter Identitätsdokumente",
+                    "3": "Kommunikation mit dem ASTRA für die offizielle Führerscheinbearbeitung",
+                    "4": "Lieferung von Führerscheinen an Adressen in der Schweiz und in 28 europäischen Ländern",
+                    "5": "Bereitstellung von Statusupdates für Anträge und Kundensupport"
+                },
+                "warning": "Wichtig: Wir agieren als Verarbeitungs- und Vermittlungsdienst. Die endgültige Genehmigung eines Führerscheinantrags liegt ausschließlich beim ASTRA. Wir garantieren keine Genehmigung."
+            },
+            "s3": {
+                "title": "3. Berechtigung",
+                "intro": "Um unseren Dienst zu nutzen, müssen Sie:",
+                "items": {
+                    "1": "Mindestens 17 Jahre alt sein (oder das gesetzliche Mindestalter zum Fahren in Ihrem Land)",
+                    "2": "In der Schweiz oder einem der europäischen Länder wohnhaft sein, die wir bedienen",
+                    "3": "Genaue, vollständige und wahrheitsgemäße Informationen in Ihrem Antrag angeben",
+                    "4": "Über eine gültige E-Mail-Adresse verfügen und telefonisch erreichbar sein",
+                    "5": "Keinen laufenden Antrag für dieselbe Führerscheinkategorie haben"
+                }
+            },
+            "s4": {
+                "title": "4. Antragsverfahren und Dokumente",
+                "intro": "Bei der Einreichung eines Antrags stimmen Sie zu:",
+                "items": {
+                    "1": "Ein klares 4×4-Passfoto mit weißem Hintergrund beizufügen",
+                    "2": "Ein lesbares Foto Ihres gültigen Identitätsdokuments (Personalausweis oder Reisepass) einzureichen",
+                    "3": "Ein klares Foto Ihrer handgeschriebenen Unterschrift auf weißem Papier beizufügen",
+                    "4": "Sicherzustellen, dass alle eingereichten Dokumente authentisch und unverändert sind",
+                    "5": "Zu akzeptieren, dass das Einreichen gefälschter Dokumente eine Straftat ist"
+                },
+                "note": "Unser Team prüft Ihre Dokumente und teilt Ihnen das Ergebnis per E-Mail mit. Falls zusätzliche Informationen benötigt werden, kontaktieren wir Sie vor dem weiteren Vorgehen."
+            },
+            "s5": {
+                "title": "5. Gebühren und Zahlung",
+                "intro": "Unsere Servicegebühr wird während des Antragsüberprüfungsprozesses angezeigt. Die Zahlung ist erst erforderlich, nachdem Ihr Antrag von unserem Team geprüft und genehmigt wurde.",
+                "items": {
+                    "1": { "title": "Akzeptierte Zahlungsmethoden", "detail": "Visa, Mastercard, American Express (mit 3D-Secure-Verifizierung) und Banküberweisung." },
+                    "2": { "title": "Währung", "detail": "Zahlungen werden in der auf Ihrer Zahlungsseite angezeigten Währung verarbeitet (CHF, EUR oder USD)." },
+                    "3": { "title": "Zahlungssicherheit", "detail": "Alle Kartenzahlungen sind mit 3D-Secure-Technologie gesichert. Wir speichern keine vollständigen Kartendaten." },
+                    "4": { "title": "Rechnungsstellung", "detail": "Nach erfolgreicher Zahlung wird eine Quittung an Ihre registrierte E-Mail-Adresse gesendet." }
+                }
+            },
+            "s6": {
+                "title": "6. Stornierungen und Rückerstattungen",
+                "items": {
+                    "1": { "title": "Vor der Zahlung", "detail": "Sie können Ihren Antrag jederzeit vor der Zahlung ohne Kosten zurückziehen." },
+                    "2": { "title": "Von der Behörde abgelehnter Antrag", "detail": "Wenn das ASTRA Ihren Antrag nach der Zahlung ablehnt, kontaktieren wir Sie zur Lösung oder für eine vollständige Rückerstattung." },
+                    "3": { "title": "Betrügerische Anträge", "detail": "Es wird keine Rückerstattung gewährt, wenn Ihr Antrag aufgrund von betrügerischen oder ungenauen Angaben abgelehnt wird." },
+                    "4": { "title": "Nach Beginn der Bearbeitung", "detail": "Sobald Ihr Antrag beim ASTRA eingereicht wurde, ist eine Stornierung möglicherweise nicht mehr möglich. Kontaktieren Sie uns sofort unter contact@xpressdrivinglicense.com." }
+                }
+            },
+            "s7": {
+                "title": "7. Verbotene Nutzung",
+                "intro": "Sie dürfen unseren Dienst nicht verwenden, um:",
+                "items": {
+                    "1": "Falsche, irreführende oder betrügerische Informationen oder Dokumente einzureichen",
+                    "2": "Einen Führerschein im Namen einer anderen Person ohne deren ausdrückliche Zustimmung zu beantragen",
+                    "3": "Gesetzliche oder behördliche Anforderungen bezüglich Führerscheinen zu umgehen",
+                    "4": "Zu versuchen, Teile unserer Plattform zu manipulieren oder zu hacken",
+                    "5": "Sich an Aktivitäten zu beteiligen, die gegen geltende Gesetze oder Vorschriften verstoßen"
+                },
+                "note": "Wir behalten uns das Recht vor, Konten zu kündigen und betrügerische Aktivitäten den Behörden zu melden."
+            },
+            "s8": {
+                "title": "8. Haftungsbeschränkung",
+                "intro": "Im gesetzlich maximal zulässigen Umfang haftet Express Driving Licence nicht für:",
+                "items": {
+                    "1": "Die Ablehnung eines Antrags durch das ASTRA aus Gründen außerhalb unserer Kontrolle",
+                    "2": "Verzögerungen durch nationale Behörden, Postdienste oder Drittanbieter",
+                    "3": "Ungenauigkeiten aufgrund falscher Angaben des Antragstellers",
+                    "4": "Indirekte oder Folgeschäden durch die Nutzung unseres Dienstes",
+                    "5": "Datenverlust aufgrund von Umständen außerhalb unserer Kontrolle"
+                },
+                "note": "Unsere Gesamthaftung übersteigt nicht den Betrag, den Sie für den betreffenden Antrag gezahlt haben."
+            },
+            "s9": {
+                "title": "9. Anwendbares Recht",
+                "p1": "Diese Bedingungen unterliegen dem Recht von England und Wales. Alle Streitigkeiten unterliegen der ausschließlichen Zuständigkeit der Gerichte von England und Wales.",
+                "p2": "Als Verbraucher in der Schweiz können Sie Streitigkeiten auch an den zuständigen Ombudsmann oder die zuständige Schlichtungsstelle Ihrer Branche wenden."
+            },
+            "s10": {
+                "title": "10. Kontakt",
+                "intro": "Bei Fragen zu diesen Nutzungsbedingungen kontaktieren Sie uns bitte:"
+            }
+        },
+        "mentions": {
+            "meta": "Impressum — Express Driving Licence",
+            "title": "Impressum",
+            "subtitle": "Pflichtangaben gemäß geltendem Recht.",
+            "publisher": {
+                "title": "Herausgeber",
+                "companyName": "Firmenname",
+                "legalForm": "Rechtsform",
+                "legalFormValue": "Private Limited Company",
+                "address": "Eingetragene Adresse",
+                "addressValue": "Vereinigtes Königreich",
+                "email": "E-Mail",
+                "website": "Website"
+            },
+            "pubDir": {
+                "title": "Verantwortlicher für den Inhalt",
+                "body": "Der Verantwortliche für den Inhalt ist der gesetzliche Vertreter von Express Driving Licence. Für Anfragen kontaktieren Sie uns bitte unter:"
+            },
+            "hosting": {
+                "title": "Hosting",
+                "provider": "Hosting-Anbieter",
+                "address": "Adresse",
+                "addressValue": "440 N Barranca Ave #4133, Covina, CA 91723, USA",
+                "website": "Website",
+                "note": "Die Website und alle zugehörigen Daten werden auf der Infrastruktur von Vercel gehostet, die den Anforderungen des schweizerischen DSG entspricht."
+            },
+            "contact": {
+                "title": "Kontakt",
+                "note": "Wir bemühen uns, alle Anfragen innerhalb von 3 Werktagen zu beantworten."
+            },
+            "ip": {
+                "title": "Geistiges Eigentum",
+                "p1": "Alle Inhalte auf dieser Website sind das ausschließliche Eigentum von Express Driving Licence und durch anwendbare Gesetze zum geistigen Eigentum geschützt.",
+                "p2": "Unbefugte Vervielfältigung oder Nutzung von Inhalten ist ohne vorherige schriftliche Genehmigung streng verboten."
+            },
+            "law": {
+                "title": "Anwendbares Recht und Gerichtsstand",
+                "body": "Diese Website unterliegt dem Recht von England und Wales. Alle Streitigkeiten werden der Zuständigkeit der Gerichte von England und Wales unterworfen."
+            },
+            "mediation": {
+                "title": "Mediation und Streitbeilegung",
+                "p1": "Im Falle eines Streits können Sie uns direkt unter contact@xpressdrivinglicense.com kontaktieren.",
+                "p2": "Als Verbraucher in der Schweiz können Sie den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) oder den zuständigen Ombudsmann kontaktieren."
+            }
+        }
+    }
+}

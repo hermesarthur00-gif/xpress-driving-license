@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "Express Driving Licence — Apply Online in Minutes",
         description:
-            "Apply for your driving licence online — secure, official, and recognised across Europe.",
+            "Apply for your driving licence online — secure, official, and recognised across your country.",
         images: ["/about1.jpg"],
     },
 };

@@ -40,9 +40,9 @@
     "landing": {
         "hero": {
             "badge": "Certifié ANTS & Reconnu dans toute l'Europe",
-            "title": "Votre Permis de Conduire,",
-            "titleHighlight": "Rapidement Obtenu.",
-            "subtitle": "Fini les files d'attente. Faites votre demande en ligne en quelques minutes et recevez votre permis de conduire certifié par l'ANTS via le réseau UECATIS directement chez vous — partout en Europe.",
+            "title": "Votre permis de conduire,",
+            "titleHighlight": "légal & authentique",
+            "subtitle": "Les permis de conduire délivrés sont officiellement reconnus par l'ANTS (Agence Nationale des Titres Sécurisés) et enregistrés dans la base de données nationale de l'ANTS, ainsi que dans la base de données européenne UECATIS.",
             "ctaPrimary": "Faire une Demande",
             "ctaSecondary": "Voir Comment Ça Marche",
             "statClients": "Clients Satisfaits",
@@ -360,10 +360,22 @@
             "title": "Ce qui Nous Anime",
             "body": "Chez Xpress Driving License, nos valeurs reposent sur la confiance, la confidentialité, la transparence et la qualité du service. Nous accordons une importance particulière au respect des utilisateurs, à l'écoute des besoins de chaque client, à la réactivité du support, ainsi qu'à la sécurité des informations. Nous croyons également à l'importance d'un accompagnement humain et professionnel, capable de simplifier l'expérience administrative tout en offrant une relation de confiance durable. Chaque utilisateur mérite une assistance claire, structurée et sérieuse, quel que soit son pays ou sa situation.",
             "items": {
-                "1": { "title": "Confiance", "desc": "Notre relation avec les clients est fondée sur l'honnêteté et la fiabilité à chaque étape." },
-                "2": { "title": "Confidentialité", "desc": "Vos données personnelles et vos documents sont protégés par les plus hauts standards de sécurité." },
-                "3": { "title": "Transparence", "desc": "Nous communiquons clairement sur nos processus, délais et tarifs — sans surprises." },
-                "4": { "title": "Qualité de service", "desc": "Nous nous améliorons continuellement pour offrir une expérience professionnelle, fluide et efficace." }
+                "1": {
+                    "title": "Confiance",
+                    "desc": "Notre relation avec les clients est fondée sur l'honnêteté et la fiabilité à chaque étape."
+                },
+                "2": {
+                    "title": "Confidentialité",
+                    "desc": "Vos données personnelles et vos documents sont protégés par les plus hauts standards de sécurité."
+                },
+                "3": {
+                    "title": "Transparence",
+                    "desc": "Nous communiquons clairement sur nos processus, délais et tarifs — sans surprises."
+                },
+                "4": {
+                    "title": "Qualité de service",
+                    "desc": "Nous nous améliorons continuellement pour offrir une expérience professionnelle, fluide et efficace."
+                }
             }
         },
         "s6": {
@@ -402,24 +414,65 @@
                 "title": "2. Données Collectées",
                 "intro": "Nous collectons les catégories suivantes de données personnelles lorsque vous utilisez nos services :",
                 "items": {
-                    "1": { "label": "Données d'identité", "value": "Prénom, nom, date de naissance, nationalité" },
-                    "2": { "label": "Données de contact", "value": "Adresse e-mail, numéro de téléphone, adresse postale" },
-                    "3": { "label": "Documents d'identité", "value": "Photos de votre carte d'identité ou passeport, photo d'identité, photo de signature" },
-                    "4": { "label": "Données de permis", "value": "Catégorie de permis souhaitée, informations sur le permis existant" },
-                    "5": { "label": "Données de paiement", "value": "Coordonnées bancaires (traitées de manière sécurisée), informations de virement" },
-                    "6": { "label": "Données techniques", "value": "Adresse IP, type de navigateur, informations sur l'appareil, cookies" },
-                    "7": { "label": "Données d'utilisation", "value": "Pages visitées, progression de la demande, horodatages" }
+                    "1": {
+                        "label": "Données d'identité",
+                        "value": "Prénom, nom, date de naissance, nationalité"
+                    },
+                    "2": {
+                        "label": "Données de contact",
+                        "value": "Adresse e-mail, numéro de téléphone, adresse postale"
+                    },
+                    "3": {
+                        "label": "Documents d'identité",
+                        "value": "Photos de votre carte d'identité ou passeport, photo d'identité, photo de signature"
+                    },
+                    "4": {
+                        "label": "Données de permis",
+                        "value": "Catégorie de permis souhaitée, informations sur le permis existant"
+                    },
+                    "5": {
+                        "label": "Données de paiement",
+                        "value": "Coordonnées bancaires (traitées de manière sécurisée), informations de virement"
+                    },
+                    "6": {
+                        "label": "Données techniques",
+                        "value": "Adresse IP, type de navigateur, informations sur l'appareil, cookies"
+                    },
+                    "7": {
+                        "label": "Données d'utilisation",
+                        "value": "Pages visitées, progression de la demande, horodatages"
+                    }
                 }
             },
             "s3": {
                 "title": "3. Utilisation de Vos Données",
                 "intro": "Nous traitons vos données personnelles aux fins suivantes et sur les bases légales suivantes :",
                 "items": {
-                    "1": { "purpose": "Fourniture de notre service", "basis": "Exécution du contrat", "detail": "Traitement de votre demande de permis, vérification de vos documents et communication avec l'autorité nationale compétente en votre nom." },
-                    "2": { "purpose": "Traitement des paiements", "basis": "Exécution du contrat", "detail": "Gestion sécurisée de votre paiement une fois votre demande approuvée." },
-                    "3": { "purpose": "Communication avec vous", "basis": "Intérêt légitime / contrat", "detail": "Envoi de mises à jour de statut, de notifications et réponse à vos demandes." },
-                    "4": { "purpose": "Conformité légale", "basis": "Obligation légale", "detail": "Respect des lois et réglementations applicables et réponse aux demandes légales des autorités." },
-                    "5": { "purpose": "Amélioration de notre plateforme", "basis": "Intérêt légitime", "detail": "Analyse des tendances d'utilisation pour améliorer l'expérience utilisateur et la qualité du service." }
+                    "1": {
+                        "purpose": "Fourniture de notre service",
+                        "basis": "Exécution du contrat",
+                        "detail": "Traitement de votre demande de permis, vérification de vos documents et communication avec l'autorité nationale compétente en votre nom."
+                    },
+                    "2": {
+                        "purpose": "Traitement des paiements",
+                        "basis": "Exécution du contrat",
+                        "detail": "Gestion sécurisée de votre paiement une fois votre demande approuvée."
+                    },
+                    "3": {
+                        "purpose": "Communication avec vous",
+                        "basis": "Intérêt légitime / contrat",
+                        "detail": "Envoi de mises à jour de statut, de notifications et réponse à vos demandes."
+                    },
+                    "4": {
+                        "purpose": "Conformité légale",
+                        "basis": "Obligation légale",
+                        "detail": "Respect des lois et réglementations applicables et réponse aux demandes légales des autorités."
+                    },
+                    "5": {
+                        "purpose": "Amélioration de notre plateforme",
+                        "basis": "Intérêt légitime",
+                        "detail": "Analyse des tendances d'utilisation pour améliorer l'expérience utilisateur et la qualité du service."
+                    }
                 }
             },
             "s4": {
@@ -438,10 +491,22 @@
                 "title": "5. Conservation des Données",
                 "intro": "Nous conservons vos données personnelles aussi longtemps que nécessaire pour fournir nos services et respecter nos obligations légales :",
                 "items": {
-                    "1": { "type": "Données de demande", "period": "5 ans à compter de la date de votre demande" },
-                    "2": { "type": "Documents d'identité", "period": "Supprimés dans les 30 jours suivant la finalisation de la demande" },
-                    "3": { "type": "Données de paiement", "period": "Conformément aux réglementations financières (généralement 7 ans)" },
-                    "4": { "type": "Données du compte", "period": "Jusqu'à votre demande de suppression de compte" },
+                    "1": {
+                        "type": "Données de demande",
+                        "period": "5 ans à compter de la date de votre demande"
+                    },
+                    "2": {
+                        "type": "Documents d'identité",
+                        "period": "Supprimés dans les 30 jours suivant la finalisation de la demande"
+                    },
+                    "3": {
+                        "type": "Données de paiement",
+                        "period": "Conformément aux réglementations financières (généralement 7 ans)"
+                    },
+                    "4": {
+                        "type": "Données du compte",
+                        "period": "Jusqu'à votre demande de suppression de compte"
+                    },
                     "5": { "type": "Journaux techniques", "period": "12 mois" }
                 }
             },
@@ -449,12 +514,30 @@
                 "title": "6. Vos Droits (RGPD)",
                 "intro": "En vertu du Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants concernant vos données personnelles :",
                 "items": {
-                    "1": { "right": "Droit d'accès", "desc": "Demandez une copie des données que nous détenons à votre sujet." },
-                    "2": { "right": "Droit de rectification", "desc": "Demandez la correction de données inexactes ou incomplètes." },
-                    "3": { "right": "Droit à l'effacement", "desc": "Demandez la suppression de vos données (sous réserve des obligations légales)." },
-                    "4": { "right": "Droit à la portabilité", "desc": "Recevez vos données dans un format structuré et lisible par machine." },
-                    "5": { "right": "Droit à la limitation", "desc": "Demandez que nous limitions l'utilisation de vos données dans certaines circonstances." },
-                    "6": { "right": "Droit d'opposition", "desc": "Opposez-vous au traitement basé sur l'intérêt légitime." }
+                    "1": {
+                        "right": "Droit d'accès",
+                        "desc": "Demandez une copie des données que nous détenons à votre sujet."
+                    },
+                    "2": {
+                        "right": "Droit de rectification",
+                        "desc": "Demandez la correction de données inexactes ou incomplètes."
+                    },
+                    "3": {
+                        "right": "Droit à l'effacement",
+                        "desc": "Demandez la suppression de vos données (sous réserve des obligations légales)."
+                    },
+                    "4": {
+                        "right": "Droit à la portabilité",
+                        "desc": "Recevez vos données dans un format structuré et lisible par machine."
+                    },
+                    "5": {
+                        "right": "Droit à la limitation",
+                        "desc": "Demandez que nous limitions l'utilisation de vos données dans certaines circonstances."
+                    },
+                    "6": {
+                        "right": "Droit d'opposition",
+                        "desc": "Opposez-vous au traitement basé sur l'intérêt légitime."
+                    }
                 },
                 "contact": "Pour exercer l'un de ces droits, contactez-nous à contact@xpressdrivinglicense.com. Nous répondrons dans les 30 jours. Vous avez également le droit de déposer une plainte auprès de votre autorité nationale de protection des données."
             },
@@ -462,9 +545,18 @@
                 "title": "7. Cookies",
                 "intro": "Nous utilisons les types de cookies suivants sur notre site web :",
                 "items": {
-                    "1": { "type": "Strictement nécessaires", "desc": "Essentiels au fonctionnement du site. Ne peuvent être désactivés. Inclut les cookies d'authentification et de session." },
-                    "2": { "type": "Fonctionnels", "desc": "Mémorisent vos préférences (langue, région) pour personnaliser votre expérience." },
-                    "3": { "type": "Analytiques", "desc": "Nous aident à comprendre comment les visiteurs utilisent notre site pour l'améliorer. Les données sont anonymisées." }
+                    "1": {
+                        "type": "Strictement nécessaires",
+                        "desc": "Essentiels au fonctionnement du site. Ne peuvent être désactivés. Inclut les cookies d'authentification et de session."
+                    },
+                    "2": {
+                        "type": "Fonctionnels",
+                        "desc": "Mémorisent vos préférences (langue, région) pour personnaliser votre expérience."
+                    },
+                    "3": {
+                        "type": "Analytiques",
+                        "desc": "Nous aident à comprendre comment les visiteurs utilisent notre site pour l'améliorer. Les données sont anonymisées."
+                    }
                 }
             },
             "s8": {
@@ -529,19 +621,43 @@
                 "title": "5. Tarifs et Paiement",
                 "intro": "Nos frais de service sont affichés lors du processus de révision de la demande. Le paiement n'est requis qu'après que votre demande a été examinée et approuvée par notre équipe.",
                 "items": {
-                    "1": { "title": "Méthodes de paiement acceptées", "detail": "Visa, Mastercard, American Express (avec vérification 3D Secure) et virement bancaire." },
-                    "2": { "title": "Devise", "detail": "Les paiements sont traités dans la devise affichée sur votre page de paiement (EUR, GBP ou USD)." },
-                    "3": { "title": "Sécurité des paiements", "detail": "Tous les paiements par carte sont sécurisés par la technologie 3D Secure. Nous ne stockons pas vos coordonnées de carte complètes." },
-                    "4": { "title": "Facturation", "detail": "Un reçu sera envoyé à votre adresse e-mail enregistrée après un paiement réussi." }
+                    "1": {
+                        "title": "Méthodes de paiement acceptées",
+                        "detail": "Visa, Mastercard, American Express (avec vérification 3D Secure) et virement bancaire."
+                    },
+                    "2": {
+                        "title": "Devise",
+                        "detail": "Les paiements sont traités dans la devise affichée sur votre page de paiement (EUR, GBP ou USD)."
+                    },
+                    "3": {
+                        "title": "Sécurité des paiements",
+                        "detail": "Tous les paiements par carte sont sécurisés par la technologie 3D Secure. Nous ne stockons pas vos coordonnées de carte complètes."
+                    },
+                    "4": {
+                        "title": "Facturation",
+                        "detail": "Un reçu sera envoyé à votre adresse e-mail enregistrée après un paiement réussi."
+                    }
                 }
             },
             "s6": {
                 "title": "6. Annulations et Remboursements",
                 "items": {
-                    "1": { "title": "Avant le paiement", "detail": "Vous pouvez retirer votre demande à tout moment avant le paiement sans frais." },
-                    "2": { "title": "Demande rejetée par l'autorité", "detail": "Si l'autorité nationale compétente rejette votre demande après le paiement, nous vous contacterons pour résoudre le problème ou vous rembourser intégralement nos frais de service." },
-                    "3": { "title": "Demandes frauduleuses", "detail": "Aucun remboursement ne sera effectué si votre demande est rejetée en raison d'informations frauduleuses, incomplètes ou inexactes fournies par vous." },
-                    "4": { "title": "Après le début du traitement", "detail": "Une fois votre demande soumise à l'autorité nationale compétente, l'annulation peut ne plus être possible. Contactez-nous immédiatement à contact@xpressdrivinglicense.com." }
+                    "1": {
+                        "title": "Avant le paiement",
+                        "detail": "Vous pouvez retirer votre demande à tout moment avant le paiement sans frais."
+                    },
+                    "2": {
+                        "title": "Demande rejetée par l'autorité",
+                        "detail": "Si l'autorité nationale compétente rejette votre demande après le paiement, nous vous contacterons pour résoudre le problème ou vous rembourser intégralement nos frais de service."
+                    },
+                    "3": {
+                        "title": "Demandes frauduleuses",
+                        "detail": "Aucun remboursement ne sera effectué si votre demande est rejetée en raison d'informations frauduleuses, incomplètes ou inexactes fournies par vous."
+                    },
+                    "4": {
+                        "title": "Après le début du traitement",
+                        "detail": "Une fois votre demande soumise à l'autorité nationale compétente, l'annulation peut ne plus être possible. Contactez-nous immédiatement à contact@xpressdrivinglicense.com."
+                    }
                 }
             },
             "s7": {

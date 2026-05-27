@@ -1,0 +1,627 @@
+{
+    "metadata": {
+        "title": "Express Driving Licence — Officieel Rijbewijs in België",
+        "description": "Ontvang uw FOD-gecertificeerd rijbewijs. Vraag online aan, wij regelen de rest. Beschikbaar in heel Europa."
+    },
+    "common": {
+        "getStarted": "Aan de slag",
+        "signIn": "Inloggen",
+        "signUp": "Registreren",
+        "signOut": "Uitloggen",
+        "loading": "Laden...",
+        "back": "Terug",
+        "next": "Volgende",
+        "submit": "Verzenden",
+        "cancel": "Annuleren",
+        "save": "Opslaan",
+        "close": "Sluiten",
+        "confirm": "Bevestigen",
+        "or": "of",
+        "yes": "Ja",
+        "no": "Nee",
+        "copy": "Kopiëren",
+        "copied": "Gekopieerd!",
+        "learnMore": "Meer informatie",
+        "viewAll": "Alles bekijken",
+        "required": "Verplicht"
+    },
+    "nav": {
+        "home": "Home",
+        "howItWorks": "Hoe Het Werkt",
+        "features": "Voordelen",
+        "testimonials": "Recensies",
+        "faq": "FAQ",
+        "apply": "Nu Aanvragen",
+        "dashboard": "Mijn Omgeving",
+        "signIn": "Inloggen",
+        "signUp": "Aan de slag",
+        "about": "Over ons"
+    },
+    "landing": {
+        "hero": {
+            "badge": "FOD-Gecertificeerd & Erkend in heel Europa",
+            "title": "Uw rijbewijs,",
+            "titleHighlight": "legaal & authentiek",
+            "subtitle": "De afgegeven rijbewijzen worden officieel erkend door de FOD Mobiliteit en Openbare Werken (Federale Overheidsdienst) en geregistreerd in de nationale Belgische database, evenals in de Europese UECATIS-database.",
+            "ctaPrimary": "Nu Aanvragen",
+            "ctaSecondary": "Bekijk Hoe Het Werkt",
+            "statClients": "Tevreden Klanten",
+            "statAvailable": "Beschikbaar",
+            "statVerified": "Geverifieerd",
+            "cardFront": "RIJBEWIJS",
+            "cardCountry": "Koninkrijk België",
+            "cardHolder": "Uw Naam Hier",
+            "cardDob": "Geboortedatum",
+            "cardIssued": "Afgegeven op",
+            "cardExpiry": "Vervaldatum",
+            "cardCategories": "Categorieën"
+        },
+        "howItWorks": {
+            "preTitle": "Werkwijze",
+            "title": "Hoe Het Werkt",
+            "subtitle": "Vier eenvoudige stappen naar uw geverifieerd rijbewijs",
+            "steps": {
+                "1": {
+                    "title": "Online Aanvragen",
+                    "desc": "Vul ons beveiligd digitaal formulier in minder dan 5 minuten in. Geen papierwerk, geen kantoorbezoek."
+                },
+                "2": {
+                    "title": "Documentencontrole",
+                    "desc": "Onze experts verifiëren uw documenten zorgvuldig en bevestigen uw geschiktheid."
+                },
+                "3": {
+                    "title": "FOD-Verwerking",
+                    "desc": "We dienen uw aanvraag rechtstreeks in bij de FOD Mobiliteit en Openbare Werken via het UECATIS-netwerk en verwerken alle officiële correspondentie."
+                },
+                "4": {
+                    "title": "Ontvang Uw Rijbewijs",
+                    "desc": "Uw geverifieerd rijbewijs wordt afgeleverd op uw adres, overal in Europa."
+                }
+            }
+        },
+        "features": {
+            "preTitle": "Waarom wij",
+            "title": "Waarom Express Driving Licence Kiezen?",
+            "subtitle": "Alles wat u nodig heeft voor een vlotte, stressvrije rijbewijsaanvraag",
+            "items": {
+                "fast": {
+                    "title": "Razendsnelle Verwerking",
+                    "desc": "Aanvragen snel verwerkt. Geen maanden meer wachten op uw rijbewijs."
+                },
+                "verified": {
+                    "title": "FOD-Gecertificeerd",
+                    "desc": "Elk rijbewijs is officieel gecertificeerd door de FOD Mobiliteit en Openbare Werken via het UECATIS-netwerk. 100% authentiek en wettelijk geldig."
+                },
+                "secure": {
+                    "title": "Bankbeveiliging",
+                    "desc": "Uw persoonlijke gegevens worden beschermd met AES-256-encryptie en strikte AVG-naleving."
+                },
+                "support": {
+                    "title": "7/7 Klantenservice",
+                    "desc": "Ons meertalige ondersteuningsteam is dag en nacht beschikbaar om u te helpen."
+                },
+                "digital": {
+                    "title": "Volledig Digitaal Proces",
+                    "desc": "Upload uw documenten digitaal. Geen fysiek kantoorbezoek vereist."
+                },
+                "global": {
+                    "title": "Pan-Europese Dekking",
+                    "desc": "We leveren in 28 Europese landen. Waar u ook bent, wij bezorgen u uw rijbewijs."
+                }
+            }
+        },
+        "stats": {
+            "licenses": "50.000+",
+            "licensesLabel": "Rijbewijzen Uitgegeven",
+            "success": "98%",
+            "successLabel": "Succespercentage",
+            "rating": "4,9/5",
+            "ratingLabel": "Klantbeoordeling",
+            "countries": "28",
+            "countriesLabel": "Landen Gedekt"
+        },
+        "testimonials": {
+            "preTitle": "Beoordelingen",
+            "title": "Wat Onze Klanten Zeggen",
+            "subtitle": "Duizenden tevreden bestuurders in heel Europa",
+            "items": {
+                "1": {
+                    "name": "Jan de Vries",
+                    "location": "Amsterdam, Nederland",
+                    "text": "Ik was eerst sceptisch, maar het proces verliep ongelooflijk soepel. Ik ontving mijn rijbewijs snel. Absolute topservice!",
+                    "rating": 5
+                },
+                "2": {
+                    "name": "Sophie Dubois",
+                    "location": "Brussel, België",
+                    "text": "Als Belgische inwoner had ik dringend een rijbewijs nodig. Express Driving Licence regelde alles professioneel. Sterk aanbevolen!",
+                    "rating": 5
+                },
+                "3": {
+                    "name": "Marco Esposito",
+                    "location": "Milaan, Italië",
+                    "text": "Snel, betrouwbaar en transparant. Het team hield me bij elke stap op de hoogte. Mijn rijbewijs arriveerde in perfecte staat. 5 sterren!",
+                    "rating": 5
+                }
+            }
+        },
+        "faq": {
+            "preTitle": "FAQ",
+            "title": "Veelgestelde Vragen",
+            "subtitle": "Alles wat u moet weten over onze service",
+            "items": {
+                "1": {
+                    "q": "Is het rijbewijs wettelijk geldig?",
+                    "a": "Ja. Elk via onze service uitgegeven rijbewijs wordt officieel verwerkt en gecertificeerd door de FOD Mobiliteit en Openbare Werken via het UECATIS-netwerk, waardoor het 100% wettelijk geldig is en erkend wordt in 28 Europese landen."
+                },
+                "2": {
+                    "q": "Hoe lang duurt het proces?",
+                    "a": "De verwerkingstijd varieert per aanvraag. We behandelen elke zaak zo snel mogelijk en houden u op de hoogte van elke stap."
+                },
+                "3": {
+                    "q": "Welke documenten moet ik aanleveren?",
+                    "a": "U heeft drie documenten nodig: een pasfoto 4×4 (witte achtergrond), een foto van uw identiteitsbewijs (identiteitskaart of paspoort) en een foto van uw handtekening."
+                },
+                "4": {
+                    "q": "Kan ik aanvragen als ik buiten België woon?",
+                    "a": "Absoluut. Onze service is ontworpen voor Europese inwoners in de 28 landen die we dekken. We verwerken uw aanvraag en leveren rechtstreeks aan uw adres, waar u ook in Europa bent."
+                },
+                "5": {
+                    "q": "Wat gebeurt er als mijn aanvraag wordt afgewezen?",
+                    "a": "In het zeldzame geval van een afwijzing nemen we onmiddellijk contact met u op, leggen we de reden uit en werken we met u samen om problemen op te lossen of een volledige terugbetaling te geven als we niet kunnen doorgaan."
+                },
+                "6": {
+                    "q": "Hoe betaal ik voor de service?",
+                    "a": "We accepteren veilige kaartbetalingen (Visa, Mastercard, Amex) met 3D Secure-verificatie, evenals bankoverschrijvingen. Betaling is pas vereist nadat uw aanvraag is beoordeeld en goedgekeurd."
+                }
+            }
+        },
+        "cta": {
+            "title": "Klaar om Uw Rijbewijs te Ontvangen?",
+            "subtitle": "Sluit u aan bij meer dan 50.000 bestuurders die Express Driving Licence vertrouwen. Vraag vandaag uw rijbewijs aan.",
+            "button": "Mijn Aanvraag Starten"
+        },
+        "footer": {
+            "tagline": "Snelle, veilige en FOD-gecertificeerde rijbewijzen in heel Europa.",
+            "contact": "Contact",
+            "contactEmail": "contact@xpressdrivinglicense.com",
+            "links": "Snelle Links",
+            "legal": "Juridisch",
+            "privacy": "Privacybeleid",
+            "terms": "Gebruiksvoorwaarden",
+            "rights": "© {year} Express Driving Licence. Alle rechten voorbehouden.",
+            "about": "Over ons"
+        }
+    },
+    "auth": {
+        "signInTitle": "Welkom Terug",
+        "signInSubtitle": "Log in op uw Express Driving Licence account",
+        "signUpTitle": "Uw Account Aanmaken",
+        "signUpSubtitle": "Start vandaag nog uw rijbewijsaanvraag",
+        "email": "E-mailadres",
+        "password": "Wachtwoord",
+        "firstName": "Voornaam",
+        "lastName": "Achternaam",
+        "signInButton": "Inloggen",
+        "signUpButton": "Account aanmaken",
+        "noAccount": "Nog geen account?",
+        "alreadyHaveAccount": "Al een account?",
+        "signUpLink": "Maak er een aan",
+        "signInLink": "Inloggen",
+        "verifyTitle": "Controleer uw e-mail",
+        "verifySubtitle": "We hebben een 6-cijferige code gestuurd naar {email}",
+        "verifyButton": "E-mail verifiëren",
+        "verifyCode": "Verificatiecode",
+        "resend": "Code opnieuw verzenden",
+        "backToSignIn": "Terug naar inloggen"
+    },
+    "dashboard": {
+        "title": "Mijn Omgeving",
+        "welcome": "Welkom terug, {name}",
+        "myRequests": "Mijn Aanvragen",
+        "newRequest": "Nieuwe Aanvraag",
+        "noRequests": "U heeft nog geen aanvragen.",
+        "noRequestsCta": "Mijn eerste aanvraag starten",
+        "requestId": "Aanvraag nr. {id}",
+        "submittedOn": "Ingediend op {date}",
+        "status": {
+            "pending": "In Beoordeling",
+            "approved": "Goedgekeurd — Betaling Vereist",
+            "rejected": "Aanvraag Afgewezen",
+            "paid": "Betaling Bevestigd"
+        },
+        "statusDesc": {
+            "pending": "Uw aanvraag wordt beoordeeld door ons team. We sturen u zo snel mogelijk een bericht.",
+            "approved": "Uw aanvraag is goedgekeurd. Ga door naar betaling om verder te gaan.",
+            "rejected": "Helaas is uw aanvraag niet goedgekeurd.",
+            "paid": "Uw betaling is bevestigd. Uw rijbewijs wordt verwerkt."
+        },
+        "pay": "Doorgaan naar Betaling",
+        "viewDetails": "Details Bekijken"
+    },
+    "apply": {
+        "title": "Uw Rijbewijs Aanvragen",
+        "subtitle": "Vul het formulier in. Ons team beoordeelt uw aanvraag zo snel mogelijk.",
+        "sections": {
+            "personal": "Persoonlijke Gegevens",
+            "contact": "Contactgegevens",
+            "licence": "Rijbewijs Informatie",
+            "additional": "Aanvullende Informatie",
+            "documents": "Documenten"
+        },
+        "fields": {
+            "gender": "Geslacht",
+            "genderMale": "Man",
+            "genderFemale": "Vrouw",
+            "firstName": "Voornaam",
+            "lastName": "Achternaam",
+            "email": "E-mailadres",
+            "originCountry": "Land van Herkomst",
+            "currentCountry": "Huidig Woonland",
+            "city": "Stad",
+            "canDrive": "Heeft u momenteel een rijbewijs?",
+            "canDriveYes": "Ja, ik heb een rijbewijs",
+            "canDriveNo": "Nee, ik heb geen rijbewijs",
+            "licenceCategory": "Gewenste Rijbewijscategorie",
+            "licenceCategoryPlaceholder": "bijv. B (Auto), A (Motor), C (Vrachtwagen)...",
+            "phone": "Telefoonnummer",
+            "phonePlaceholder": "+32 4 00 00 00 00",
+            "hasWhatsapp": "Staat dit nummer op WhatsApp?",
+            "allowWhatsapp": "Mogen wij u via WhatsApp contacteren?",
+            "comments": "Aanvullende Opmerkingen",
+            "commentsPlaceholder": "Aanvullende informatie die relevant is voor uw aanvraag...",
+            "dateOfBirth": "Geboortedatum",
+            "dateOfBirthPlaceholder": "DD/MM/JJJJ",
+            "nationality": "Nationaliteit",
+            "address": "Adres",
+            "postalCode": "Postcode",
+            "previousLicensePlaceholder": "bijv. België, Nederland...",
+            "documentsIntro": "Upload de volgende 3 documenten. Geaccepteerde formaten: JPG, PNG, PDF (max. 5 MB per bestand).",
+            "proofOfIdentity": "Foto van uw identiteitsbewijs",
+            "proofOfIdentityHint": "voorzijde identiteitskaart of paspoort",
+            "proofOfAddress": "Foto van uw handtekening",
+            "proofOfAddressHint": "handgeschreven handtekening op wit papier",
+            "photo": "Pasfoto 4×4",
+            "photoHint": "witte achtergrond, recente foto",
+            "uploadClick": "Klik om te uploaden",
+            "uploaded": "Geüpload",
+            "uploadHint": "JPG · PNG · PDF · max 5 MB"
+        },
+        "categories": {
+            "A": "A — Motorfiets",
+            "A1": "A1 — Lichte Motorfiets",
+            "A2": "A2 — Middelzware Motorfiets",
+            "B": "B — Personenauto",
+            "B1": "B1 — Lichte Vierwieler",
+            "BE": "BE — Auto met aanhanger",
+            "C": "C — Vrachtwagen / HGV",
+            "C1": "C1 — Middelzware Vrachtwagen",
+            "CE": "CE — Vrachtwagen met aanhanger",
+            "D": "D — Bus / Touringcar",
+            "D1": "D1 — Minibus",
+            "DE": "DE — Bus met aanhanger"
+        },
+        "validation": {
+            "required": "Dit veld is verplicht",
+            "invalidEmail": "Voer een geldig e-mailadres in",
+            "invalidPhone": "Voer een geldig telefoonnummer in",
+            "minLength": "Minimaal {min} tekens vereist",
+            "uploadRequired": "Upload dit document"
+        },
+        "submit": "Mijn Aanvraag Indienen",
+        "submitting": "Wordt ingediend...",
+        "success": {
+            "title": "Aanvraag Ingediend!",
+            "message": "Bedankt. Uw aanvraag is ontvangen en wordt momenteel beoordeeld. Ons team neemt spoedig contact met u op."
+        },
+        "nav": {
+            "back": "Terug",
+            "next": "Volgende",
+            "backToDashboard": "Terug naar dashboard"
+        }
+    },
+    "about": {
+        "meta": { "title": "Over ons — Express Driving Licence" },
+        "hero": {
+            "badge": "Over ons",
+            "title": "Express Driving",
+            "titleHighlight": "Licence",
+            "subtitle": "Een Europees platform gespecialiseerd in administratieve begeleiding en hulp bij rijbewijsprocedures in België en heel Europa."
+        },
+        "s1": {
+            "label": "01 — Wie wij zijn",
+            "title": "Een Modern Europees Platform",
+            "body": "Xpress Driving License is een Europees platform gespecialiseerd in administratieve begeleiding en hulp bij mobiliteitsprocedures en rijbewijzen in Europa. Ons doel is onze gebruikers een moderne, gestructureerde en toegankelijke oplossing te bieden die langdurige, complexe en stressvolle procedures kan vereenvoudigen. Dankzij een ervaren team en een servicegerichte aanpak bieden wij gepersonaliseerde begeleiding, veilige opvolging en hulp aangepast aan elke situatie. Vandaag begeleidt ons platform gebruikers uit meerdere Europese landen, met absolute prioriteit voor vertrouwelijkheid, reactievermogen en kwaliteit van de aangeboden dienst."
+        },
+        "s2": {
+            "label": "02 — Onze missie",
+            "title": "Procedures Eenvoudiger Maken",
+            "body": "Onze missie is om de administratieve procedures met betrekking tot het rijbewijs eenvoudiger, toegankelijker en beter begeleid te maken voor gebruikers in heel Europa. We willen een moderne en effectieve ervaring bieden dankzij een intuïtief platform, reactieve ondersteuning en gepersonaliseerde opvolging bij elke stap van het proces. Wij geloven dat een duidelijke, gestructureerde en menselijke begeleiding administratieve stress kan verminderen en de gebruikerservaring aanzienlijk kan verbeteren. Onze prioriteit is het aanbieden van een betrouwbare, discrete en georganiseerde dienst die in staat is te voldoen aan de werkelijke behoeften van onze klanten in een beveiligde digitale omgeving."
+        },
+        "s3": {
+            "label": "03 — Wat wij doen",
+            "title": "Onze Diensten",
+            "body": "Xpress Driving License begeleidt gebruikers bij verschillende administratieve procedures en diensten met betrekking tot het rijbewijs en Europese mobiliteit. Ons platform biedt onder meer:",
+            "items": {
+                "1": "Gepersonaliseerde begeleiding",
+                "2": "Veilige dossieropvolging",
+                "3": "Documentaire hulp",
+                "4": "Administratieve informatie aangepast per land",
+                "5": "Meertalige klantenondersteuning"
+            }
+        },
+        "s4": {
+            "label": "04 — Onze visie",
+            "title": "Een Europese Referentie",
+            "body": "Onze visie is een Europese referentie te worden in digitale hulp bij administratieve mobiliteitsprocedures en rijbewijzen. We willen een modern, innovatief en toegankelijk platform bouwen dat gebruikers effectief kan verbinden met betrouwbare en gestructureerde begeleidingsoplossingen. In een steeds digitalere wereld geloven wij dat het essentieel is snelle, transparante en gebruiksvriendelijke diensten aan te bieden, terwijl een hoog niveau van vertrouwelijkheid en menselijke hulp wordt gehandhaafd. Onze ambitie is de gebruikerservaring voortdurend te verbeteren dankzij technologie, innovatie en begeleiding van internationale kwaliteit."
+        },
+        "s5": {
+            "label": "05 — Onze waarden",
+            "title": "Wat Ons Drijft",
+            "body": "Bij Xpress Driving License zijn onze waarden gebaseerd op vertrouwen, vertrouwelijkheid, transparantie en kwaliteit van de dienstverlening.",
+            "items": {
+                "1": { "title": "Vertrouwen", "desc": "We respecteren elke gebruiker en garanderen een transparante en eerlijke relatie bij elke stap van het proces." },
+                "2": { "title": "Vertrouwelijkheid", "desc": "De veiligheid van informatie die via ons platform wordt doorgegeven is een absolute prioriteit." },
+                "3": { "title": "Transparantie", "desc": "We verstrekken duidelijke en nauwkeurige informatie over elke procedure en elke stap van de begeleiding." },
+                "4": { "title": "Kwaliteit van Dienst", "desc": "We werken dagelijks aan de verbetering van ons platform en bieden een steeds vloeiendere en professionelere ervaring." }
+            }
+        },
+        "s6": {
+            "label": "06 — Onze ervaring",
+            "title": "Een Bewezen Staat van Dienst",
+            "body": "Dankzij onze ervaring in administratieve begeleiding en digitale diensten met betrekking tot Europese mobiliteit hebben we een modern platform ontwikkeld dat is ontworpen om effectief te voldoen aan de behoeften van onze gebruikers. In de loop der tijd hebben we onze opvolgingsmethoden, onze klantenondersteuning en onze organisatie verbeterd om een vloeiendere, snellere en professionelere ervaring te bieden. Ons team werkt dagelijks met een aanpak gericht op efficiëntie, vertrouwelijkheid en gebruikerstevredenheid, en past zich aan de verschillende procedures en administratieve specificaties van de Europese landen aan. Deze ervaring stelt ons vandaag in staat gestructureerde begeleiding en gepersonaliseerde hulp te bieden aan een internationale klantenkring."
+        },
+        "stats": {
+            "licences": "Rijbewijzen Verwerkt",
+            "countries": "Landen Gedekt",
+            "success": "Slagingspercentage"
+        },
+        "cta": {
+            "title": "Klaar om te beginnen?",
+            "subtitle": "Sluit u aan bij meer dan 50.000 Europeanen die hun rijbewijs bij ons hebben verkregen.",
+            "button": "Mijn aanvraag starten"
+        }
+    },
+    "notFound": {
+        "title": "Pagina niet gevonden",
+        "subtitle": "De pagina die u zoekt bestaat niet of is verplaatst.",
+        "button": "Terug naar home"
+    },
+    "legal": {
+        "section": "Juridisch",
+        "privacy": {
+            "meta": "Privacybeleid — Express Driving Licence",
+            "title": "Privacybeleid",
+            "lastUpdated": "Laatste update: mei 2026",
+            "s1": {
+                "title": "1. Wie Wij Zijn",
+                "p1": "Express Driving Licence (\"wij\", \"ons\", \"onze\") beheert de website xpressdrivinglicense.com en biedt diensten voor rijbewijsaanvragen in heel Europa. Wij zijn de verwerkingsverantwoordelijke voor alle persoonlijke gegevens die via ons platform worden verzameld.",
+                "p2": "Voor privacygerelateerde vragen kunt u contact met ons opnemen via:"
+            },
+            "s2": {
+                "title": "2. Gegevens die Wij Verzamelen",
+                "intro": "Wij verzamelen de volgende categorieën persoonsgegevens wanneer u onze diensten gebruikt:",
+                "items": {
+                    "1": { "label": "Identiteitsgegevens", "value": "Voornaam, achternaam, geboortedatum, nationaliteit" },
+                    "2": { "label": "Contactgegevens", "value": "E-mailadres, telefoonnummer, postadres" },
+                    "3": { "label": "Identiteitsdocumenten", "value": "Foto's van uw identiteitskaart of paspoort, pasfoto, handtekeningfoto" },
+                    "4": { "label": "Rijbewijsgegevens", "value": "Gewenste rijbewijscategorie, informatie over bestaand rijbewijs" },
+                    "5": { "label": "Betalingsgegevens", "value": "Kaartgegevens (veilig verwerkt), bankoverschrijvingsinformatie" },
+                    "6": { "label": "Technische gegevens", "value": "IP-adres, browsertype, apparaatinformatie, cookies" },
+                    "7": { "label": "Gebruiksgegevens", "value": "Bezochte pagina's, voortgang van de aanvraag, tijdstempels" }
+                }
+            },
+            "s3": {
+                "title": "3. Hoe Wij Uw Gegevens Gebruiken",
+                "intro": "Wij verwerken uw persoonsgegevens voor de volgende doeleinden en op de volgende rechtsgrondslagen:",
+                "items": {
+                    "1": { "purpose": "Levering van onze dienst", "basis": "Uitvoering van overeenkomst", "detail": "Verwerking van uw rijbewijsaanvraag, verificatie van uw documenten en communicatie met de bevoegde nationale autoriteit namens u." },
+                    "2": { "purpose": "Betalingsverwerking", "basis": "Uitvoering van overeenkomst", "detail": "Veilige verwerking van uw betaling nadat uw aanvraag is goedgekeurd." },
+                    "3": { "purpose": "Communicatie met u", "basis": "Gerechtvaardigd belang / overeenkomst", "detail": "Verzenden van statusupdates, meldingen en reageren op uw vragen." },
+                    "4": { "purpose": "Wettelijke naleving", "basis": "Wettelijke verplichting", "detail": "Naleving van toepasselijke wetten en verordeningen en reageren op wettelijke verzoeken van autoriteiten." },
+                    "5": { "purpose": "Verbetering van ons platform", "basis": "Gerechtvaardigd belang", "detail": "Analyse van gebruikspatronen om de gebruikerservaring en servicekwaliteit te verbeteren." }
+                }
+            },
+            "s4": {
+                "title": "4. Met Wie Wij Uw Gegevens Delen",
+                "intro": "Wij verkopen uw persoonsgegevens niet. Wij kunnen ze uitsluitend met de volgende derden delen om onze diensten te leveren:",
+                "items": {
+                    "1": "Nationale rijbewijsautoriteit (FOD Mobiliteit en Openbare Werken) — voor officiële rijbewijsverwerking",
+                    "2": "Betalingsverwerkers — voor veilige kaart- en overboekingsverwerking",
+                    "3": "Documentopslagaanbieders — Vercel Blob, voor versleuteld documenthosting",
+                    "4": "E-mailaanbieders — voor het verzenden van transactionele meldingen",
+                    "5": "Authenticatieaanbieders — Clerk, voor veilig accountbeheer"
+                },
+                "note": "Alle derden zijn contractueel verplicht uw gegevens te beschermen in overeenstemming met de AVG."
+            },
+            "s5": {
+                "title": "5. Gegevensbewaring",
+                "intro": "Wij bewaren uw persoonsgegevens zo lang als nodig is om onze diensten te leveren en te voldoen aan onze wettelijke verplichtingen:",
+                "items": {
+                    "1": { "type": "Aanvraaggegevens", "period": "5 jaar vanaf de datum van uw aanvraag" },
+                    "2": { "type": "Identiteitsdocumenten", "period": "Verwijderd binnen 30 dagen na voltooiing van de aanvraag" },
+                    "3": { "type": "Betalingsgegevens", "period": "Zoals vereist door financiële regelgeving (doorgaans 7 jaar)" },
+                    "4": { "type": "Accountgegevens", "period": "Tot u verwijdering van uw account aanvraagt" },
+                    "5": { "type": "Technische logboeken", "period": "12 maanden" }
+                }
+            },
+            "s6": {
+                "title": "6. Uw Rechten (AVG)",
+                "intro": "Op grond van de Algemene Verordening Gegevensbescherming (AVG) heeft u de volgende rechten met betrekking tot uw persoonsgegevens:",
+                "items": {
+                    "1": { "right": "Recht op inzage", "desc": "Vraag een kopie op van de gegevens die wij over u hebben." },
+                    "2": { "right": "Recht op rectificatie", "desc": "Vraag correctie van onjuiste of onvolledige gegevens aan." },
+                    "3": { "right": "Recht op wissing", "desc": "Vraag verwijdering van uw gegevens aan (met inachtneming van wettelijke verplichtingen)." },
+                    "4": { "right": "Recht op gegevensoverdraagbaarheid", "desc": "Ontvang uw gegevens in een gestructureerd, machineleesbaar formaat." },
+                    "5": { "right": "Recht op beperking", "desc": "Vraag ons het gebruik van uw gegevens in bepaalde omstandigheden te beperken." },
+                    "6": { "right": "Recht van bezwaar", "desc": "Maak bezwaar tegen verwerking op basis van gerechtvaardigde belangen." }
+                },
+                "contact": "Om deze rechten uit te oefenen, neem contact met ons op via contact@xpressdrivinglicense.com. Wij zullen binnen 30 dagen reageren. U heeft ook het recht een klacht in te dienen bij de Gegevensbeschermingsautoriteit (GBA)."
+            },
+            "s7": {
+                "title": "7. Cookies",
+                "intro": "Wij gebruiken de volgende soorten cookies op onze website:",
+                "items": {
+                    "1": { "type": "Strikt noodzakelijk", "desc": "Essentieel voor het functioneren van de website. Kunnen niet worden uitgeschakeld. Bevat authenticatie- en sessiecookies." },
+                    "2": { "type": "Functioneel", "desc": "Onthouden uw voorkeuren (taal, regio) om uw ervaring te personaliseren." },
+                    "3": { "type": "Analytisch", "desc": "Helpen ons begrijpen hoe bezoekers onze site gebruiken zodat we deze kunnen verbeteren. Gegevens worden geanonimiseerd." }
+                }
+            },
+            "s8": {
+                "title": "8. Beveiliging",
+                "body": "Wij implementeren industriestandaard beveiligingsmaatregelen om uw persoonsgegevens te beschermen, waaronder AES-256-versleuteling voor opgeslagen documenten, TLS-versleuteling voor gegevens in transit, strenge toegangscontroles en regelmatige beveiligingsaudits."
+            },
+            "s9": {
+                "title": "9. Internationale Overdrachten",
+                "body": "Sommige van onze dienstverleners kunnen gegevens buiten de Europese Economische Ruimte (EER) verwerken. In dat geval zorgen wij voor passende waarborgen, zoals Standaard Contractuele Clausules goedgekeurd door de Europese Commissie."
+            },
+            "s10": {
+                "title": "10. Contact en Updates",
+                "p1": "Wij kunnen dit Privacybeleid van tijd tot tijd bijwerken. Wij zullen u informeren over wezenlijke wijzigingen per e-mail of via een prominente kennisgeving op onze website.",
+                "p2": "Voor vragen of zorgen over dit beleid kunt u contact opnemen via:"
+            }
+        },
+        "terms": {
+            "meta": "Gebruiksvoorwaarden — Express Driving Licence",
+            "title": "Gebruiksvoorwaarden",
+            "lastUpdated": "Laatste update: mei 2026 — Lees deze voorwaarden zorgvuldig voordat u onze diensten gebruikt.",
+            "s1": {
+                "title": "1. Acceptatie van Voorwaarden",
+                "p1": "Door toegang te krijgen tot of gebruik te maken van het Express Driving Licence platform (\"Dienst\"), gaat u akkoord met deze Gebruiksvoorwaarden (\"Voorwaarden\"). Als u niet akkoord gaat met deze Voorwaarden, mag u onze Dienst niet gebruiken.",
+                "p2": "Deze Voorwaarden vormen een juridisch bindende overeenkomst tussen u en Express Driving Licence. Wij behouden ons het recht voor deze Voorwaarden op elk moment te wijzigen."
+            },
+            "s2": {
+                "title": "2. Beschrijving van de Dienst",
+                "intro": "Express Driving Licence biedt een online platform om individuen te helpen bij het aanvragen van officieel gecertificeerde rijbewijzen in België en Europa. Onze diensten omvatten:",
+                "items": {
+                    "1": "Verwerking van rijbewijsaanvragen namens u",
+                    "2": "Verificatie van ingediende identiteitsdocumenten",
+                    "3": "Verbinding met de bevoegde nationale autoriteit voor officiële rijbewijsverwerking",
+                    "4": "Levering van rijbewijzen naar adressen in 28 Europese landen",
+                    "5": "Verstrekking van statusupdates en klantenondersteuning"
+                },
+                "warning": "Belangrijk: Wij fungeren als verwerkings- en facilitatiedienst. De definitieve goedkeuring van elke rijbewijsaanvraag berust uitsluitend bij de bevoegde nationale autoriteit. Wij garanderen geen goedkeuring."
+            },
+            "s3": {
+                "title": "3. Geschiktheid",
+                "intro": "Om onze Dienst te gebruiken, moet u:",
+                "items": {
+                    "1": "Minimaal 17 jaar oud zijn (of de minimale wettelijke rijleeftijd in uw land)",
+                    "2": "Inwoner zijn van een van de 28 Europese landen die wij bedienen",
+                    "3": "Nauwkeurige, volledige en waarheidsgetrouwe informatie in uw aanvraag verstrekken",
+                    "4": "Een geldig e-mailadres hebben en telefonisch bereikbaar zijn",
+                    "5": "Geen lopende aanvraag hebben voor dezelfde rijbewijscategorie"
+                }
+            },
+            "s4": {
+                "title": "4. Aanvraagproces en Documenten",
+                "intro": "Bij het indienen van een aanvraag gaat u akkoord met het:",
+                "items": {
+                    "1": "Verstrekken van een duidelijke 4×4 pasfoto met witte achtergrond",
+                    "2": "Indienen van een leesbare foto van uw geldige nationaal identiteitsdocument (ID-kaart of paspoort)",
+                    "3": "Verstrekken van een duidelijke foto van uw handgeschreven handtekening op wit papier",
+                    "4": "Zorgen dat alle ingediende documenten authentiek en ongewijzigd zijn",
+                    "5": "Accepteren dat het indienen van frauduleuze documenten een strafbaar feit is"
+                },
+                "note": "Ons team beoordeelt uw documenten en informeert u per e-mail over de uitkomst. Als aanvullende informatie nodig is, nemen wij contact met u op voordat wij verdergaan."
+            },
+            "s5": {
+                "title": "5. Kosten en Betaling",
+                "intro": "Onze servicekosten worden weergegeven tijdens het beoordelingsproces van de aanvraag. Betaling is pas vereist nadat uw aanvraag is beoordeeld en goedgekeurd door ons team.",
+                "items": {
+                    "1": { "title": "Geaccepteerde betaalmethoden", "detail": "Visa, Mastercard, American Express (met 3D Secure-verificatie) en bankoverschrijving." },
+                    "2": { "title": "Valuta", "detail": "Betalingen worden verwerkt in de valuta die wordt weergegeven op uw betalingspagina (EUR, GBP of USD)." },
+                    "3": { "title": "Betalingsbeveiliging", "detail": "Alle kaartbetalingen zijn beveiligd met 3D Secure-technologie. Wij slaan uw volledige kaartgegevens niet op." },
+                    "4": { "title": "Facturatie", "detail": "Een ontvangstbewijs wordt na succesvolle betaling naar uw geregistreerde e-mailadres gestuurd." }
+                }
+            },
+            "s6": {
+                "title": "6. Annuleringen en Terugbetalingen",
+                "items": {
+                    "1": { "title": "Voor betaling", "detail": "U kunt uw aanvraag op elk moment voor betaling intrekken zonder kosten." },
+                    "2": { "title": "Aanvraag afgewezen door de autoriteit", "detail": "Als de bevoegde nationale autoriteit uw aanvraag na betaling afwijst, nemen wij contact met u op om het probleem op te lossen of een volledige terugbetaling te verstrekken." },
+                    "3": { "title": "Frauduleuze aanvragen", "detail": "Er wordt geen terugbetaling gedaan als uw aanvraag wordt afgewezen vanwege frauduleuze, onvolledige of onjuiste informatie die door u is verstrekt." },
+                    "4": { "title": "Na aanvang van de verwerking", "detail": "Zodra uw aanvraag bij de bevoegde nationale autoriteit is ingediend, is annulering mogelijk niet meer mogelijk. Neem onmiddellijk contact op via contact@xpressdrivinglicense.com." }
+                }
+            },
+            "s7": {
+                "title": "7. Verboden Gebruik",
+                "intro": "U mag onze Dienst niet gebruiken om:",
+                "items": {
+                    "1": "Valse, misleidende of frauduleuze informatie of documenten in te dienen",
+                    "2": "Een rijbewijs aan te vragen namens een andere persoon zonder hun uitdrukkelijke toestemming",
+                    "3": "Wettelijke of regelgevende vereisten met betrekking tot rijbewijzen te omzeilen",
+                    "4": "Te proberen enig deel van ons platform te manipuleren of te hacken",
+                    "5": "Deel te nemen aan activiteiten die toepasselijke wetten of regelgeving schenden"
+                },
+                "note": "Wij behouden ons het recht voor accounts te beëindigen en frauduleuze activiteiten te melden bij de bevoegde autoriteiten."
+            },
+            "s8": {
+                "title": "8. Beperking van Aansprakelijkheid",
+                "intro": "Voor zover maximaal toegestaan door de wet, is Express Driving Licence niet aansprakelijk voor:",
+                "items": {
+                    "1": "Afwijzing van een aanvraag door de bevoegde nationale autoriteit om redenen buiten onze controle",
+                    "2": "Vertragingen veroorzaakt door nationale autoriteiten, postdiensten of externe aanbieders",
+                    "3": "Onnauwkeurigheden als gevolg van onjuiste informatie verstrekt door de aanvrager",
+                    "4": "Indirecte, incidentele of gevolgschade voortvloeiend uit gebruik van onze Dienst",
+                    "5": "Gegevensverlies door omstandigheden buiten onze redelijke controle"
+                },
+                "note": "Onze totale aansprakelijkheid jegens u overschrijdt niet het bedrag dat u voor de betreffende aanvraag heeft betaald."
+            },
+            "s9": {
+                "title": "9. Toepasselijk Recht",
+                "p1": "Deze Voorwaarden worden beheerst door de wetten van Engeland en Wales. Geschillen vallen onder de exclusieve jurisdictie van de rechtbanken van Engeland en Wales.",
+                "p2": "Als u een consument bent die in de Europese Unie woont, kunt u geschillen ook voorleggen aan het EU Online Dispute Resolution platform op ec.europa.eu/odr."
+            },
+            "s10": {
+                "title": "10. Contact",
+                "intro": "Als u vragen heeft over deze Gebruiksvoorwaarden, neem dan contact met ons op:"
+            }
+        },
+        "mentions": {
+            "meta": "Juridische Vermeldingen — Express Driving Licence",
+            "title": "Juridische Vermeldingen",
+            "subtitle": "Verplichte informatie vereist door de toepasselijke wetgeving.",
+            "publisher": {
+                "title": "Uitgever",
+                "companyName": "Bedrijfsnaam",
+                "legalForm": "Rechtsvorm",
+                "legalFormValue": "Private Limited Company",
+                "address": "Geregistreerd adres",
+                "addressValue": "Verenigd Koninkrijk",
+                "email": "E-mail",
+                "website": "Website"
+            },
+            "pubDir": {
+                "title": "Publicatieverantwoordelijke",
+                "body": "De publicatieverantwoordelijke is de wettelijke vertegenwoordiger van Express Driving Licence. Voor vragen kunt u contact opnemen via:"
+            },
+            "hosting": {
+                "title": "Hosting",
+                "provider": "Hostingprovider",
+                "address": "Adres",
+                "addressValue": "440 N Barranca Ave #4133, Covina, CA 91723, USA",
+                "website": "Website",
+                "note": "De website en alle bijbehorende gegevens worden gehost op de infrastructuur van Vercel, in overeenstemming met de AVG-vereisten voor gegevensresidentie."
+            },
+            "contact": {
+                "title": "Contact",
+                "note": "Wij streven ernaar alle vragen binnen 3 werkdagen te beantwoorden."
+            },
+            "ip": {
+                "title": "Intellectueel Eigendom",
+                "p1": "Alle inhoud op deze website is exclusief eigendom van Express Driving Licence en wordt beschermd door toepasselijke intellectuele eigendomswetten.",
+                "p2": "Ongeautoriseerde reproductie, verspreiding of gebruik van inhoud van deze website is strikt verboden zonder voorafgaande schriftelijke toestemming van Express Driving Licence."
+            },
+            "law": {
+                "title": "Toepasselijk Recht en Jurisdictie",
+                "body": "Deze website wordt beheerst door de wetten van Engeland en Wales. Geschillen met betrekking tot het gebruik van deze website worden onderworpen aan de exclusieve jurisdictie van de rechtbanken van Engeland en Wales."
+            },
+            "mediation": {
+                "title": "Bemiddeling en Geschillenbeslechting",
+                "p1": "In geval van een geschil kunt u rechtstreeks contact met ons opnemen via contact@xpressdrivinglicense.com voor een minnelijke schikking.",
+                "p2": "Als consument wonend in de Europese Unie kunt u ook het EU Online Dispute Resolution platform gebruiken: ec.europa.eu/odr"
+            }
+        }
+    }
+}
