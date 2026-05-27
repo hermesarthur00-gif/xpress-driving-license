@@ -45,6 +45,9 @@
             "subtitle": "Fini les files d'attente. Faites votre demande en ligne en quelques minutes et recevez votre permis de conduire certifié par l'ANTS via le réseau UECATIS directement chez vous — partout en Europe.",
             "ctaPrimary": "Faire une Demande",
             "ctaSecondary": "Voir Comment Ça Marche",
+            "statClients": "Clients Satisfaits",
+            "statAvailable": "Disponible",
+            "statVerified": "Vérifié",
             "cardFront": "PERMIS DE CONDUIRE",
             "cardCountry": "République Française",
             "cardHolder": "Votre Nom Ici",
@@ -54,6 +57,7 @@
             "cardCategories": "Catégories"
         },
         "howItWorks": {
+            "preTitle": "Processus",
             "title": "Comment Ça Marche",
             "subtitle": "Quatre étapes simples pour obtenir votre permis vérifié",
             "steps": {
@@ -76,6 +80,7 @@
             }
         },
         "features": {
+            "preTitle": "Pourquoi nous",
             "title": "Pourquoi Choisir Express Driving Licence ?",
             "subtitle": "Tout ce qu'il vous faut pour une demande de permis simple et sereine",
             "items": {
@@ -116,6 +121,7 @@
             "countriesLabel": "Pays Couverts"
         },
         "testimonials": {
+            "preTitle": "Avis",
             "title": "Ce Que Disent Nos Clients",
             "subtitle": "Des milliers de conducteurs satisfaits à travers l'Europe",
             "items": {
@@ -140,6 +146,7 @@
             }
         },
         "faq": {
+            "preTitle": "FAQ",
             "title": "Questions Fréquentes",
             "subtitle": "Tout ce que vous devez savoir sur notre service",
             "items": {

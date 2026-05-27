@@ -55,7 +55,7 @@ export default function LandingFAQ() {
             <div className="max-w-2xl mx-auto">
                 <div className="text-center mb-12 space-y-3">
                     <p className="text-xs font-mono uppercase tracking-widest text-xdl-violet/70">
-                        FAQ
+                        {t("preTitle")}
                     </p>
                     <h2 className="text-3xl md:text-4xl font-bold text-xdl-text">
                         {t("title")}

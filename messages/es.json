@@ -45,6 +45,9 @@
             "subtitle": "Sin colas. Solicítalo online en minutos y recibe tu carné de conducir homologado por la DGT a través de la red UECATIS directamente en tu domicilio — en cualquier lugar de Europa.",
             "ctaPrimary": "Solicitar Ahora",
             "ctaSecondary": "Ver Cómo Funciona",
+            "statClients": "Clientes Satisfechos",
+            "statAvailable": "Disponible",
+            "statVerified": "Verificado",
             "cardFront": "PERMISO DE CONDUCCIÓN",
             "cardCountry": "Reino de España",
             "cardHolder": "Tu Nombre Aquí",
@@ -54,6 +57,7 @@
             "cardCategories": "Categorías"
         },
         "howItWorks": {
+            "preTitle": "Proceso",
             "title": "Cómo Funciona",
             "subtitle": "Cuatro sencillos pasos para obtener tu carné verificado",
             "steps": {
@@ -76,6 +80,7 @@
             }
         },
         "features": {
+            "preTitle": "Por qué nosotros",
             "title": "¿Por Qué Elegir Express Driving Licence?",
             "subtitle": "Todo lo que necesitas para una solicitud de carné sencilla y sin estrés",
             "items": {
@@ -116,6 +121,7 @@
             "countriesLabel": "Países Cubiertos"
         },
         "testimonials": {
+            "preTitle": "Reseñas",
             "title": "Lo Que Dicen Nuestros Clientes",
             "subtitle": "Miles de conductores satisfechos en toda Europa",
             "items": {
@@ -140,6 +146,7 @@
             }
         },
         "faq": {
+            "preTitle": "FAQ",
             "title": "Preguntas Frecuentes",
             "subtitle": "Todo lo que necesitas saber sobre nuestro servicio",
             "items": {

@@ -45,6 +45,9 @@
             "subtitle": "Niente più code. Fai domanda online in pochi minuti e ricevi la tua patente di guida certificata dalla Motorizzazione Civile tramite la rete UECATIS direttamente a casa tua — ovunque in Europa.",
             "ctaPrimary": "Fai Domanda",
             "ctaSecondary": "Scopri Come Funziona",
+            "statClients": "Clienti Soddisfatti",
+            "statAvailable": "Disponibile",
+            "statVerified": "Verificato",
             "cardFront": "PATENTE DI GUIDA",
             "cardCountry": "Repubblica Italiana",
             "cardHolder": "Il Tuo Nome Qui",
@@ -54,6 +57,7 @@
             "cardCategories": "Categorie"
         },
         "howItWorks": {
+            "preTitle": "Processo",
             "title": "Come Funziona",
             "subtitle": "Quattro semplici passaggi per ottenere la tua patente verificata",
             "steps": {
@@ -76,6 +80,7 @@
             }
         },
         "features": {
+            "preTitle": "Perché noi",
             "title": "Perché Scegliere Express Driving Licence?",
             "subtitle": "Tutto ciò che ti serve per una richiesta di patente semplice e senza stress",
             "items": {
@@ -116,6 +121,7 @@
             "countriesLabel": "Paesi Coperti"
         },
         "testimonials": {
+            "preTitle": "Recensioni",
             "title": "Cosa Dicono i Nostri Clienti",
             "subtitle": "Migliaia di automobilisti soddisfatti in tutta Europa",
             "items": {
@@ -140,6 +146,7 @@
             }
         },
         "faq": {
+            "preTitle": "FAQ",
             "title": "Domande Frequenti",
             "subtitle": "Tutto quello che devi sapere sul nostro servizio",
             "items": {

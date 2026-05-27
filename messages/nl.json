@@ -45,6 +45,9 @@
             "subtitle": "Geen wachtrijen meer. Vraag online aan in minuten en ontvang uw RDW-gecertificeerd rijbewijs via het UECATIS-netwerk rechtstreeks thuis — overal in Europa.",
             "ctaPrimary": "Nu Aanvragen",
             "ctaSecondary": "Bekijk Hoe Het Werkt",
+            "statClients": "Tevreden Klanten",
+            "statAvailable": "Beschikbaar",
+            "statVerified": "Geverifieerd",
             "cardFront": "RIJBEWIJS",
             "cardCountry": "Koninkrijk der Nederlanden",
             "cardHolder": "Uw Naam Hier",
@@ -54,6 +57,7 @@
             "cardCategories": "Categorieën"
         },
         "howItWorks": {
+            "preTitle": "Werkwijze",
             "title": "Hoe Het Werkt",
             "subtitle": "Vier eenvoudige stappen naar uw geverifieerd rijbewijs",
             "steps": {
@@ -76,6 +80,7 @@
             }
         },
         "features": {
+            "preTitle": "Waarom wij",
             "title": "Waarom Express Driving Licence Kiezen?",
             "subtitle": "Alles wat u nodig heeft voor een vlotte, stressvrije rijbewijsaanvraag",
             "items": {
@@ -116,6 +121,7 @@
             "countriesLabel": "Landen Gedekt"
         },
         "testimonials": {
+            "preTitle": "Beoordelingen",
             "title": "Wat Onze Klanten Zeggen",
             "subtitle": "Duizenden tevreden bestuurders in heel Europa",
             "items": {
@@ -140,6 +146,7 @@
             }
         },
         "faq": {
+            "preTitle": "FAQ",
             "title": "Veelgestelde Vragen",
             "subtitle": "Alles wat u moet weten over onze service",
             "items": {

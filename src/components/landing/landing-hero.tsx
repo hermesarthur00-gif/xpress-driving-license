@@ -30,12 +30,19 @@ function LicenseImageCard() {
 
     const code = LOCALE_TO_COUNTRY[locale] ?? "uk";
 
+    const handleClick = () => {
+        if (typeof window !== "undefined" && window.matchMedia("(hover: none)").matches) {
+            setFlipped((prev) => !prev);
+        }
+    };
+
     return (
         <div
-            className="xdl-flip-card w-full max-w-sm mx-auto"
+            className="xdl-flip-card w-full max-w-sm mx-auto cursor-pointer"
             style={{ height: "220px" }}
             onMouseEnter={() => setFlipped(true)}
             onMouseLeave={() => setFlipped(false)}
+            onClick={handleClick}
         >
             <div
                 className="xdl-flip-inner"
@@ -204,9 +211,9 @@ export default function LandingHero() {
     const t = useTranslations("landing.hero");
 
     const quickStats = [
-        { value: "50k+", label: "Clients" },
-        { value: "98%", label: "Success" },
-        { value: "28", label: "Countries" },
+        { value: "50k+",   label: t("statClients") },
+        { value: "24h/24", label: t("statAvailable") },
+        { value: "100%",   label: t("statVerified") },
     ];
 
     return (
@@ -282,9 +289,6 @@ export default function LandingHero() {
                         <div className="absolute inset-8 bg-linear-to-r from-xdl-cyan/8 to-xdl-violet/8 rounded-3xl blur-3xl xdl-glow-pulse" />
                         <div className="relative w-full max-w-sm xdl-float">
                             <LicenseImageCard />
-                            <p className="text-center text-[11px] text-xdl-text/25 mt-2">
-                                Hover to flip · Officially Certified
-                            </p>
                         </div>
                     </div>
                 </div>

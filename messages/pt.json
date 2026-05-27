@@ -45,6 +45,9 @@
             "subtitle": "Sem filas de espera. Candidate-se online em minutos e receba a sua carta de condução certificada pelo IMT através da rede UECATIS diretamente na sua morada — em qualquer parte da Europa.",
             "ctaPrimary": "Candidatar-me",
             "ctaSecondary": "Ver Como Funciona",
+            "statClients": "Clientes Satisfeitos",
+            "statAvailable": "Disponível",
+            "statVerified": "Verificado",
             "cardFront": "CARTA DE CONDUÇÃO",
             "cardCountry": "República Portuguesa",
             "cardHolder": "O Seu Nome Aqui",
@@ -54,6 +57,7 @@
             "cardCategories": "Categorias"
         },
         "howItWorks": {
+            "preTitle": "Processo",
             "title": "Como Funciona",
             "subtitle": "Quatro passos simples para obter a sua carta verificada",
             "steps": {
@@ -76,6 +80,7 @@
             }
         },
         "features": {
+            "preTitle": "Porquê nós",
             "title": "Porquê Escolher a Express Driving Licence?",
             "subtitle": "Tudo o que precisa para uma candidatura simples e sem stress",
             "items": {
@@ -116,6 +121,7 @@
             "countriesLabel": "Países Abrangidos"
         },
         "testimonials": {
+            "preTitle": "Avaliações",
             "title": "O Que Dizem os Nossos Clientes",
             "subtitle": "Milhares de condutores satisfeitos em toda a Europa",
             "items": {
@@ -140,6 +146,7 @@
             }
         },
         "faq": {
+            "preTitle": "FAQ",
             "title": "Perguntas Frequentes",
             "subtitle": "Tudo o que precisa de saber sobre o nosso serviço",
             "items": {

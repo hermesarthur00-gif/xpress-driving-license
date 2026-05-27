@@ -45,6 +45,9 @@
             "subtitle": "Skip the queues. Apply online in minutes and receive your DVLA-verified UK driving licence delivered straight to your door — anywhere in Europe.",
             "ctaPrimary": "Apply Now",
             "ctaSecondary": "See How It Works",
+            "statClients": "Happy Clients",
+            "statAvailable": "Available",
+            "statVerified": "Verified",
             "cardFront": "DRIVING LICENCE",
             "cardCountry": "United Kingdom of Great Britain and Northern Ireland",
             "cardHolder": "Your Name Here",
@@ -54,6 +57,7 @@
             "cardCategories": "Categories"
         },
         "howItWorks": {
+            "preTitle": "Process",
             "title": "How It Works",
             "subtitle": "Four simple steps to your verified driving licence",
             "steps": {
@@ -76,6 +80,7 @@
             }
         },
         "features": {
+            "preTitle": "Why us",
             "title": "Why Choose Express Driving Licence?",
             "subtitle": "Everything you need for a smooth, confident licence application",
             "items": {
@@ -116,6 +121,7 @@
             "countriesLabel": "Countries Covered"
         },
         "testimonials": {
+            "preTitle": "Reviews",
             "title": "What Our Clients Say",
             "subtitle": "Thousands of satisfied drivers across Europe",
             "items": {
@@ -140,6 +146,7 @@
             }
         },
         "faq": {
+            "preTitle": "FAQ",
             "title": "Frequently Asked Questions",
             "subtitle": "Everything you need to know about our service",
             "items": {

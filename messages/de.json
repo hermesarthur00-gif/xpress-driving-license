@@ -45,6 +45,9 @@
             "subtitle": "Keine langen Wartezeiten. Beantragen Sie online in Minuten und erhalten Sie Ihren durch das KBA über das UECATIS-Netzwerk zertifizierten Führerschein direkt an Ihre Adresse — überall in Europa.",
             "ctaPrimary": "Jetzt Beantragen",
             "ctaSecondary": "So funktioniert's",
+            "statClients": "Zufriedene Kunden",
+            "statAvailable": "Verfügbar",
+            "statVerified": "Verifiziert",
             "cardFront": "FÜHRERSCHEIN",
             "cardCountry": "Bundesrepublik Deutschland",
             "cardHolder": "Ihr Name Hier",
@@ -54,6 +57,7 @@
             "cardCategories": "Klassen"
         },
         "howItWorks": {
+            "preTitle": "Ablauf",
             "title": "So Funktioniert's",
             "subtitle": "Vier einfache Schritte zu Ihrem verifizierten Führerschein",
             "steps": {
@@ -76,6 +80,7 @@
             }
         },
         "features": {
+            "preTitle": "Warum wir",
             "title": "Warum Express Driving Licence Wählen?",
             "subtitle": "Alles, was Sie für eine reibungslose Führerscheinbeantragung benötigen",
             "items": {
@@ -116,6 +121,7 @@
             "countriesLabel": "Abgedeckte Länder"
         },
         "testimonials": {
+            "preTitle": "Bewertungen",
             "title": "Was Unsere Kunden Sagen",
             "subtitle": "Tausende zufriedene Fahrer in ganz Europa",
             "items": {
@@ -140,6 +146,7 @@
             }
         },
         "faq": {
+            "preTitle": "FAQ",
             "title": "Häufig Gestellte Fragen",
             "subtitle": "Alles, was Sie über unseren Service wissen müssen",
             "items": {

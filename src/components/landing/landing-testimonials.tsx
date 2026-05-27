@@ -34,7 +34,7 @@ export default function LandingTestimonials() {
             <div className="max-w-6xl mx-auto">
                 <div className="text-center mb-16 space-y-3">
                     <p className="text-xs font-mono uppercase tracking-widest text-xdl-cyan/60">
-                        Reviews
+                        {t("preTitle")}
                     </p>
                     <h2 className="text-3xl md:text-4xl font-bold text-xdl-text">
                         {t("title")}

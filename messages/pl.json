@@ -45,6 +45,9 @@
             "subtitle": "Koniec z kolejkami. Złóż wniosek online w kilka minut i otrzymaj prawo jazdy zatwierdzone przez CEPiK za pośrednictwem sieci UECATIS prosto pod swój adres — gdziekolwiek w Europie.",
             "ctaPrimary": "Złóż Wniosek",
             "ctaSecondary": "Zobacz Jak To Działa",
+            "statClients": "Zadowolonych Klientów",
+            "statAvailable": "Dostępny",
+            "statVerified": "Zweryfikowany",
             "cardFront": "PRAWO JAZDY",
             "cardCountry": "Rzeczpospolita Polska",
             "cardHolder": "Twoje Imię i Nazwisko",
@@ -54,6 +57,7 @@
             "cardCategories": "Kategorie"
         },
         "howItWorks": {
+            "preTitle": "Proces",
             "title": "Jak To Działa",
             "subtitle": "Cztery proste kroki do zweryfikowanego prawa jazdy",
             "steps": {
@@ -76,6 +80,7 @@
             }
         },
         "features": {
+            "preTitle": "Dlaczego my",
             "title": "Dlaczego Wybrać Express Driving Licence?",
             "subtitle": "Wszystko, czego potrzebujesz do sprawnego i bezstresowego wniosku o prawo jazdy",
             "items": {
@@ -116,6 +121,7 @@
             "countriesLabel": "Obsługiwanych Krajów"
         },
         "testimonials": {
+            "preTitle": "Opinie",
             "title": "Co Mówią Nasi Klienci",
             "subtitle": "Tysiące zadowolonych kierowców w całej Europie",
             "items": {
@@ -140,6 +146,7 @@
             }
         },
         "faq": {
+            "preTitle": "FAQ",
             "title": "Często Zadawane Pytania",
             "subtitle": "Wszystko, co musisz wiedzieć o naszej usłudze",
             "items": {
