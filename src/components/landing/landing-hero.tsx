@@ -48,7 +48,10 @@ function LicenseImageCard() {
                 style={{ height: "220px" }}
                 onClick={() => setFlipped((prev) => !prev)}
             >
-                <div className="xdl-flip-inner" data-flipped={flipped ? "true" : "false"}>
+                <div
+                    className="xdl-flip-inner"
+                    data-flipped={flipped ? "true" : "false"}
+                >
                     <div className="xdl-flip-front rounded-2xl overflow-hidden border border-xdl-cyan/30 shadow-2xl shadow-xdl-cyan/10">
                         <div className="relative w-full h-full">
                             <Image
@@ -79,8 +82,12 @@ function LicenseImageCard() {
         <div
             className="xdl-flip-card w-full max-w-sm mx-auto cursor-pointer"
             style={{ height: "220px" }}
-            onPointerEnter={(e) => { if (e.pointerType === "mouse") setFlipped(true); }}
-            onPointerLeave={(e) => { if (e.pointerType === "mouse") setFlipped(false); }}
+            onPointerEnter={(e) => {
+                if (e.pointerType === "mouse") setFlipped(true);
+            }}
+            onPointerLeave={(e) => {
+                if (e.pointerType === "mouse") setFlipped(false);
+            }}
         >
             <div
                 className="xdl-flip-inner"
@@ -249,9 +256,9 @@ export default function LandingHero() {
     const t = useTranslations("landing.hero");
 
     const quickStats = [
-        { value: "50k+",   label: t("statClients") },
+        { value: "50k+", label: t("statClients") },
         { value: "24h/24", label: t("statAvailable") },
-        { value: "100%",   label: t("statVerified") },
+        { value: "100%", label: t("statVerified") },
     ];
 
     return (
@@ -287,8 +294,11 @@ export default function LandingHero() {
                         {/* Quick stats */}
                         <div className="flex gap-8">
                             {quickStats.map((s) => (
-                                <div key={s.label}>
-                                    <p className="text-2xl font-bold text-xdl-cyan">
+                                <div
+                                    key={s.label}
+                                    className="border border-xdl-cyan/40 p-2 rounded-lg"
+                                >
+                                    <p className="text-xl lg:text-2xl font-bold text-xdl-cyan">
                                         {s.value}
                                     </p>
                                     <p className="text-xs text-xdl-text/45 mt-0.5">
