@@ -317,30 +317,53 @@
             "title": "Chi siamo — Express Driving Licence"
         },
         "hero": {
-            "badge": "La Nostra Storia",
-            "title": "Patente di Guida",
-            "titleHighlight": "Semplificata",
-            "subtitle": "Colleghiamo gli europei con la loro autorità nazionale di rilascio delle patenti — in modo rapido, sicuro e senza l'incubo della burocrazia."
+            "badge": "Chi siamo",
+            "title": "Express Driving",
+            "titleHighlight": "Licence",
+            "subtitle": "Una piattaforma europea specializzata nell'assistenza e nel supporto amministrativo per le procedure di mobilità e patente di guida in tutta Europa."
         },
-        "mission": {
-            "label": "La Nostra Missione",
-            "title": "Semplificare l'accesso alle patenti di guida ufficiali",
-            "body": "Express Driving Licence è stato creato per rimuovere le barriere tra i cittadini e la loro autorità nazionale di rilascio delle patenti. Che tu ti sia trasferito, abbia perso la patente o abbia bisogno di una sostituzione, gestiamo l'intero processo — dalla raccolta dei documenti alla presentazione ufficiale tramite la Motorizzazione Civile e UECATIS."
+        "s1": {
+            "label": "01 — Chi siamo",
+            "title": "Una Piattaforma Europea Moderna",
+            "body": "Xpress Driving License è una piattaforma europea specializzata nell'assistenza e nel supporto amministrativo per le procedure di mobilità e patente di guida in tutta Europa. Il nostro obiettivo è offrire agli utenti una soluzione moderna, strutturata e accessibile, capace di semplificare procedure spesso lunghe, complesse e stressanti. Grazie a un team esperto e a un approccio orientato al servizio, forniamo una guida personalizzata, un monitoraggio sicuro e un'assistenza su misura per ogni situazione. Oggi la nostra piattaforma assiste utenti provenienti da diversi paesi europei, con assoluta priorità alla riservatezza, alla reattività e alla qualità del servizio offerto."
         },
-        "values": {
-            "label": "I Nostri Valori",
-            "official": {
-                "title": "Ufficiale e Certificato",
-                "desc": "Ogni patente viene elaborata tramite la Motorizzazione Civile e la rete UECATIS. Nessuna zona grigia, nessuna scorciatoia."
-            },
-            "secure": {
-                "title": "Sicurezza by Design",
-                "desc": "I tuoi documenti e dati personali sono protetti con crittografia di livello bancario e non vengono mai condivisi con terze parti."
-            },
-            "human": {
-                "title": "Supporto Umano",
-                "desc": "Il nostro team è disponibile in ogni fase della tua domanda — persone reali, nessun vicolo cieco automatizzato."
+        "s2": {
+            "label": "02 — La nostra missione",
+            "title": "Semplificare le Procedure",
+            "body": "La nostra missione è rendere le procedure amministrative legate alla patente di guida più semplici, più accessibili e meglio supportate per gli utenti in tutta Europa. Vogliamo offrire un'esperienza moderna ed efficiente attraverso una piattaforma intuitiva, un supporto reattivo e un monitoraggio personalizzato a ogni fase del processo. Crediamo che un supporto chiaro, strutturato e umano riduca lo stress amministrativo e migliori notevolmente l'esperienza degli utenti. La nostra priorità è fornire un servizio affidabile, discreto e organizzato, capace di rispondere alle reali esigenze dei nostri clienti in un ambiente digitale sicuro."
+        },
+        "s3": {
+            "label": "03 — Cosa facciamo",
+            "title": "I Nostri Servizi",
+            "body": "Xpress Driving License assiste gli utenti in varie procedure amministrative e servizi legati alla patente di guida e alla mobilità europea. Offriamo anche un moderno portale clienti che consente agli utenti di seguire l'avanzamento delle loro procedure, ricevere notifiche e accedere facilmente alle loro informazioni. Il nostro obiettivo è offrire un'esperienza fluida, rapida e professionale a ogni utente.",
+            "items": {
+                "1": "Guida personalizzata",
+                "2": "Monitoraggio sicuro dei fascicoli",
+                "3": "Assistenza documentale",
+                "4": "Informazioni amministrative specifiche per paese",
+                "5": "Assistenza clienti multilingue"
             }
+        },
+        "s4": {
+            "label": "04 — La nostra visione",
+            "title": "Un Riferimento Europeo",
+            "body": "La nostra visione è diventare un riferimento europeo nell'assistenza digitale per le procedure amministrative di mobilità e patente di guida. Vogliamo costruire una piattaforma moderna, innovativa e accessibile, capace di connettere efficacemente gli utenti con soluzioni di supporto affidabili e strutturate. In un mondo sempre più digitale, crediamo sia essenziale offrire servizi rapidi, trasparenti e facili da usare, mantenendo al contempo un alto livello di riservatezza e assistenza umana. La nostra ambizione è migliorare continuamente l'esperienza utente attraverso la tecnologia, l'innovazione e un supporto di qualità internazionale."
+        },
+        "s5": {
+            "label": "05 — I nostri valori",
+            "title": "Ciò Che Ci Guida",
+            "body": "In Xpress Driving License, i nostri valori si basano sulla fiducia, la riservatezza, la trasparenza e la qualità del servizio. Attribuiamo particolare importanza al rispetto degli utenti, all'ascolto delle esigenze di ogni cliente, alla reattività del supporto e alla sicurezza delle informazioni trasmesse attraverso la nostra piattaforma. Crediamo anche nell'importanza di un supporto umano e professionale, capace di semplificare l'esperienza amministrativa offrendo al contempo una relazione di fiducia duratura. Ogni utente merita un'assistenza chiara, strutturata e seria, indipendentemente dal suo paese o dalla sua situazione.",
+            "items": {
+                "1": { "title": "Fiducia", "desc": "Il nostro rapporto con i clienti è fondato su onestà e affidabilità a ogni passo." },
+                "2": { "title": "Riservatezza", "desc": "I vostri dati personali e documenti sono protetti con i più alti standard di sicurezza." },
+                "3": { "title": "Trasparenza", "desc": "Comunichiamo chiaramente su processi, tempistiche e tariffe — nessuna sorpresa." },
+                "4": { "title": "Qualità del servizio", "desc": "Miglioriamo continuamente per offrire un'esperienza professionale, fluida ed efficiente." }
+            }
+        },
+        "s6": {
+            "label": "06 — La nostra esperienza",
+            "title": "Un Track Record Comprovato",
+            "body": "Grazie alla nostra esperienza nel supporto amministrativo e nei servizi digitali legati alla mobilità europea, abbiamo sviluppato una piattaforma moderna pensata per soddisfare efficacemente le esigenze dei nostri utenti. Nel tempo, abbiamo migliorato i nostri metodi di monitoraggio, il supporto clienti e l'organizzazione per offrire un'esperienza più fluida, più rapida e più professionale. Il nostro team lavora quotidianamente con un approccio orientato all'efficienza, alla riservatezza e alla soddisfazione degli utenti, adattandosi alle diverse procedure e specificità amministrative dei paesi europei. Questa esperienza ci consente oggi di offrire un supporto strutturato e un'assistenza personalizzata a una clientela internazionale."
         },
         "stats": {
             "licences": "Patenti Elaborate",

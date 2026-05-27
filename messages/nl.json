@@ -317,30 +317,53 @@
             "title": "Over ons — Express Driving Licence"
         },
         "hero": {
-            "badge": "Ons Verhaal",
-            "title": "Rijbewijs",
-            "titleHighlight": "Vereenvoudigd",
-            "subtitle": "Wij verbinden Europeanen met hun nationale rijbewijsautoriteit — snel, veilig en zonder de papierwerk-nachtmerrie."
+            "badge": "Over ons",
+            "title": "Express Driving",
+            "titleHighlight": "Licence",
+            "subtitle": "Een Europees platform gespecialiseerd in administratieve begeleiding en hulp bij mobiliteitsprocedures en rijbewijzen in Europa."
         },
-        "mission": {
-            "label": "Onze Missie",
-            "title": "Toegang tot officiële rijbewijzen vereenvoudigen",
-            "body": "Express Driving Licence is opgericht om de barrières tussen burgers en hun nationale rijbewijsautoriteit weg te nemen. Of u nu verhuisd bent, uw rijbewijs verloren heeft of een vervanging nodig heeft — wij regelen het hele proces, van documentenverzameling tot officiële indiening via de RDW en UECATIS."
+        "s1": {
+            "label": "01 — Wie wij zijn",
+            "title": "Een Modern Europees Platform",
+            "body": "Xpress Driving License is een Europees platform gespecialiseerd in administratieve begeleiding en hulp bij mobiliteitsprocedures en rijbewijzen in Europa. Ons doel is onze gebruikers een moderne, gestructureerde en toegankelijke oplossing te bieden die langdurige, complexe en stressvolle procedures kan vereenvoudigen. Dankzij een ervaren team en een servicegerichte aanpak bieden wij gepersonaliseerde begeleiding, veilige opvolging en hulp aangepast aan elke situatie. Vandaag begeleidt ons platform gebruikers uit meerdere Europese landen, met absolute prioriteit voor vertrouwelijkheid, reactievermogen en kwaliteit van de aangeboden dienst."
         },
-        "values": {
-            "label": "Onze Waarden",
-            "official": {
-                "title": "Officieel en Gecertificeerd",
-                "desc": "Elk rijbewijs wordt verwerkt via de RDW en het UECATIS-netwerk. Geen grijze gebieden, geen shortcuts."
-            },
-            "secure": {
-                "title": "Veiligheid by Design",
-                "desc": "Uw documenten en persoonlijke gegevens zijn beveiligd met bankwaardige encryptie en worden nooit gedeeld met derden."
-            },
-            "human": {
-                "title": "Menselijke Ondersteuning",
-                "desc": "Ons team staat bij elke stap van uw aanvraag klaar — echte mensen, geen geautomatiseerde doodlopende wegen."
+        "s2": {
+            "label": "02 — Onze missie",
+            "title": "Procedures Eenvoudiger Maken",
+            "body": "Onze missie is om de administratieve procedures met betrekking tot het rijbewijs eenvoudiger, toegankelijker en beter begeleid te maken voor gebruikers in heel Europa. We willen een moderne en effectieve ervaring bieden dankzij een intuïtief platform, reactieve ondersteuning en gepersonaliseerde opvolging bij elke stap van het proces. Wij geloven dat een duidelijke, gestructureerde en menselijke begeleiding administratieve stress kan verminderen en de gebruikerservaring aanzienlijk kan verbeteren. Onze prioriteit is het aanbieden van een betrouwbare, discrete en georganiseerde dienst die in staat is te voldoen aan de werkelijke behoeften van onze klanten in een beveiligde digitale omgeving."
+        },
+        "s3": {
+            "label": "03 — Wat wij doen",
+            "title": "Onze Diensten",
+            "body": "Xpress Driving License begeleidt gebruikers bij verschillende administratieve procedures en diensten met betrekking tot het rijbewijs en Europese mobiliteit. Ons platform biedt onder meer:",
+            "items": {
+                "1": "Gepersonaliseerde begeleiding",
+                "2": "Veilige dossieropvolging",
+                "3": "Documentaire hulp",
+                "4": "Administratieve informatie aangepast per land",
+                "5": "Meertalige klantenondersteuning"
             }
+        },
+        "s4": {
+            "label": "04 — Onze visie",
+            "title": "Een Europese Referentie",
+            "body": "Onze visie is een Europese referentie te worden in digitale hulp bij administratieve mobiliteitsprocedures en rijbewijzen. We willen een modern, innovatief en toegankelijk platform bouwen dat gebruikers effectief kan verbinden met betrouwbare en gestructureerde begeleidingsoplossingen. In een steeds digitalere wereld geloven wij dat het essentieel is snelle, transparante en gebruiksvriendelijke diensten aan te bieden, terwijl een hoog niveau van vertrouwelijkheid en menselijke hulp wordt gehandhaafd. Onze ambitie is de gebruikerservaring voortdurend te verbeteren dankzij technologie, innovatie en begeleiding van internationale kwaliteit."
+        },
+        "s5": {
+            "label": "05 — Onze waarden",
+            "title": "Wat Ons Drijft",
+            "body": "Bij Xpress Driving License zijn onze waarden gebaseerd op vertrouwen, vertrouwelijkheid, transparantie en kwaliteit van de dienstverlening. Wij hechten bijzonder belang aan:",
+            "items": {
+                "1": { "title": "Vertrouwen", "desc": "We respecteren elke gebruiker en garanderen een transparante en eerlijke relatie bij elke stap van het proces." },
+                "2": { "title": "Vertrouwelijkheid", "desc": "De veiligheid van informatie die via ons platform wordt doorgegeven is een absolute prioriteit." },
+                "3": { "title": "Transparantie", "desc": "We verstrekken duidelijke en nauwkeurige informatie over elke procedure en elke stap van de begeleiding." },
+                "4": { "title": "Kwaliteit van Dienst", "desc": "We werken dagelijks aan de verbetering van ons platform en bieden een steeds vloeiendere en professionelere ervaring." }
+            }
+        },
+        "s6": {
+            "label": "06 — Onze ervaring",
+            "title": "Een Bewezen Staat van Dienst",
+            "body": "Dankzij onze ervaring in administratieve begeleiding en digitale diensten met betrekking tot Europese mobiliteit hebben we een modern platform ontwikkeld dat is ontworpen om effectief te voldoen aan de behoeften van onze gebruikers. In de loop der tijd hebben we onze opvolgingsmethoden, onze klantenondersteuning en onze organisatie verbeterd om een vloeiendere, snellere en professionelere ervaring te bieden. Ons team werkt dagelijks met een aanpak gericht op efficiëntie, vertrouwelijkheid en gebruikerstevredenheid, en past zich aan de verschillende procedures en administratieve specificaties van de Europese landen aan. Deze ervaring stelt ons vandaag in staat gestructureerde begeleiding en gepersonaliseerde hulp te bieden aan een internationale klantenkring."
         },
         "stats": {
             "licences": "Rijbewijzen Verwerkt",

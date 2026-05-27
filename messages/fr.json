@@ -313,34 +313,55 @@
         }
     },
     "about": {
-        "meta": {
-            "title": "À propos — Express Driving Licence"
-        },
+        "meta": { "title": "À propos — Express Driving Licence" },
         "hero": {
-            "badge": "Notre Histoire",
-            "title": "Permis de Conduire",
-            "titleHighlight": "Simplifié",
-            "subtitle": "Nous connectons les Européens à leur autorité nationale de délivrance de permis — rapidement, en toute sécurité, sans les tracas administratifs."
+            "badge": "À propos",
+            "title": "Express Driving",
+            "titleHighlight": "Licence",
+            "subtitle": "Une plateforme européenne spécialisée dans l'accompagnement et l'assistance administrative liés aux démarches de mobilité et de permis de conduire."
         },
-        "mission": {
-            "label": "Notre Mission",
-            "title": "Simplifier l'accès aux permis de conduire officiels",
-            "body": "Express Driving Licence a été créé pour supprimer les obstacles entre les citoyens et leur autorité nationale de délivrance de permis. Que vous ayez déménagé, perdu votre permis ou ayez besoin d'un remplacement, nous gérons l'ensemble du processus — de la collecte des documents à la soumission officielle via l'ANTS et le réseau UECATIS."
+        "s1": {
+            "label": "01 — Qui sommes-nous ?",
+            "title": "Une Plateforme Européenne Moderne",
+            "body": "Xpress Driving License est une plateforme européenne spécialisée dans l'accompagnement et l'assistance administrative liés aux démarches de mobilité et de permis de conduire en Europe. Notre objectif est d'offrir à nos utilisateurs une solution moderne, structurée et accessible, capable de simplifier des procédures souvent longues, complexes et stressantes. Grâce à une équipe expérimentée et une approche orientée service, nous mettons à disposition un accompagnement personnalisé, un suivi sécurisé et une assistance adaptée à chaque situation. Aujourd'hui, notre plateforme accompagne des utilisateurs provenant de plusieurs pays européens, avec une priorité absolue accordée à la confidentialité, à la réactivité et à la qualité du service proposé."
         },
-        "values": {
-            "label": "Nos Valeurs",
-            "official": {
-                "title": "Officiel et Certifié",
-                "desc": "Chaque permis est traité via l'ANTS et le réseau UECATIS. Aucune zone grise, aucun raccourci."
-            },
-            "secure": {
-                "title": "Sécurité par Conception",
-                "desc": "Vos documents et données personnelles sont protégés par un chiffrement de niveau bancaire et ne sont jamais partagés avec des tiers."
-            },
-            "human": {
-                "title": "Assistance Humaine",
-                "desc": "Notre équipe est disponible à chaque étape de votre demande — de vraies personnes, pas de réponses automatiques."
+        "s2": {
+            "label": "02 — Notre Mission",
+            "title": "Simplifier les Démarches",
+            "body": "Notre mission est de rendre les démarches administratives liées au permis de conduire plus simples, plus accessibles et mieux accompagnées pour les utilisateurs à travers l'Europe. Nous souhaitons offrir une expérience moderne et efficace grâce à une plateforme intuitive, un support réactif et un suivi personnalisé à chaque étape du processus. Nous croyons qu'un accompagnement clair, structuré et humain permet de réduire le stress administratif et d'améliorer considérablement l'expérience des utilisateurs. Notre priorité est de proposer un service fiable, discret et organisé, capable de répondre aux besoins réels de nos clients dans un environnement digital sécurisé."
+        },
+        "s3": {
+            "label": "03 — Ce que nous faisons",
+            "title": "Nos Services",
+            "body": "Xpress Driving License accompagne les utilisateurs dans différentes démarches administratives et services liés au permis de conduire et à la mobilité européenne. Nous mettons également à disposition un espace client moderne permettant aux utilisateurs de suivre l'évolution de leurs démarches, recevoir des notifications et accéder facilement à leurs informations. Notre objectif est d'offrir une expérience fluide, rapide et professionnelle à chaque utilisateur.",
+            "items": {
+                "1": "Un accompagnement personnalisé",
+                "2": "Un suivi sécurisé des dossiers",
+                "3": "Une assistance documentaire",
+                "4": "Des informations administratives adaptées selon les pays",
+                "5": "Un support client multilingue"
             }
+        },
+        "s4": {
+            "label": "04 — Notre Vision",
+            "title": "Une Référence Européenne",
+            "body": "Notre vision est de devenir une référence européenne dans l'assistance digitale liée aux démarches administratives de mobilité et de permis de conduire. Nous souhaitons construire une plateforme moderne, innovante et accessible, capable de connecter efficacement les utilisateurs à des solutions d'accompagnement fiables et structurées. Dans un monde de plus en plus numérique, nous croyons qu'il est essentiel d'offrir des services rapides, transparents et simples d'utilisation, tout en maintenant un haut niveau de confidentialité et d'assistance humaine. Notre ambition est d'améliorer continuellement l'expérience utilisateur grâce à la technologie, à l'innovation et à un accompagnement de qualité internationale."
+        },
+        "s5": {
+            "label": "05 — Nos Valeurs",
+            "title": "Ce qui Nous Anime",
+            "body": "Chez Xpress Driving License, nos valeurs reposent sur la confiance, la confidentialité, la transparence et la qualité du service. Nous accordons une importance particulière au respect des utilisateurs, à l'écoute des besoins de chaque client, à la réactivité du support, ainsi qu'à la sécurité des informations. Nous croyons également à l'importance d'un accompagnement humain et professionnel, capable de simplifier l'expérience administrative tout en offrant une relation de confiance durable. Chaque utilisateur mérite une assistance claire, structurée et sérieuse, quel que soit son pays ou sa situation.",
+            "items": {
+                "1": { "title": "Confiance", "desc": "Notre relation avec les clients est fondée sur l'honnêteté et la fiabilité à chaque étape." },
+                "2": { "title": "Confidentialité", "desc": "Vos données personnelles et vos documents sont protégés par les plus hauts standards de sécurité." },
+                "3": { "title": "Transparence", "desc": "Nous communiquons clairement sur nos processus, délais et tarifs — sans surprises." },
+                "4": { "title": "Qualité de service", "desc": "Nous nous améliorons continuellement pour offrir une expérience professionnelle, fluide et efficace." }
+            }
+        },
+        "s6": {
+            "label": "06 — Notre Expérience",
+            "title": "Une Expérience Éprouvée",
+            "body": "Grâce à notre expérience dans l'accompagnement administratif et les services digitaux liés à la mobilité européenne, nous avons développé une plateforme moderne pensée pour répondre efficacement aux besoins de nos utilisateurs. Au fil du temps, nous avons amélioré nos méthodes de suivi, notre support client et notre organisation afin d'offrir une expérience plus fluide, plus rapide et plus professionnelle. Notre équipe travaille quotidiennement avec une approche orientée efficacité, confidentialité et satisfaction utilisateur, en s'adaptant aux différentes procédures et spécificités administratives selon les pays européens. Cette expérience nous permet aujourd'hui d'offrir un accompagnement structuré et une assistance personnalisée à une clientèle internationale."
         },
         "stats": {
             "licences": "Permis Traités",

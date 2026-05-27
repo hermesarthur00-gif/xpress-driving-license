@@ -317,30 +317,53 @@
             "title": "O nas — Express Driving Licence"
         },
         "hero": {
-            "badge": "Nasza Historia",
-            "title": "Prawo Jazdy",
-            "titleHighlight": "Uproszczone",
-            "subtitle": "Łączymy Europejczyków z ich krajowym organem wydającym prawa jazdy — szybko, bezpiecznie i bez koszmaru papierkowej roboty."
+            "badge": "O nas",
+            "title": "Express Driving",
+            "titleHighlight": "Licence",
+            "subtitle": "Europejska platforma specjalizująca się w administracyjnym wsparciu i pomocy związanej z procedurami mobilności i prawa jazdy w Europie."
         },
-        "mission": {
-            "label": "Nasza Misja",
-            "title": "Upraszczanie dostępu do oficjalnych praw jazdy",
-            "body": "Express Driving Licence powstał, aby usunąć bariery między obywatelami a ich krajowym organem wydającym prawa jazdy. Niezależnie od tego, czy przeprowadziłeś się, zgubiłeś prawo jazdy lub potrzebujesz wymiennika — zarządzamy całym procesem, od zbierania dokumentów po oficjalne złożenie wniosku za pośrednictwem CEPiK i UECATIS."
+        "s1": {
+            "label": "01 — Kim jesteśmy",
+            "title": "Nowoczesna Europejska Platforma",
+            "body": "Xpress Driving License to europejska platforma specjalizująca się w administracyjnym wsparciu i pomocy związanej z procedurami mobilności i prawa jazdy w Europie. Naszym celem jest oferowanie użytkownikom nowoczesnego, ustrukturyzowanego i dostępnego rozwiązania, zdolnego uprościć często długie, złożone i stresujące procedury. Dzięki doświadczonemu zespołowi i podejściu zorientowanemu na usługi zapewniamy spersonalizowane wsparcie, bezpieczne monitorowanie i pomoc dostosowaną do każdej sytuacji. Dziś nasza platforma wspiera użytkowników z kilku krajów europejskich, z absolutnym pierwszeństwem nadanym poufności, reaktywności i jakości oferowanej usługi."
         },
-        "values": {
-            "label": "Nasze Wartości",
-            "official": {
-                "title": "Oficjalny i Certyfikowany",
-                "desc": "Każde prawo jazdy jest przetwarzane przez CEPiK i sieć UECATIS. Żadnych szarych stref, żadnych skrótów."
-            },
-            "secure": {
-                "title": "Bezpieczeństwo przez Projekt",
-                "desc": "Twoje dokumenty i dane osobowe są chronione szyfrowaniem bankowym i nigdy nie są udostępniane osobom trzecim."
-            },
-            "human": {
-                "title": "Ludzkie Wsparcie",
-                "desc": "Nasz zespół jest dostępny na każdym etapie Twojego wniosku — prawdziwi ludzie, bez automatycznych ślepych zaułków."
+        "s2": {
+            "label": "02 — Nasza misja",
+            "title": "Upraszczanie Procedur",
+            "body": "Naszą misją jest uczynienie procedur administracyjnych związanych z prawem jazdy prostszymi, bardziej dostępnymi i lepiej wspieranymi dla użytkowników w całej Europie. Chcemy oferować nowoczesne i skuteczne doświadczenie dzięki intuicyjnej platformie, reaktywnemu wsparciu i spersonalizowanemu śledzeniu na każdym etapie procesu. Wierzymy, że jasne, ustrukturyzowane i ludzkie wsparcie pozwala zmniejszyć stres administracyjny i znacznie poprawić doświadczenia użytkowników. Naszym priorytetem jest oferowanie niezawodnej, dyskretnej i zorganizowanej usługi, zdolnej odpowiedzieć na rzeczywiste potrzeby naszych klientów w bezpiecznym środowisku cyfrowym."
+        },
+        "s3": {
+            "label": "03 — Co robimy",
+            "title": "Nasze Usługi",
+            "body": "Xpress Driving License wspiera użytkowników w różnych procedurach administracyjnych i usługach związanych z prawem jazdy i europejską mobilnością. Nasza platforma umożliwia w szczególności:",
+            "items": {
+                "1": "Spersonalizowane wsparcie",
+                "2": "Bezpieczne monitorowanie akt",
+                "3": "Pomoc dokumentacyjna",
+                "4": "Informacje administracyjne dostosowane do poszczególnych krajów",
+                "5": "Wielojęzyczna obsługa klienta"
             }
+        },
+        "s4": {
+            "label": "04 — Nasza wizja",
+            "title": "Europejski Punkt Odniesienia",
+            "body": "Naszą wizją jest stanie się europejskim punktem odniesienia w cyfrowej pomocy związanej z administracyjnymi procedurami mobilności i prawa jazdy. Chcemy zbudować nowoczesną, innowacyjną i dostępną platformę, zdolną skutecznie łączyć użytkowników z niezawnymi i ustrukturyzowanymi rozwiązaniami wsparcia. W coraz bardziej cyfrowym świecie wierzymy, że niezbędne jest oferowanie szybkich, przejrzystych i łatwych w użyciu usług, przy jednoczesnym utrzymywaniu wysokiego poziomu poufności i ludzkiej pomocy. Naszą ambicją jest ciągłe doskonalenie doświadczeń użytkowników dzięki technologii, innowacjom i wsparciu o międzynarodowej jakości."
+        },
+        "s5": {
+            "label": "05 — Nasze wartości",
+            "title": "Co Nami Kieruje",
+            "body": "W Xpress Driving License nasze wartości opierają się na zaufaniu, poufności, przejrzystości i jakości usług. Przywiązujemy szczególną wagę do:",
+            "items": {
+                "1": { "title": "Zaufanie", "desc": "Szanujemy każdego użytkownika i gwarantujemy przejrzyste i uczciwe relacje na każdym etapie procesu." },
+                "2": { "title": "Poufność", "desc": "Bezpieczeństwo informacji przesyłanych przez naszą platformę jest absolutnym priorytetem." },
+                "3": { "title": "Przejrzystość", "desc": "Dostarczamy jasnych i precyzyjnych informacji o każdej procedurze i każdym etapie wsparcia." },
+                "4": { "title": "Jakość Usług", "desc": "Pracujemy codziennie nad ulepszaniem naszej platformy i oferowaniem coraz płynniejszego i bardziej profesjonalnego doświadczenia." }
+            }
+        },
+        "s6": {
+            "label": "06 — Nasze doświadczenie",
+            "title": "Udokumentowane Osiągnięcia",
+            "body": "Dzięki naszemu doświadczeniu w administracyjnym wsparciu i usługach cyfrowych związanych z europejską mobilnością opracowaliśmy nowoczesną platformę zaprojektowaną w celu skutecznego zaspokojenia potrzeb naszych użytkowników. Z biegiem czasu udoskonalaliśmy nasze metody śledzenia, obsługę klienta i organizację, aby oferować płynniejsze, szybsze i bardziej profesjonalne doświadczenie. Nasz zespół pracuje codziennie z podejściem zorientowanym na wydajność, poufność i satysfakcję użytkownika, dostosowując się do różnych procedur i specyfiki administracyjnej poszczególnych krajów europejskich. To doświadczenie pozwala nam dziś oferować ustrukturyzowane wsparcie i spersonalizowaną pomoc międzynarodowej klienteli."
         },
         "stats": {
             "licences": "Praw Jazdy Przetworzonych",

@@ -317,30 +317,53 @@
             "title": "Sobre nosotros — Express Driving Licence"
         },
         "hero": {
-            "badge": "Nuestra Historia",
-            "title": "Carné de Conducir",
-            "titleHighlight": "Simplificado",
-            "subtitle": "Conectamos a los europeos con su autoridad nacional de expedición de permisos — de forma rápida, segura y sin la pesadilla del papeleo."
+            "badge": "Sobre nosotros",
+            "title": "Express Driving",
+            "titleHighlight": "Licence",
+            "subtitle": "Una plataforma europea especializada en el apoyo y la asistencia administrativa relacionados con los procedimientos de movilidad y permiso de conducir en Europa."
         },
-        "mission": {
-            "label": "Nuestra Misión",
-            "title": "Simplificando el acceso a los carnés de conducir oficiales",
-            "body": "Express Driving Licence fue creado para eliminar las barreras entre los ciudadanos y su autoridad nacional de expedición de permisos. Ya sea que te hayas mudado, hayas perdido tu carné o necesites un reemplazo, gestionamos todo el proceso — desde la recopilación de documentos hasta la presentación oficial a través de la DGT y UECATIS."
+        "s1": {
+            "label": "01 — Quiénes somos",
+            "title": "Una Plataforma Europea Moderna",
+            "body": "Xpress Driving License es una plataforma europea especializada en el acompañamiento y la asistencia administrativa relacionados con los trámites de movilidad y permiso de conducir en Europa. Nuestro objetivo es ofrecer a nuestros usuarios una solución moderna, estructurada y accesible, capaz de simplificar procedimientos a menudo largos, complejos y estresantes. Gracias a un equipo experimentado y un enfoque orientado al servicio, ponemos a disposición un acompañamiento personalizado, un seguimiento seguro y una asistencia adaptada a cada situación. Hoy, nuestra plataforma acompaña a usuarios de varios países europeos, con una prioridad absoluta otorgada a la confidencialidad, la reactividad y la calidad del servicio propuesto."
         },
-        "values": {
-            "label": "Nuestros Valores",
-            "official": {
-                "title": "Oficial y Certificado",
-                "desc": "Cada carné se tramita a través de la DGT y la red UECATIS. Sin zonas grises, sin atajos."
-            },
-            "secure": {
-                "title": "Seguridad por Diseño",
-                "desc": "Tus documentos y datos personales están protegidos con cifrado de nivel bancario y nunca se comparten con terceros."
-            },
-            "human": {
-                "title": "Soporte Humano",
-                "desc": "Nuestro equipo está disponible en cada paso de tu solicitud — personas reales, sin respuestas automatizadas."
+        "s2": {
+            "label": "02 — Nuestra misión",
+            "title": "Simplificar los Procedimientos",
+            "body": "Nuestra misión es hacer que los trámites administrativos relacionados con el permiso de conducir sean más simples, más accesibles y mejor acompañados para los usuarios en toda Europa. Queremos ofrecer una experiencia moderna y eficaz gracias a una plataforma intuitiva, un soporte reactivo y un seguimiento personalizado en cada etapa del proceso. Creemos que un acompañamiento claro, estructurado y humano permite reducir el estrés administrativo y mejorar considerablemente la experiencia de los usuarios. Nuestra prioridad es proponer un servicio fiable, discreto y organizado, capaz de responder a las necesidades reales de nuestros clientes en un entorno digital seguro."
+        },
+        "s3": {
+            "label": "03 — Lo que hacemos",
+            "title": "Nuestros Servicios",
+            "body": "Xpress Driving License acompaña a los usuarios en diferentes trámites administrativos y servicios relacionados con el permiso de conducir y la movilidad europea. Nuestra plataforma permite en particular:",
+            "items": {
+                "1": "Acompañamiento personalizado",
+                "2": "Seguimiento seguro de expedientes",
+                "3": "Asistencia documental",
+                "4": "Información administrativa adaptada según los países",
+                "5": "Atención al cliente multilingüe"
             }
+        },
+        "s4": {
+            "label": "04 — Nuestra visión",
+            "title": "Una Referencia Europea",
+            "body": "Nuestra visión es convertirnos en una referencia europea en la asistencia digital relacionada con los trámites administrativos de movilidad y permiso de conducir. Queremos construir una plataforma moderna, innovadora y accesible, capaz de conectar eficazmente a los usuarios con soluciones de acompañamiento fiables y estructuradas. En un mundo cada vez más digital, creemos que es esencial ofrecer servicios rápidos, transparentes y fáciles de usar, manteniendo al mismo tiempo un alto nivel de confidencialidad y asistencia humana. Nuestra ambición es mejorar continuamente la experiencia del usuario gracias a la tecnología, la innovación y un acompañamiento de calidad internacional."
+        },
+        "s5": {
+            "label": "05 — Nuestros valores",
+            "title": "Lo Que Nos Mueve",
+            "body": "En Xpress Driving License, nuestros valores se basan en la confianza, la confidencialidad, la transparencia y la calidad del servicio. Damos particular importancia:",
+            "items": {
+                "1": { "title": "Confianza", "desc": "Respetamos a cada usuario y garantizamos una relación transparente y honesta en cada etapa del proceso." },
+                "2": { "title": "Confidencialidad", "desc": "La seguridad de la información transmitida a través de nuestra plataforma es una prioridad absoluta." },
+                "3": { "title": "Transparencia", "desc": "Proporcionamos información clara y precisa sobre cada procedimiento y cada etapa del acompañamiento." },
+                "4": { "title": "Calidad del Servicio", "desc": "Trabajamos diariamente para mejorar nuestra plataforma y ofrecer una experiencia cada vez más fluida y profesional." }
+            }
+        },
+        "s6": {
+            "label": "06 — Nuestra experiencia",
+            "title": "Una Trayectoria Demostrada",
+            "body": "Gracias a nuestra experiencia en el acompañamiento administrativo y los servicios digitales relacionados con la movilidad europea, hemos desarrollado una plataforma moderna pensada para responder eficazmente a las necesidades de nuestros usuarios. Con el tiempo, hemos mejorado nuestros métodos de seguimiento, nuestro servicio al cliente y nuestra organización para ofrecer una experiencia más fluida, más rápida y más profesional. Nuestro equipo trabaja a diario con un enfoque orientado a la eficiencia, la confidencialidad y la satisfacción del usuario, adaptándose a los diferentes procedimientos y especificidades administrativas según los países europeos. Esta experiencia nos permite hoy ofrecer un acompañamiento estructurado y una asistencia personalizada a una clientela internacional."
         },
         "stats": {
             "licences": "Carnés Tramitados",

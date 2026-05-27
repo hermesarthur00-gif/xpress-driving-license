@@ -317,30 +317,53 @@
             "title": "Über uns — Express Driving Licence"
         },
         "hero": {
-            "badge": "Unsere Geschichte",
-            "title": "Führerschein",
-            "titleHighlight": "Vereinfacht",
-            "subtitle": "Wir verbinden Europäer mit ihrer nationalen Führerscheinbehörde — schnell, sicher und ohne den Papierkram-Albtraum."
+            "badge": "Über uns",
+            "title": "Express Driving",
+            "titleHighlight": "Licence",
+            "subtitle": "Eine europäische Plattform, spezialisiert auf administrative Begleitung und Unterstützung bei Führerscheinverfahren in ganz Europa."
         },
-        "mission": {
-            "label": "Unsere Mission",
-            "title": "Vereinfachter Zugang zu offiziellen Führerscheinen",
-            "body": "Express Driving Licence wurde gegründet, um die Hürden zwischen Bürgern und ihrer nationalen Führerscheinbehörde zu beseitigen. Ob Sie umgezogen sind, Ihren Führerschein verloren haben oder einen Ersatz benötigen — wir übernehmen den gesamten Prozess, von der Dokumentenerfassung bis zur offiziellen Einreichung über das KBA und UECATIS."
+        "s1": {
+            "label": "01 — Wer wir sind",
+            "title": "Eine Moderne Europäische Plattform",
+            "body": "Xpress Driving License ist eine europäische Plattform, die auf administrative Unterstützung und Begleitung bei Mobilitäts- und Führerscheinverfahren in Europa spezialisiert ist. Unser Ziel ist es, unseren Nutzern eine moderne, strukturierte und zugängliche Lösung anzubieten, die oft langwierige, komplexe und stressige Verfahren vereinfachen kann. Dank eines erfahrenen Teams und eines serviceorientierten Ansatzes bieten wir persönliche Begleitung, sichere Nachverfolgung und maßgeschneiderte Unterstützung für jede Situation. Heute betreut unsere Plattform Nutzer aus mehreren europäischen Ländern, mit absolutem Vorrang für Vertraulichkeit, Reaktionsfähigkeit und die Qualität des angebotenen Dienstes."
         },
-        "values": {
-            "label": "Unsere Werte",
-            "official": {
-                "title": "Offiziell und Zertifiziert",
-                "desc": "Jeder Führerschein wird über das KBA und das UECATIS-Netzwerk bearbeitet. Keine Graubereiche, keine Abkürzungen."
-            },
-            "secure": {
-                "title": "Sicherheit by Design",
-                "desc": "Ihre Dokumente und persönlichen Daten sind durch bankstandardmäßige Verschlüsselung geschützt und werden nie an Dritte weitergegeben."
-            },
-            "human": {
-                "title": "Menschlicher Support",
-                "desc": "Unser Team steht bei jedem Schritt Ihres Antrags zur Verfügung — echte Menschen, keine automatisierten Sackgassen."
+        "s2": {
+            "label": "02 — Unsere Mission",
+            "title": "Verfahren Vereinfachen",
+            "body": "Unsere Mission ist es, die administrativen Verfahren im Zusammenhang mit dem Führerschein für Nutzer in ganz Europa einfacher, zugänglicher und besser begleitet zu machen. Wir möchten eine moderne und effiziente Erfahrung durch eine intuitive Plattform, reaktionsschnellen Support und persönliche Begleitung bei jedem Schritt des Prozesses bieten. Wir glauben, dass eine klare, strukturierte und menschliche Begleitung administrativen Stress reduziert und die Nutzererfahrung erheblich verbessert. Unsere Priorität ist es, einen zuverlässigen, diskreten und organisierten Service anzubieten, der die realen Bedürfnisse unserer Kunden in einem sicheren digitalen Umfeld erfüllt."
+        },
+        "s3": {
+            "label": "03 — Was wir tun",
+            "title": "Unsere Dienstleistungen",
+            "body": "Xpress Driving License unterstützt Nutzer bei verschiedenen administrativen Verfahren und Dienstleistungen im Zusammenhang mit Führerscheinen und europäischer Mobilität. Wir stellen auch ein modernes Kundenportal zur Verfügung, das es Nutzern ermöglicht, den Fortschritt ihrer Verfahren zu verfolgen, Benachrichtigungen zu erhalten und einfach auf ihre Informationen zuzugreifen. Unser Ziel ist es, jedem Nutzer eine reibungslose, schnelle und professionelle Erfahrung zu bieten.",
+            "items": {
+                "1": "Persönliche Begleitung",
+                "2": "Sichere Nachverfolgung der Akten",
+                "3": "Dokumentenunterstützung",
+                "4": "Länderspezifische administrative Informationen",
+                "5": "Mehrsprachiger Kundensupport"
             }
+        },
+        "s4": {
+            "label": "04 — Unsere Vision",
+            "title": "Eine Europäische Referenz",
+            "body": "Unsere Vision ist es, eine europäische Referenz in der digitalen Unterstützung für administrative Mobilitäts- und Führerscheinverfahren zu werden. Wir möchten eine moderne, innovative und zugängliche Plattform aufbauen, die Nutzer effektiv mit zuverlässigen und strukturierten Begleitlösungen verbinden kann. In einer zunehmend digitalen Welt glauben wir, dass es wesentlich ist, schnelle, transparente und einfach zu nutzende Dienste anzubieten, während ein hohes Maß an Vertraulichkeit und menschlicher Unterstützung aufrechterhalten wird. Unser Ehrgeiz ist es, die Nutzererfahrung durch Technologie, Innovation und international qualitativ hochwertige Begleitung kontinuierlich zu verbessern."
+        },
+        "s5": {
+            "label": "05 — Unsere Werte",
+            "title": "Was Uns Antreibt",
+            "body": "Bei Xpress Driving License basieren unsere Werte auf Vertrauen, Vertraulichkeit, Transparenz und Servicequalität. Wir legen besonderen Wert auf den Respekt gegenüber den Nutzern, das Zuhören der Bedürfnisse jedes Kunden, die Reaktionsfähigkeit des Supports sowie die Sicherheit der über unsere Plattform übermittelten Informationen. Wir glauben auch an die Bedeutung einer menschlichen und professionellen Begleitung, die administrative Erfahrungen vereinfacht und gleichzeitig eine dauerhafte Vertrauensbeziehung bietet. Jeder Nutzer verdient klare, strukturierte und ernsthafte Unterstützung, unabhängig von seinem Land oder seiner Situation.",
+            "items": {
+                "1": { "title": "Vertrauen", "desc": "Unsere Beziehung zu Kunden basiert auf Ehrlichkeit und Zuverlässigkeit bei jedem Schritt." },
+                "2": { "title": "Vertraulichkeit", "desc": "Ihre persönlichen Daten und Dokumente werden mit den höchsten Sicherheitsstandards geschützt." },
+                "3": { "title": "Transparenz", "desc": "Wir kommunizieren klar über unsere Prozesse, Zeitpläne und Gebühren — keine Überraschungen." },
+                "4": { "title": "Servicequalität", "desc": "Wir verbessern uns kontinuierlich, um eine professionelle, reibungslose und effiziente Erfahrung zu bieten." }
+            }
+        },
+        "s6": {
+            "label": "06 — Unsere Erfahrung",
+            "title": "Bewährte Erfolgsbilanz",
+            "body": "Dank unserer Erfahrung in der administrativen Begleitung und den digitalen Dienstleistungen im Zusammenhang mit europäischer Mobilität haben wir eine moderne Plattform entwickelt, die darauf ausgelegt ist, die Bedürfnisse unserer Nutzer effektiv zu erfüllen. Im Laufe der Zeit haben wir unsere Nachverfolgungsmethoden, unseren Kundensupport und unsere Organisation verbessert, um eine reibungslosere, schnellere und professionellere Erfahrung zu bieten. Unser Team arbeitet täglich mit einem auf Effizienz, Vertraulichkeit und Nutzerzufriedenheit ausgerichteten Ansatz und passt sich den verschiedenen Verfahren und administrativen Besonderheiten europäischer Länder an. Diese Erfahrung ermöglicht es uns heute, einer internationalen Kundschaft strukturierte Begleitung und persönliche Unterstützung anzubieten."
         },
         "stats": {
             "licences": "Bearbeitete Führerscheine",

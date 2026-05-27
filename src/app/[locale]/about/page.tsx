@@ -1,18 +1,11 @@
-import { setRequestLocale } from "next-intl/server";
-import { getTranslations } from "next-intl/server";
+import { setRequestLocale, getTranslations } from "next-intl/server";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import LandingHeader from "@/components/landing/landing-header";
 import LandingFooter from "@/components/landing/landing-footer";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import {
-    ArrowRight,
-    CheckCircle,
-    ShieldCheck,
-    Users,
-    Globe,
-    Award,
-} from "lucide-react";
+import { ArrowRight, CheckCircle, Globe, Award } from "lucide-react";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -34,36 +27,15 @@ export default async function AboutPage({ params }: Props) {
         { value: "98%",  label: t("stats.success"),   icon: CheckCircle },
     ];
 
-    const values = [
-        {
-            icon: Award,
-            title: t("values.official.title"),
-            desc:  t("values.official.desc"),
-            color: "text-xdl-cyan",
-            bg:    "bg-xdl-cyan/10 border-xdl-cyan/20",
-        },
-        {
-            icon: ShieldCheck,
-            title: t("values.secure.title"),
-            desc:  t("values.secure.desc"),
-            color: "text-xdl-violet",
-            bg:    "bg-xdl-violet/10 border-xdl-violet/20",
-        },
-        {
-            icon: Users,
-            title: t("values.human.title"),
-            desc:  t("values.human.desc"),
-            color: "text-emerald-400",
-            bg:    "bg-emerald-400/10 border-emerald-400/20",
-        },
-    ];
+    const s3Items = Object.values(t.raw("s3.items") as Record<string, string>);
+    const s5Items = Object.values(t.raw("s5.items") as Record<string, { title: string; desc: string }>);
 
     return (
         <div className="min-h-screen bg-xdl-dark flex flex-col">
             <LandingHeader />
 
             <main className="flex-1 pt-24 pb-20 px-4 md:px-6">
-                <div className="max-w-4xl mx-auto space-y-24">
+                <div className="max-w-5xl mx-auto space-y-28">
 
                     {/* Hero */}
                     <section className="text-center space-y-6">
@@ -101,43 +73,160 @@ export default async function AboutPage({ params }: Props) {
                         ))}
                     </section>
 
-                    {/* Mission */}
-                    <section className="space-y-6">
-                        <div className="space-y-1">
+                    {/* S1 — Who We Are: text left, image right */}
+                    <section className="grid md:grid-cols-2 gap-12 items-center">
+                        <div className="space-y-5">
                             <p className="text-xs font-mono uppercase tracking-widest text-xdl-cyan/60">
-                                {t("mission.label")}
+                                {t("s1.label")}
                             </p>
                             <h2 className="text-2xl md:text-3xl font-bold text-xdl-text">
-                                {t("mission.title")}
+                                {t("s1.title")}
                             </h2>
-                        </div>
-                        <p className="text-xdl-text/60 leading-relaxed text-base md:text-lg border-l-2 border-xdl-cyan/30 pl-5">
-                            {t("mission.body")}
-                        </p>
-                    </section>
-
-                    {/* Values */}
-                    <section className="space-y-8">
-                        <div className="space-y-1">
-                            <p className="text-xs font-mono uppercase tracking-widest text-xdl-cyan/60">
-                                {t("values.label")}
+                            <p className="text-xdl-text/60 leading-relaxed">
+                                {t("s1.body")}
                             </p>
                         </div>
-                        <div className="grid md:grid-cols-3 gap-6">
-                            {values.map(({ icon: Icon, title, desc, color, bg }) => (
-                                <div
-                                    key={title}
-                                    className="p-6 rounded-2xl bg-xdl-card border border-xdl-cyan/10 space-y-4"
-                                >
-                                    <div className={`w-10 h-10 rounded-xl border flex items-center justify-center ${bg}`}>
-                                        <Icon className={`w-5 h-5 ${color}`} />
+                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
+                            <Image
+                                src="/about1.jpg"
+                                alt={t("s1.title")}
+                                fill
+                                className="object-cover"
+                            />
+                        </div>
+                    </section>
+
+                    {/* S2 — Mission: image left, text right */}
+                    <section className="grid md:grid-cols-2 gap-12 items-center">
+                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden order-2 md:order-1">
+                            <Image
+                                src="/about1.jpg"
+                                alt={t("s2.title")}
+                                fill
+                                className="object-cover"
+                            />
+                        </div>
+                        <div className="space-y-5 order-1 md:order-2">
+                            <p className="text-xs font-mono uppercase tracking-widest text-xdl-cyan/60">
+                                {t("s2.label")}
+                            </p>
+                            <h2 className="text-2xl md:text-3xl font-bold text-xdl-text">
+                                {t("s2.title")}
+                            </h2>
+                            <p className="text-xdl-text/60 leading-relaxed">
+                                {t("s2.body")}
+                            </p>
+                        </div>
+                    </section>
+
+                    {/* S3 — What We Do: text left, image right */}
+                    <section className="grid md:grid-cols-2 gap-12 items-center">
+                        <div className="space-y-5">
+                            <p className="text-xs font-mono uppercase tracking-widest text-xdl-cyan/60">
+                                {t("s3.label")}
+                            </p>
+                            <h2 className="text-2xl md:text-3xl font-bold text-xdl-text">
+                                {t("s3.title")}
+                            </h2>
+                            <p className="text-xdl-text/60 leading-relaxed">
+                                {t("s3.body")}
+                            </p>
+                            <ul className="space-y-2">
+                                {s3Items.map((item) => (
+                                    <li key={item} className="flex items-start gap-2.5">
+                                        <CheckCircle className="w-4 h-4 text-xdl-cyan mt-0.5 shrink-0" />
+                                        <span className="text-sm text-xdl-text/60 leading-relaxed">{item}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
+                            <Image
+                                src="/about1.jpg"
+                                alt={t("s3.title")}
+                                fill
+                                className="object-cover"
+                            />
+                        </div>
+                    </section>
+
+                    {/* S4 — Vision: image left, text right */}
+                    <section className="grid md:grid-cols-2 gap-12 items-center">
+                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden order-2 md:order-1">
+                            <Image
+                                src="/about1.jpg"
+                                alt={t("s4.title")}
+                                fill
+                                className="object-cover"
+                            />
+                        </div>
+                        <div className="space-y-5 order-1 md:order-2">
+                            <p className="text-xs font-mono uppercase tracking-widest text-xdl-cyan/60">
+                                {t("s4.label")}
+                            </p>
+                            <h2 className="text-2xl md:text-3xl font-bold text-xdl-text">
+                                {t("s4.title")}
+                            </h2>
+                            <p className="text-xdl-text/60 leading-relaxed">
+                                {t("s4.body")}
+                            </p>
+                        </div>
+                    </section>
+
+                    {/* S5 — Values: text + cards left, image right */}
+                    <section className="grid md:grid-cols-2 gap-12 items-start">
+                        <div className="space-y-5">
+                            <p className="text-xs font-mono uppercase tracking-widest text-xdl-cyan/60">
+                                {t("s5.label")}
+                            </p>
+                            <h2 className="text-2xl md:text-3xl font-bold text-xdl-text">
+                                {t("s5.title")}
+                            </h2>
+                            <p className="text-xdl-text/60 leading-relaxed">
+                                {t("s5.body")}
+                            </p>
+                            <div className="grid grid-cols-2 gap-3">
+                                {s5Items.map((item) => (
+                                    <div
+                                        key={item.title}
+                                        className="p-4 rounded-xl bg-xdl-card border border-xdl-cyan/10 space-y-1"
+                                    >
+                                        <p className="text-sm font-semibold text-xdl-cyan">{item.title}</p>
+                                        <p className="text-xs text-xdl-text/50 leading-relaxed">{item.desc}</p>
                                     </div>
-                                    <div className="space-y-2">
-                                        <h3 className="font-semibold text-xdl-text">{title}</h3>
-                                        <p className="text-sm text-xdl-text/50 leading-relaxed">{desc}</p>
-                                    </div>
-                                </div>
-                            ))}
+                                ))}
+                            </div>
+                        </div>
+                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
+                            <Image
+                                src="/about1.jpg"
+                                alt={t("s5.title")}
+                                fill
+                                className="object-cover"
+                            />
+                        </div>
+                    </section>
+
+                    {/* S6 — Experience: image left, text right */}
+                    <section className="grid md:grid-cols-2 gap-12 items-center">
+                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden order-2 md:order-1">
+                            <Image
+                                src="/about1.jpg"
+                                alt={t("s6.title")}
+                                fill
+                                className="object-cover"
+                            />
+                        </div>
+                        <div className="space-y-5 order-1 md:order-2">
+                            <p className="text-xs font-mono uppercase tracking-widest text-xdl-cyan/60">
+                                {t("s6.label")}
+                            </p>
+                            <h2 className="text-2xl md:text-3xl font-bold text-xdl-text">
+                                {t("s6.title")}
+                            </h2>
+                            <p className="text-xdl-text/60 leading-relaxed">
+                                {t("s6.body")}
+                            </p>
                         </div>
                     </section>
 

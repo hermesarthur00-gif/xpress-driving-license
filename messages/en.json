@@ -313,34 +313,55 @@
         }
     },
     "about": {
-        "meta": {
-            "title": "About Us — Express Driving Licence"
-        },
+        "meta": { "title": "About Us — Express Driving Licence" },
         "hero": {
-            "badge": "Our Story",
-            "title": "Driving Licence",
-            "titleHighlight": "Made Simple",
-            "subtitle": "We connect Europeans with their national licensing authority — fast, secure, and without the paperwork nightmare."
+            "badge": "About Us",
+            "title": "Express Driving",
+            "titleHighlight": "Licence",
+            "subtitle": "A European platform specialising in administrative support and assistance for driving licence procedures across Europe."
         },
-        "mission": {
-            "label": "Our Mission",
-            "title": "Simplifying Access to Official Driving Licences",
-            "body": "Express Driving Licence was founded to remove the barriers between citizens and their national licensing authority. Whether you've relocated, lost your licence, or need a replacement, we manage the entire process — from document collection to official submission through UECATIS."
+        "s1": {
+            "label": "01 — Who We Are",
+            "title": "A Modern European Platform",
+            "body": "Xpress Driving License is a European platform specialising in administrative assistance and support related to mobility and driving licence procedures in Europe. Our goal is to offer our users a modern, structured and accessible solution, capable of simplifying procedures that are often lengthy, complex and stressful. Thanks to an experienced team and a service-oriented approach, we provide personalised support, secure monitoring and tailored assistance for each situation. Today, our platform assists users from several European countries, with absolute priority given to confidentiality, responsiveness and quality of service."
         },
-        "values": {
-            "label": "Our Values",
-            "official": {
-                "title": "Official & Certified",
-                "desc": "Every licence is processed through UECATIS and the relevant national authority. No grey areas, no shortcuts."
-            },
-            "secure": {
-                "title": "Secure by Design",
-                "desc": "Your documents and personal data are protected with bank-grade encryption and never shared with third parties."
-            },
-            "human": {
-                "title": "Human Support",
-                "desc": "Our team is available at every step of your application — real people, no automated dead-ends."
+        "s2": {
+            "label": "02 — Our Mission",
+            "title": "Making Procedures Simpler",
+            "body": "Our mission is to make administrative procedures related to driving licences simpler, more accessible and better supported for users across Europe. We aim to offer a modern and efficient experience through an intuitive platform, responsive support and personalised monitoring at each stage of the process. We believe that clear, structured and human support reduces administrative stress and significantly improves the user experience. Our priority is to offer a reliable, discreet and organised service, capable of meeting the real needs of our clients in a secure digital environment."
+        },
+        "s3": {
+            "label": "03 — What We Do",
+            "title": "Our Services",
+            "body": "Xpress Driving License supports users through various administrative procedures and services related to driving licences and European mobility. We also provide a modern client space allowing users to track the progress of their procedures, receive notifications and easily access their information. Our goal is to offer a smooth, fast and professional experience to every user.",
+            "items": {
+                "1": "Personalised support",
+                "2": "Secure file monitoring",
+                "3": "Documentary assistance",
+                "4": "Country-specific administrative information",
+                "5": "Multilingual customer support"
             }
+        },
+        "s4": {
+            "label": "04 — Our Vision",
+            "title": "A European Reference",
+            "body": "Our vision is to become a European reference in digital assistance related to administrative mobility and driving licence procedures. We aim to build a modern, innovative and accessible platform, capable of effectively connecting users to reliable and structured support solutions. In an increasingly digital world, we believe it is essential to offer fast, transparent and easy-to-use services, while maintaining a high level of confidentiality and human assistance. Our ambition is to continuously improve the user experience through technology, innovation and quality international support."
+        },
+        "s5": {
+            "label": "05 — Our Values",
+            "title": "What Drives Us",
+            "body": "At Xpress Driving License, our values are built on trust, confidentiality, transparency and quality of service. We place particular importance on respect for users, listening to each client's needs, responsiveness of support, and the security of information transmitted via our platform. We believe in the importance of human and professional support, capable of simplifying the administrative experience while offering a lasting relationship of trust. Every user deserves clear, structured and serious assistance, regardless of their country or situation.",
+            "items": {
+                "1": { "title": "Trust", "desc": "Our relationship with clients is built on honesty and reliability at every step." },
+                "2": { "title": "Confidentiality", "desc": "Your personal data and documents are protected with the highest security standards." },
+                "3": { "title": "Transparency", "desc": "We communicate clearly about our processes, timelines and fees — no surprises." },
+                "4": { "title": "Service Quality", "desc": "We continuously improve to deliver a professional, smooth and efficient experience." }
+            }
+        },
+        "s6": {
+            "label": "06 — Our Experience",
+            "title": "Proven Track Record",
+            "body": "Thanks to our experience in administrative support and digital services related to European mobility, we have developed a modern platform designed to effectively respond to the needs of our users. Over time, we have improved our monitoring methods, customer support and organisation in order to offer a smoother, faster and more professional experience. Our team works daily with an approach focused on efficiency, confidentiality and user satisfaction, adapting to the various administrative procedures and specificities of European countries. This experience allows us today to offer structured support and personalised assistance to an international clientele."
         },
         "stats": {
             "licences": "Licences Processed",
