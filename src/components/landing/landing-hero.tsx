@@ -46,8 +46,15 @@ function LicenseImageCard() {
             <div
                 className="xdl-flip-card w-full max-w-sm mx-auto cursor-pointer"
                 style={{ height: "220px" }}
-                onClick={() => setFlipped((prev) => !prev)}
             >
+                {/* Overlay transparent au-dessus de tout pour capturer le tap fiablement */}
+                <div
+                    className="absolute inset-0 z-50"
+                    onTouchEnd={(e) => {
+                        e.preventDefault();
+                        setFlipped((prev) => !prev);
+                    }}
+                />
                 <div
                     className="xdl-flip-inner"
                     data-flipped={flipped ? "true" : "false"}
