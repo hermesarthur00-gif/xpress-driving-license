@@ -44,26 +44,32 @@ function LicenseImageCard() {
     if (isMobile) {
         return (
             <div
-                className="relative w-full max-w-sm mx-auto cursor-pointer rounded-2xl overflow-hidden shadow-2xl shadow-xdl-cyan/10"
+                className="xdl-flip-card w-full max-w-sm mx-auto cursor-pointer"
                 style={{ height: "220px" }}
                 onClick={() => setFlipped((prev) => !prev)}
             >
-                <div className={`absolute inset-0 transition-opacity duration-300 ${flipped ? "opacity-0" : "opacity-100"}`}>
-                    <Image
-                        src={`/licenses/${code}-front.png`}
-                        alt={`${code.toUpperCase()} driving licence front`}
-                        fill
-                        className="object-contain"
-                        priority
-                    />
-                </div>
-                <div className={`absolute inset-0 transition-opacity duration-300 ${flipped ? "opacity-100" : "opacity-0"}`}>
-                    <Image
-                        src={`/licenses/${code}-back.png`}
-                        alt={`${code.toUpperCase()} driving licence back`}
-                        fill
-                        className="object-contain"
-                    />
+                <div className="xdl-flip-inner" data-flipped={flipped ? "true" : "false"}>
+                    <div className="xdl-flip-front rounded-2xl overflow-hidden border border-xdl-cyan/30 shadow-2xl shadow-xdl-cyan/10">
+                        <div className="relative w-full h-full">
+                            <Image
+                                src={`/licenses/${code}-front.png`}
+                                alt={`${code.toUpperCase()} driving licence front`}
+                                fill
+                                className="object-contain"
+                                priority
+                            />
+                        </div>
+                    </div>
+                    <div className="xdl-flip-back rounded-2xl overflow-hidden border border-xdl-violet/40 shadow-2xl">
+                        <div className="relative w-full h-full">
+                            <Image
+                                src={`/licenses/${code}-back.png`}
+                                alt={`${code.toUpperCase()} driving licence back`}
+                                fill
+                                className="object-contain"
+                            />
+                        </div>
+                    </div>
                 </div>
             </div>
         );
