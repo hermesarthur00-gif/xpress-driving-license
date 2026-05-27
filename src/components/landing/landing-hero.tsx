@@ -296,7 +296,7 @@ export default function LandingHero() {
                             {quickStats.map((s) => (
                                 <div
                                     key={s.label}
-                                    className="border border-xdl-cyan/40 px-3 py-6 rounded-lg"
+                                    className="border border-xdl-cyan/40 px-6 py-3 rounded-lg"
                                 >
                                     <p className="text-xl lg:text-2xl font-bold text-xdl-cyan">
                                         {s.value}
