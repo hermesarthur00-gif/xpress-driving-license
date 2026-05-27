@@ -23,12 +23,14 @@ export default async function AboutPage({ params }: Props) {
 
     const stats = [
         { value: "50k+", label: t("stats.licences"), icon: Award },
-        { value: "28",   label: t("stats.countries"), icon: Globe },
-        { value: "98%",  label: t("stats.success"),   icon: CheckCircle },
+        { value: "28", label: t("stats.countries"), icon: Globe },
+        { value: "98%", label: t("stats.success"), icon: CheckCircle },
     ];
 
     const s3Items = Object.values(t.raw("s3.items") as Record<string, string>);
-    const s5Items = Object.values(t.raw("s5.items") as Record<string, { title: string; desc: string }>);
+    const s5Items = Object.values(
+        t.raw("s5.items") as Record<string, { title: string; desc: string }>,
+    );
 
     return (
         <div className="min-h-screen bg-xdl-dark flex flex-col">
@@ -36,7 +38,6 @@ export default async function AboutPage({ params }: Props) {
 
             <main className="flex-1 pt-24 pb-20 px-4 md:px-6">
                 <div className="max-w-5xl mx-auto space-y-28">
-
                     {/* Hero */}
                     <section className="text-center space-y-6">
                         <Badge
@@ -67,8 +68,12 @@ export default async function AboutPage({ params }: Props) {
                                 <div className="w-10 h-10 rounded-xl bg-xdl-cyan/10 border border-xdl-cyan/20 flex items-center justify-center">
                                     <Icon className="w-5 h-5 text-xdl-cyan" />
                                 </div>
-                                <p className="text-3xl font-bold text-xdl-cyan">{value}</p>
-                                <p className="text-xs text-xdl-text/45 leading-snug">{label}</p>
+                                <p className="text-3xl font-bold text-xdl-cyan">
+                                    {value}
+                                </p>
+                                <p className="text-xs text-xdl-text/45 leading-snug">
+                                    {label}
+                                </p>
                             </div>
                         ))}
                     </section>
@@ -86,7 +91,7 @@ export default async function AboutPage({ params }: Props) {
                                 {t("s1.body")}
                             </p>
                         </div>
-                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
+                        <div className="relative aspect-4/3 rounded-2xl overflow-hidden">
                             <Image
                                 src="/about1.jpg"
                                 alt={t("s1.title")}
@@ -98,9 +103,9 @@ export default async function AboutPage({ params }: Props) {
 
                     {/* S2 — Mission: image left, text right */}
                     <section className="grid md:grid-cols-2 gap-12 items-center">
-                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden order-2 md:order-1">
+                        <div className="relative aspect-4/3 rounded-2xl overflow-hidden order-2 md:order-1">
                             <Image
-                                src="/about1.jpg"
+                                src="/about2.jpg"
                                 alt={t("s2.title")}
                                 fill
                                 className="object-cover"
@@ -133,16 +138,21 @@ export default async function AboutPage({ params }: Props) {
                             </p>
                             <ul className="space-y-2">
                                 {s3Items.map((item) => (
-                                    <li key={item} className="flex items-start gap-2.5">
+                                    <li
+                                        key={item}
+                                        className="flex items-start gap-2.5"
+                                    >
                                         <CheckCircle className="w-4 h-4 text-xdl-cyan mt-0.5 shrink-0" />
-                                        <span className="text-sm text-xdl-text/60 leading-relaxed">{item}</span>
+                                        <span className="text-sm text-xdl-text/60 leading-relaxed">
+                                            {item}
+                                        </span>
                                     </li>
                                 ))}
                             </ul>
                         </div>
-                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
+                        <div className="relative aspect-4/3 rounded-2xl overflow-hidden">
                             <Image
-                                src="/about1.jpg"
+                                src="/about3.jpg"
                                 alt={t("s3.title")}
                                 fill
                                 className="object-cover"
@@ -152,9 +162,9 @@ export default async function AboutPage({ params }: Props) {
 
                     {/* S4 — Vision: image left, text right */}
                     <section className="grid md:grid-cols-2 gap-12 items-center">
-                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden order-2 md:order-1">
+                        <div className="relative aspect-4/3 rounded-2xl overflow-hidden order-2 md:order-1">
                             <Image
-                                src="/about1.jpg"
+                                src="/about4.jpg"
                                 alt={t("s4.title")}
                                 fill
                                 className="object-cover"
@@ -191,15 +201,19 @@ export default async function AboutPage({ params }: Props) {
                                         key={item.title}
                                         className="p-4 rounded-xl bg-xdl-card border border-xdl-cyan/10 space-y-1"
                                     >
-                                        <p className="text-sm font-semibold text-xdl-cyan">{item.title}</p>
-                                        <p className="text-xs text-xdl-text/50 leading-relaxed">{item.desc}</p>
+                                        <p className="text-sm font-semibold text-xdl-cyan">
+                                            {item.title}
+                                        </p>
+                                        <p className="text-xs text-xdl-text/50 leading-relaxed">
+                                            {item.desc}
+                                        </p>
                                     </div>
                                 ))}
                             </div>
                         </div>
-                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
+                        <div className="relative aspect-4/3 rounded-2xl overflow-hidden">
                             <Image
-                                src="/about1.jpg"
+                                src="/about5.jpg"
                                 alt={t("s5.title")}
                                 fill
                                 className="object-cover"
@@ -209,9 +223,9 @@ export default async function AboutPage({ params }: Props) {
 
                     {/* S6 — Experience: image left, text right */}
                     <section className="grid md:grid-cols-2 gap-12 items-center">
-                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden order-2 md:order-1">
+                        <div className="relative aspect-4/3 rounded-2xl overflow-hidden order-2 md:order-1">
                             <Image
-                                src="/about1.jpg"
+                                src="/about6.jpg"
                                 alt={t("s6.title")}
                                 fill
                                 className="object-cover"
@@ -249,7 +263,6 @@ export default async function AboutPage({ params }: Props) {
                             </Button>
                         </Link>
                     </section>
-
                 </div>
             </main>
 
