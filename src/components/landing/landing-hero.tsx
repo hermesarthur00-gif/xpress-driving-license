@@ -292,11 +292,11 @@ export default function LandingHero() {
                         </div>
 
                         {/* Quick stats */}
-                        <div className="flex gap-8">
+                        <div className="flex gap-4 lg:gap-8">
                             {quickStats.map((s) => (
                                 <div
                                     key={s.label}
-                                    className="border border-xdl-cyan/40 p-2 rounded-lg"
+                                    className="border border-xdl-cyan/40 px-3 py-6 rounded-lg"
                                 >
                                     <p className="text-xl lg:text-2xl font-bold text-xdl-cyan">
                                         {s.value}
