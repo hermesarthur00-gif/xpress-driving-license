@@ -15,10 +15,10 @@ export default function LandingFooter() {
 
     const navLinks = [
         { label: nav("howItWorks"), href: "#how-it-works" },
-        { label: nav("features"),   href: "#features" },
+        { label: nav("features"), href: "#features" },
         { label: nav("testimonials"), href: "#testimonials" },
-        { label: nav("faq"),        href: "#faq" },
-        { label: nav("about"),      href: "/about" },
+        { label: nav("faq"), href: "#faq" },
+        { label: nav("about"), href: "/about" },
     ];
 
     const socialLinks = [
@@ -40,9 +40,9 @@ export default function LandingFooter() {
                             <Image
                                 src="/logo.jpg"
                                 alt="Express Driving Licence"
-                                width={32}
-                                height={32}
-                                className="rounded-lg object-cover"
+                                width={28}
+                                height={28}
+                                className="object-cover"
                             />
                             <span className="font-bold text-sm bg-linear-to-r from-xdl-cyan to-xdl-violet bg-clip-text text-transparent">
                                 Express Driving Licence

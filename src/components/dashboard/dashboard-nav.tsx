@@ -25,7 +25,13 @@ export default function DashboardNav() {
         <header className="fixed top-0 w-full z-50 backdrop-blur-xl bg-xdl-dark/80 border-b border-xdl-cyan/10">
             <div className="max-w-5xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-4">
                 <Link href="/" className="flex items-center gap-2 shrink-0">
-                    <Image src="/logo.jpg" alt="Express Driving Licence" width={32} height={32} className="rounded-lg object-cover" />
+                    <Image
+                        src="/logo.jpg"
+                        alt="Express Driving Licence"
+                        width={28}
+                        height={28}
+                        className="object-cover"
+                    />
                     <span className="font-bold text-sm bg-linear-to-r from-xdl-cyan to-xdl-violet bg-clip-text text-transparent hidden sm:block">
                         Express Driving Licence
                     </span>
@@ -67,31 +73,42 @@ export default function DashboardNav() {
                                 <Menu className="w-5 h-5" />
                             </Button>
                         </SheetTrigger>
-                        <SheetContent side="right" className="bg-xdl-deeper border-xdl-cyan/10 w-64">
+                        <SheetContent
+                            side="right"
+                            className="bg-xdl-deeper border-xdl-cyan/10 w-64"
+                        >
                             <div className="flex flex-col gap-6 pt-8">
                                 <div className="flex items-center gap-2">
-                                    <Image src="/logo.jpg" alt="Express Driving Licence" width={28} height={28} className="rounded-lg object-cover" />
+                                    <Image
+                                        src="/logo.jpg"
+                                        alt="Express Driving Licence"
+                                        width={28}
+                                        height={28}
+                                        className="rounded-lg object-cover"
+                                    />
                                     <span className="font-bold text-sm text-xdl-text">
                                         Express Driving Licence
                                     </span>
                                 </div>
                                 <nav className="flex flex-col gap-1">
-                                    {navLinks.map(({ label, href, icon: Icon }) => (
-                                        <Link
-                                            key={href}
-                                            href={href}
-                                            onClick={() => setOpen(false)}
-                                            className={cn(
-                                                "flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm transition-colors",
-                                                pathname === href
-                                                    ? "bg-xdl-cyan/10 text-xdl-cyan"
-                                                    : "text-xdl-text/70 hover:text-xdl-cyan hover:bg-xdl-cyan/5",
-                                            )}
-                                        >
-                                            <Icon className="w-4 h-4" />
-                                            {label}
-                                        </Link>
-                                    ))}
+                                    {navLinks.map(
+                                        ({ label, href, icon: Icon }) => (
+                                            <Link
+                                                key={href}
+                                                href={href}
+                                                onClick={() => setOpen(false)}
+                                                className={cn(
+                                                    "flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm transition-colors",
+                                                    pathname === href
+                                                        ? "bg-xdl-cyan/10 text-xdl-cyan"
+                                                        : "text-xdl-text/70 hover:text-xdl-cyan hover:bg-xdl-cyan/5",
+                                                )}
+                                            >
+                                                <Icon className="w-4 h-4" />
+                                                {label}
+                                            </Link>
+                                        ),
+                                    )}
                                 </nav>
                             </div>
                         </SheetContent>

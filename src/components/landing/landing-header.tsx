@@ -16,19 +16,24 @@ export default function LandingHeader() {
 
     const navLinks = [
         { label: t("nav.howItWorks"), href: "#how-it-works" },
-        { label: t("nav.features"),   href: "#features" },
+        { label: t("nav.features"), href: "#features" },
         { label: t("nav.testimonials"), href: "#testimonials" },
-        { label: t("nav.faq"),        href: "#faq" },
-        { label: t("nav.about"),      href: "/about" },
+        { label: t("nav.faq"), href: "#faq" },
+        { label: t("nav.about"), href: "/about" },
     ];
 
     return (
         <header className="fixed top-0 w-full z-50 backdrop-blur-xl bg-xdl-dark/70 border-b border-xdl-cyan/10">
             <div className="max-w-7xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-4">
-
                 {/* Logo */}
                 <Link href="/" className="flex items-center gap-2 shrink-0">
-                    <Image src="/logo.jpg" alt="Express Driving Licence" width={32} height={32} className="rounded-lg object-cover" />
+                    <Image
+                        src="/logo.jpg"
+                        alt="Express Driving Licence"
+                        width={28}
+                        height={28}
+                        className="object-cover"
+                    />
                     <span className="font-bold text-sm tracking-tight bg-linear-to-r from-xdl-cyan to-xdl-violet bg-clip-text text-transparent hidden sm:block">
                         Express Driving Licence
                     </span>
@@ -56,7 +61,7 @@ export default function LandingHeader() {
                             >
                                 {link.label}
                             </a>
-                        )
+                        ),
                     )}
                 </nav>
 
@@ -106,10 +111,19 @@ export default function LandingHeader() {
                                 <Menu className="w-5 h-5" />
                             </Button>
                         </SheetTrigger>
-                        <SheetContent side="right" className="bg-xdl-deeper border-xdl-cyan/10 w-64">
+                        <SheetContent
+                            side="right"
+                            className="bg-xdl-deeper border-xdl-cyan/10 w-64"
+                        >
                             <div className="flex flex-col gap-6 pt-8">
                                 <div className="flex items-center gap-2">
-                                    <Image src="/logo.jpg" alt="Express Driving Licence" width={28} height={28} className="rounded-lg object-cover" />
+                                    <Image
+                                        src="/logo.jpg"
+                                        alt="Express Driving Licence"
+                                        width={28}
+                                        height={28}
+                                        className="rounded-lg object-cover"
+                                    />
                                     <span className="font-bold text-sm text-xdl-text">
                                         Express Driving Licence
                                     </span>
@@ -134,25 +148,40 @@ export default function LandingHeader() {
                                             >
                                                 {link.label}
                                             </a>
-                                        )
+                                        ),
                                     )}
                                 </nav>
                                 <div className="flex flex-col gap-2 pt-2 border-t border-xdl-cyan/10">
                                     <SignedOut>
-                                        <Link href="/sign-in" onClick={() => setOpen(false)}>
-                                            <Button variant="ghost" className="w-full justify-start text-xdl-text/70">
+                                        <Link
+                                            href="/sign-in"
+                                            onClick={() => setOpen(false)}
+                                        >
+                                            <Button
+                                                variant="ghost"
+                                                className="w-full justify-start text-xdl-text/70"
+                                            >
                                                 {t("common.signIn")}
                                             </Button>
                                         </Link>
-                                        <Link href="/sign-up" onClick={() => setOpen(false)}>
+                                        <Link
+                                            href="/sign-up"
+                                            onClick={() => setOpen(false)}
+                                        >
                                             <Button className="w-full bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-semibold">
                                                 {t("nav.apply")}
                                             </Button>
                                         </Link>
                                     </SignedOut>
                                     <SignedIn>
-                                        <Link href="/dashboard" onClick={() => setOpen(false)}>
-                                            <Button variant="ghost" className="w-full justify-start text-xdl-text/70">
+                                        <Link
+                                            href="/dashboard"
+                                            onClick={() => setOpen(false)}
+                                        >
+                                            <Button
+                                                variant="ghost"
+                                                className="w-full justify-start text-xdl-text/70"
+                                            >
                                                 {t("nav.dashboard")}
                                             </Button>
                                         </Link>
