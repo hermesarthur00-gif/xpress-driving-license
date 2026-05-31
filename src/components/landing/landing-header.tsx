@@ -15,10 +15,10 @@ export default function LandingHeader() {
     const [open, setOpen] = useState(false);
 
     const navLinks = [
-        { label: t("nav.howItWorks"), href: "#how-it-works" },
-        { label: t("nav.features"), href: "#features" },
-        { label: t("nav.testimonials"), href: "#testimonials" },
-        { label: t("nav.faq"), href: "#faq" },
+        { label: t("nav.howItWorks"), href: "/#how-it-works" },
+        { label: t("nav.features"), href: "/#features" },
+        { label: t("nav.testimonials"), href: "/#testimonials" },
+        { label: t("nav.faq"), href: "/#faq" },
         { label: t("nav.about"), href: "/about" },
     ];
 
