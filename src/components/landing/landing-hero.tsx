@@ -22,6 +22,8 @@ const LOCALE_TO_COUNTRY: Record<string, string> = {
     nl: "nl",
     pl: "pl",
     pt: "pt",
+    be: "be",
+    ch: "ch",
 };
 
 function subscribeMQ(cb: () => void) {
