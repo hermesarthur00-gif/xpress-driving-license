@@ -213,7 +213,15 @@
         "verifyButton": "Verify Email",
         "verifyCode": "Verification code",
         "resend": "Resend code",
-        "backToSignIn": "Back to sign in"
+        "backToSignIn": "Back to sign in",
+        "forgotPasswordLink": "Forgot password?",
+        "forgotPasswordTitle": "Forgot Password",
+        "forgotPasswordSubtitle": "Enter your email to receive a reset code",
+        "forgotPasswordButton": "Send reset code",
+        "resetCodeTitle": "New Password",
+        "resetCodeSubtitle": "Enter the code sent to {email} and your new password",
+        "newPassword": "New password",
+        "resetButton": "Reset password"
     },
     "dashboard": {
         "title": "My Dashboard",

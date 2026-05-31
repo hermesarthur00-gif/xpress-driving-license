@@ -213,7 +213,15 @@
         "verifyButton": "Zweryfikuj e-mail",
         "verifyCode": "Kod weryfikacyjny",
         "resend": "Wyślij kod ponownie",
-        "backToSignIn": "Wróć do logowania"
+        "backToSignIn": "Wróć do logowania",
+        "forgotPasswordLink": "Zapomniałeś hasła?",
+        "forgotPasswordTitle": "Zapomniałeś hasła?",
+        "forgotPasswordSubtitle": "Podaj swój adres e-mail, aby otrzymać kod resetowania",
+        "forgotPasswordButton": "Wyślij kod",
+        "resetCodeTitle": "Nowe hasło",
+        "resetCodeSubtitle": "Wprowadź kod wysłany na {email} i swoje nowe hasło",
+        "newPassword": "Nowe hasło",
+        "resetButton": "Zresetuj hasło"
     },
     "dashboard": {
         "title": "Mój Panel",

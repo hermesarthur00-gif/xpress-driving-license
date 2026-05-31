@@ -213,7 +213,15 @@
         "verifyButton": "E-mail verifiëren",
         "verifyCode": "Verificatiecode",
         "resend": "Code opnieuw verzenden",
-        "backToSignIn": "Terug naar inloggen"
+        "backToSignIn": "Terug naar inloggen",
+        "forgotPasswordLink": "Wachtwoord vergeten?",
+        "forgotPasswordTitle": "Wachtwoord vergeten",
+        "forgotPasswordSubtitle": "Voer uw e-mailadres in om een resetcode te ontvangen",
+        "forgotPasswordButton": "Code verzenden",
+        "resetCodeTitle": "Nieuw wachtwoord",
+        "resetCodeSubtitle": "Voer de code in die naar {email} is verzonden en uw nieuwe wachtwoord",
+        "newPassword": "Nieuw wachtwoord",
+        "resetButton": "Wachtwoord opnieuw instellen"
     },
     "dashboard": {
         "title": "Mijn Omgeving",

@@ -213,7 +213,15 @@
         "verifyButton": "Verifica e-mail",
         "verifyCode": "Codice di verifica",
         "resend": "Invia di nuovo il codice",
-        "backToSignIn": "Torna all'accesso"
+        "backToSignIn": "Torna all'accesso",
+        "forgotPasswordLink": "Password dimenticata?",
+        "forgotPasswordTitle": "Password dimenticata",
+        "forgotPasswordSubtitle": "Inserisci la tua email per ricevere un codice di reset",
+        "forgotPasswordButton": "Invia codice",
+        "resetCodeTitle": "Nuova password",
+        "resetCodeSubtitle": "Inserisci il codice inviato a {email} e la tua nuova password",
+        "newPassword": "Nuova password",
+        "resetButton": "Reimposta password"
     },
     "dashboard": {
         "title": "La Mia Area",

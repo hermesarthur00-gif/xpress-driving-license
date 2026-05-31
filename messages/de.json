@@ -213,7 +213,15 @@
         "verifyButton": "E-Mail bestätigen",
         "verifyCode": "Bestätigungscode",
         "resend": "Code erneut senden",
-        "backToSignIn": "Zurück zur Anmeldung"
+        "backToSignIn": "Zurück zur Anmeldung",
+        "forgotPasswordLink": "Passwort vergessen?",
+        "forgotPasswordTitle": "Passwort vergessen",
+        "forgotPasswordSubtitle": "Geben Sie Ihre E-Mail-Adresse ein, um einen Reset-Code zu erhalten",
+        "forgotPasswordButton": "Code senden",
+        "resetCodeTitle": "Neues Passwort",
+        "resetCodeSubtitle": "Geben Sie den an {email} gesendeten Code und Ihr neues Passwort ein",
+        "newPassword": "Neues Passwort",
+        "resetButton": "Passwort zurücksetzen"
     },
     "dashboard": {
         "title": "Mein Bereich",

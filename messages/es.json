@@ -213,7 +213,15 @@
         "verifyButton": "Verificar correo",
         "verifyCode": "Código de verificación",
         "resend": "Reenviar código",
-        "backToSignIn": "Volver al inicio de sesión"
+        "backToSignIn": "Volver al inicio de sesión",
+        "forgotPasswordLink": "¿Olvidaste tu contraseña?",
+        "forgotPasswordTitle": "¿Olvidaste tu contraseña?",
+        "forgotPasswordSubtitle": "Introduce tu correo para recibir un código de restablecimiento",
+        "forgotPasswordButton": "Enviar código",
+        "resetCodeTitle": "Nueva contraseña",
+        "resetCodeSubtitle": "Introduce el código enviado a {email} y tu nueva contraseña",
+        "newPassword": "Nueva contraseña",
+        "resetButton": "Restablecer contraseña"
     },
     "dashboard": {
         "title": "Mi Panel",

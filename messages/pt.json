@@ -213,7 +213,15 @@
         "verifyButton": "Verificar e-mail",
         "verifyCode": "Código de verificação",
         "resend": "Reenviar código",
-        "backToSignIn": "Voltar ao início de sessão"
+        "backToSignIn": "Voltar ao início de sessão",
+        "forgotPasswordLink": "Esqueceu a senha?",
+        "forgotPasswordTitle": "Esqueceu a senha?",
+        "forgotPasswordSubtitle": "Insira o seu e-mail para receber um código de redefinição",
+        "forgotPasswordButton": "Enviar código",
+        "resetCodeTitle": "Nova senha",
+        "resetCodeSubtitle": "Insira o código enviado para {email} e a sua nova senha",
+        "newPassword": "Nova senha",
+        "resetButton": "Redefinir senha"
     },
     "dashboard": {
         "title": "A Minha Área",
