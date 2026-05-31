@@ -58,7 +58,7 @@ export default function RootLayout({
 }>) {
     return (
         <ClerkProvider>
-            <html lang="en" className="scroll-smooth" suppressHydrationWarning>
+            <html className="scroll-smooth" suppressHydrationWarning>
                 <body
                     className={`${spaceGrotesk.variable} ${spaceMono.variable} font-sans antialiased`}
                 >
