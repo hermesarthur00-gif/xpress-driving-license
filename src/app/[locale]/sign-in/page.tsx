@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useSignIn } from "@clerk/nextjs";
+import { useSignIn, useAuth } from "@clerk/nextjs";
 import { useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
@@ -16,6 +16,7 @@ import { cn } from "@/lib/utils";
 export default function SignInPage() {
     const t = useTranslations("auth");
     const { isLoaded, signIn, setActive } = useSignIn();
+    const { isSignedIn } = useAuth();
     const router = useRouter();
 
     const [email, setEmail] = useState("");
@@ -31,6 +32,11 @@ export default function SignInPage() {
                 <div className="w-6 h-6 rounded-full border-2 border-xdl-cyan border-t-transparent animate-spin" />
             </div>
         );
+    }
+
+    if (isSignedIn) {
+        router.replace("/dashboard");
+        return null;
     }
 
     const handleSignIn = async (e: React.FormEvent) => {
