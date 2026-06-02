@@ -32,7 +32,7 @@
         "testimonials": "Opinie",
         "faq": "FAQ",
         "apply": "Złóż Wniosek",
-        "dashboard": "Mój Panel",
+        "dashboard": "Moje konto",
         "signIn": "Zaloguj się",
         "signUp": "Rozpocznij",
         "about": "O nas",
@@ -225,7 +225,7 @@
         "resetButton": "Zresetuj hasło"
     },
     "dashboard": {
-        "title": "Mój Panel",
+        "title": "Moje konto",
         "welcome": "Witaj ponownie, {name}",
         "myRequests": "Moje Wnioski",
         "newRequest": "Nowy Wniosek",

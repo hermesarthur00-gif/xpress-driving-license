@@ -32,7 +32,7 @@
         "testimonials": "Testimonios",
         "faq": "Preguntas Frecuentes",
         "apply": "Solicitar Ahora",
-        "dashboard": "Mi Panel",
+        "dashboard": "Mi cuenta",
         "signIn": "Iniciar Sesión",
         "signUp": "Comenzar",
         "about": "Sobre nosotros",
@@ -225,7 +225,7 @@
         "resetButton": "Restablecer contraseña"
     },
     "dashboard": {
-        "title": "Mi Panel",
+        "title": "Mi cuenta",
         "welcome": "Bienvenido de nuevo, {name}",
         "myRequests": "Mis Solicitudes",
         "newRequest": "Nueva Solicitud",

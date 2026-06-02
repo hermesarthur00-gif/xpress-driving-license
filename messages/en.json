@@ -32,7 +32,7 @@
         "testimonials": "Testimonials",
         "faq": "FAQ",
         "apply": "Apply Now",
-        "dashboard": "My Dashboard",
+        "dashboard": "My Account",
         "signIn": "Sign In",
         "signUp": "Get Started",
         "about": "About Us",
@@ -225,7 +225,7 @@
         "resetButton": "Reset password"
     },
     "dashboard": {
-        "title": "My Dashboard",
+        "title": "My Account",
         "welcome": "Welcome back, {name}",
         "myRequests": "My Requests",
         "newRequest": "New Application",

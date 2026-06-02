@@ -32,7 +32,7 @@
         "testimonials": "Testemunhos",
         "faq": "FAQ",
         "apply": "Candidatar-se",
-        "dashboard": "A Minha Área",
+        "dashboard": "Minha conta",
         "signIn": "Entrar",
         "signUp": "Começar",
         "about": "Sobre nós",
@@ -225,7 +225,7 @@
         "resetButton": "Redefinir senha"
     },
     "dashboard": {
-        "title": "A Minha Área",
+        "title": "Minha conta",
         "welcome": "Bem-vindo de volta, {name}",
         "myRequests": "As Minhas Candidaturas",
         "newRequest": "Nova Candidatura",

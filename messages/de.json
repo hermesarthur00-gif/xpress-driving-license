@@ -32,7 +32,7 @@
         "testimonials": "Kundenstimmen",
         "faq": "FAQ",
         "apply": "Jetzt Beantragen",
-        "dashboard": "Mein Bereich",
+        "dashboard": "Mein Konto",
         "signIn": "Anmelden",
         "signUp": "Loslegen",
         "about": "Über uns",
@@ -225,7 +225,7 @@
         "resetButton": "Passwort zurücksetzen"
     },
     "dashboard": {
-        "title": "Mein Bereich",
+        "title": "Mein Konto",
         "welcome": "Willkommen zurück, {name}",
         "myRequests": "Meine Anträge",
         "newRequest": "Neuer Antrag",

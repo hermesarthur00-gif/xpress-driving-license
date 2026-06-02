@@ -32,7 +32,7 @@
         "testimonials": "Testimonianze",
         "faq": "FAQ",
         "apply": "Fai Domanda",
-        "dashboard": "La Mia Area",
+        "dashboard": "Il mio account",
         "signIn": "Accedi",
         "signUp": "Inizia",
         "about": "Chi siamo",
@@ -225,7 +225,7 @@
         "resetButton": "Reimposta password"
     },
     "dashboard": {
-        "title": "La Mia Area",
+        "title": "Il mio account",
         "welcome": "Bentornato, {name}",
         "myRequests": "Le Mie Domande",
         "newRequest": "Nuova Domanda",

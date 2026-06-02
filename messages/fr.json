@@ -32,7 +32,7 @@
         "testimonials": "Témoignages",
         "faq": "FAQ",
         "apply": "Faire une Demande",
-        "dashboard": "Mon Espace",
+        "dashboard": "Mon compte",
         "signIn": "Se Connecter",
         "signUp": "Commencer",
         "about": "À propos",
@@ -225,7 +225,7 @@
         "resetButton": "Réinitialiser le mot de passe"
     },
     "dashboard": {
-        "title": "Mon Espace",
+        "title": "Mon compte",
         "welcome": "Bon retour, {name}",
         "myRequests": "Mes Demandes",
         "newRequest": "Nouvelle Demande",
