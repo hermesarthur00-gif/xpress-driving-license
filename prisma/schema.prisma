@@ -180,3 +180,17 @@ model BankTransferSubmission {
   @@index([paymentPageId])
   @@index([createdAt])
 }
+
+model ContactSettings {
+  id        String   @id @default(cuid())
+  locale    String   @unique
+  whatsapp  String?
+  email     String   @default("contact@xpressdrivinglicense.com")
+  tiktok    String?
+  facebook  String?
+  instagram String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([locale])
+}

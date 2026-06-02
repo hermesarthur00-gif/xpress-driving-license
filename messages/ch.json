@@ -35,7 +35,8 @@
         "dashboard": "Mein Bereich",
         "signIn": "Anmelden",
         "signUp": "Loslegen",
-        "about": "Über uns"
+        "about": "Über uns",
+        "contact": "Kontakt"
     },
     "landing": {
         "hero": {
@@ -630,6 +631,27 @@
                 "p1": "Im Falle eines Streits können Sie uns direkt unter contact@xpressdrivinglicense.com kontaktieren.",
                 "p2": "Als Verbraucher in der Schweiz können Sie den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) oder den zuständigen Ombudsmann kontaktieren."
             }
+        }
+    },
+    "contact": {
+        "meta": {
+            "title": "Kontakt — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Support",
+            "title": "Kontaktieren Sie uns in",
+            "subtitle": "Unser Team steht Ihnen für alle Fragen zur Verfügung. Wählen Sie die Kontaktmethode, die Ihnen am besten passt."
+        },
+        "whatsapp": "WhatsApp",
+        "whatsappDesc": "Klicken Sie, um ein WhatsApp-Gespräch zu starten. Wir antworten schnell.",
+        "email": "E-Mail",
+        "emailDesc": "Senden Sie uns eine E-Mail und wir antworten Ihnen innerhalb von 24 Stunden.",
+        "social": "Folgen Sie uns",
+        "socialTitle": "Finden Sie uns in den sozialen Medien",
+        "cta": {
+            "title": "Bereit für Ihren Führerschein?",
+            "subtitle": "Schliessen Sie sich tausenden Fahrern in ganz Europa an, die Express Driving Licence vertrauen.",
+            "button": "Jetzt bewerben"
         }
     }
 }

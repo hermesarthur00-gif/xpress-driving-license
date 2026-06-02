@@ -35,7 +35,8 @@
         "dashboard": "Mijn Omgeving",
         "signIn": "Inloggen",
         "signUp": "Aan de slag",
-        "about": "Over ons"
+        "about": "Over ons",
+        "contact": "Contact"
     },
     "landing": {
         "hero": {
@@ -632,6 +633,27 @@
                 "p1": "In geval van een geschil kunt u rechtstreeks contact met ons opnemen via contact@xpressdrivinglicense.com voor een minnelijke schikking.",
                 "p2": "Als consument wonend in de Europese Unie kunt u ook het EU Online Dispute Resolution platform gebruiken: ec.europa.eu/odr"
             }
+        }
+    },
+    "contact": {
+        "meta": {
+            "title": "Contact — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Ondersteuning",
+            "title": "Neem contact op in",
+            "subtitle": "Ons team staat klaar om al uw vragen te beantwoorden. Kies de contactmethode die u het beste uitkomt."
+        },
+        "whatsapp": "WhatsApp",
+        "whatsappDesc": "Klik om een WhatsApp-gesprek te starten. We reageren snel.",
+        "email": "E-mail",
+        "emailDesc": "Stuur ons een e-mail en we reageren binnen 24 uur.",
+        "social": "Volg ons",
+        "socialTitle": "Vind ons op sociale media",
+        "cta": {
+            "title": "Klaar voor uw rijbewijs?",
+            "subtitle": "Sluit u aan bij duizenden rijders in heel Europa die Express Driving Licence vertrouwen.",
+            "button": "Aanvraag starten"
         }
     }
 }

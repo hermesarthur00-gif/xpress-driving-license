@@ -35,7 +35,8 @@
         "dashboard": "Mój Panel",
         "signIn": "Zaloguj się",
         "signUp": "Rozpocznij",
-        "about": "O nas"
+        "about": "O nas",
+        "contact": "Kontakt"
     },
     "landing": {
         "hero": {
@@ -632,6 +633,27 @@
                 "p1": "W przypadku sporu możesz skontaktować się z nami bezpośrednio pod adresem contact@xpressdrivinglicense.com, aby szukać polubownego rozwiązania.",
                 "p2": "Jako konsument zamieszkały w Unii Europejskiej możesz również skorzystać z platformy UE ds. Internetowego Rozstrzygania Sporów: ec.europa.eu/odr"
             }
+        }
+    },
+    "contact": {
+        "meta": {
+            "title": "Kontakt — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Wsparcie",
+            "title": "Skontaktuj się z nami w",
+            "subtitle": "Nasz zespół jest do dyspozycji, aby odpowiedzieć na wszystkie Twoje pytania. Wybierz preferowany sposób kontaktu."
+        },
+        "whatsapp": "WhatsApp",
+        "whatsappDesc": "Kliknij, aby rozpocząć rozmowę na WhatsApp. Odpowiadamy szybko.",
+        "email": "E-mail",
+        "emailDesc": "Wyślij nam e-mail, a odpowiemy w ciągu 24 godzin.",
+        "social": "Obserwuj nas",
+        "socialTitle": "Znajdź nas w mediach społecznościowych",
+        "cta": {
+            "title": "Gotowy na prawo jazdy?",
+            "subtitle": "Dołącz do tysięcy kierowców w całej Europie, którzy ufają Express Driving Licence.",
+            "button": "Rozpocznij wniosek"
         }
     }
 }

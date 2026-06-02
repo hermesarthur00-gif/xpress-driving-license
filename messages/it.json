@@ -35,7 +35,8 @@
         "dashboard": "La Mia Area",
         "signIn": "Accedi",
         "signUp": "Inizia",
-        "about": "Chi siamo"
+        "about": "Chi siamo",
+        "contact": "Contatti"
     },
     "landing": {
         "hero": {
@@ -632,6 +633,27 @@
                 "p1": "In caso di controversia, potete contattarci direttamente a contact@xpressdrivinglicense.com per cercare una soluzione amichevole.",
                 "p2": "Come consumatori residenti nell'Unione Europea, potete anche utilizzare la piattaforma EU di Risoluzione delle Controversie Online: ec.europa.eu/odr"
             }
+        }
+    },
+    "contact": {
+        "meta": {
+            "title": "Contattaci — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Supporto",
+            "title": "Contattaci in",
+            "subtitle": "Il nostro team è disponibile per rispondere a tutte le vostre domande. Scegliete il metodo di contatto più adatto a voi."
+        },
+        "whatsapp": "WhatsApp",
+        "whatsappDesc": "Clicca per avviare una conversazione su WhatsApp. Rispondiamo rapidamente.",
+        "email": "Email",
+        "emailDesc": "Inviaci un'email e ti risponderemo entro 24 ore.",
+        "social": "Seguici",
+        "socialTitle": "Trovaci sui social media",
+        "cta": {
+            "title": "Pronto per ottenere la patente?",
+            "subtitle": "Unisciti a migliaia di guidatori in tutta Europa che si fidano di Express Driving Licence.",
+            "button": "Inizia la tua domanda"
         }
     }
 }

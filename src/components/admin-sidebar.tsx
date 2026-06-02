@@ -13,6 +13,7 @@ import {
     Menu,
     Building2,
     FileText,
+    Phone,
 } from "lucide-react";
 import { UserButton } from "@clerk/nextjs";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
@@ -39,6 +40,11 @@ const navItems = [
         label: "Virement bancaire",
         href: "/admin/bank-transfer",
         icon: Building2,
+    },
+    {
+        label: "Contact",
+        href: "/admin/contact-settings",
+        icon: Phone,
     },
     {
         label: "Utilisateurs",

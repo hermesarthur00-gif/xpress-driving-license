@@ -20,6 +20,7 @@ export default function LandingHeader() {
         { label: t("nav.testimonials"), href: "/#testimonials" },
         { label: t("nav.faq"), href: "/#faq" },
         { label: t("nav.about"), href: "/about" },
+        { label: t("nav.contact"), href: "/contact" },
     ];
 
     return (

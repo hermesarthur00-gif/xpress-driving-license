@@ -35,7 +35,8 @@
         "dashboard": "A Minha Área",
         "signIn": "Entrar",
         "signUp": "Começar",
-        "about": "Sobre nós"
+        "about": "Sobre nós",
+        "contact": "Contacto"
     },
     "landing": {
         "hero": {
@@ -632,6 +633,27 @@
                 "p1": "Em caso de litígio, pode contactar-nos diretamente em contact@xpressdrivinglicense.com para procurar uma resolução amigável.",
                 "p2": "Como consumidor residente na União Europeia, pode também utilizar a plataforma EU de Resolução de Litígios em Linha: ec.europa.eu/odr"
             }
+        }
+    },
+    "contact": {
+        "meta": {
+            "title": "Contacte-nos — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Suporte",
+            "title": "Contacte-nos em",
+            "subtitle": "A nossa equipa está disponível para responder a todas as suas dúvidas. Escolha a forma de contacto que mais lhe convém."
+        },
+        "whatsapp": "WhatsApp",
+        "whatsappDesc": "Clique para iniciar uma conversa no WhatsApp. Respondemos rapidamente.",
+        "email": "Email",
+        "emailDesc": "Envie-nos um email e responderemos em até 24 horas.",
+        "social": "Siga-nos",
+        "socialTitle": "Encontre-nos nas redes sociais",
+        "cta": {
+            "title": "Pronto para obter a sua carta?",
+            "subtitle": "Junte-se a milhares de condutores em toda a Europa que confiam na Express Driving Licence.",
+            "button": "Iniciar a minha candidatura"
         }
     }
 }

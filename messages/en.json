@@ -35,7 +35,8 @@
         "dashboard": "My Dashboard",
         "signIn": "Sign In",
         "signUp": "Get Started",
-        "about": "About Us"
+        "about": "About Us",
+        "contact": "Contact"
     },
     "landing": {
         "hero": {
@@ -630,6 +631,27 @@
                 "p1": "In the event of a dispute, you may contact us directly at contact@xpressdrivinglicense.com to seek an amicable resolution.",
                 "p2": "As a consumer residing in the European Union, you may also use the EU Online Dispute Resolution platform: ec.europa.eu/odr"
             }
+        }
+    },
+    "contact": {
+        "meta": {
+            "title": "Contact Us — Express Driving Licence"
+        },
+        "hero": {
+            "badge": "Support",
+            "title": "Contact Us in",
+            "subtitle": "Our team is available to answer all your questions. Choose the contact method that suits you best."
+        },
+        "whatsapp": "WhatsApp",
+        "whatsappDesc": "Click to start a WhatsApp conversation. We respond quickly.",
+        "email": "Email",
+        "emailDesc": "Send us an email and we will get back to you within 24 hours.",
+        "social": "Follow Us",
+        "socialTitle": "Find us on social media",
+        "cta": {
+            "title": "Ready to Get Your Licence?",
+            "subtitle": "Join thousands of drivers across Europe who trust Express Driving Licence.",
+            "button": "Start Application"
         }
     }
 }
