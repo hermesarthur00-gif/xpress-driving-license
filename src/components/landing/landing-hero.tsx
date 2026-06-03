@@ -277,7 +277,7 @@ export default function LandingHero() {
                 src="/about1.jpg"
                 alt=""
                 fill
-                className="object-cover object-center opacity-[0.07] mix-blend-luminosity"
+                className="object-cover object-center opacity-[0.2] mix-blend-luminosity"
                 priority
                 aria-hidden
             />
