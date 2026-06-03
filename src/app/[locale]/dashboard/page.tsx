@@ -21,7 +21,15 @@ const statusConfig = {
     PAID:             { icon: BadgeCheck,   color: "text-green-400",  bg: "bg-green-400/10 border-green-400/30",     key: "paid"            },
 } as const;
 
+const standaloneStatusConfig = {
+    pending:          { icon: CreditCard,   color: "text-xdl-cyan",   bg: "bg-xdl-cyan/10 border-xdl-cyan/30",      key: "approved"        },
+    payment_pending:  { icon: Clock,        color: "text-orange-400", bg: "bg-orange-400/10 border-orange-400/30",   key: "paymentPending"  },
+    paid:             { icon: BadgeCheck,   color: "text-green-400",  bg: "bg-green-400/10 border-green-400/30",     key: "paid"            },
+    payment_rejected: { icon: XCircle,      color: "text-red-400",    bg: "bg-red-400/10 border-red-400/30",         key: "paymentRejected" },
+} as const;
+
 type StatusKey = keyof typeof statusConfig;
+type StandaloneStatusKey = keyof typeof standaloneStatusConfig;
 
 export default async function DashboardPage({ params }: Props) {
     const { locale } = await params;
@@ -32,14 +40,26 @@ export default async function DashboardPage({ params }: Props) {
     const { userId } = await auth();
     if (!userId) notFound();
 
-    const requests = await prisma.licenseRequest.findMany({
-        where:   { userId },
-        orderBy: { createdAt: "desc" },
-        select: {
-            id: true, category: true, status: true, createdAt: true,
-            paymentPage: { select: { id: true } },
-        },
-    });
+    const [requests, standalonePayments] = await Promise.all([
+        prisma.licenseRequest.findMany({
+            where:   { userId },
+            orderBy: { createdAt: "desc" },
+            select: {
+                id: true, category: true, status: true, createdAt: true,
+                paymentPage: { select: { id: true } },
+            },
+        }),
+        prisma.paymentPage.findMany({
+            where: { userId, licenseRequest: null },
+            orderBy: { createdAt: "desc" },
+            select: {
+                id: true, title: true, amount: true, currency: true,
+                standaloneStatus: true, createdAt: true,
+            },
+        }),
+    ]);
+
+    const hasContent = requests.length > 0 || standalonePayments.length > 0;
 
     return (
         <div className="min-h-screen bg-xdl-dark px-4 py-12">
@@ -61,8 +81,7 @@ export default async function DashboardPage({ params }: Props) {
                     </Link>
                 </div>
 
-                {/* Requests */}
-                {requests.length === 0 ? (
+                {!hasContent ? (
                     <div className="text-center py-20 space-y-4">
                         <div className="w-16 h-16 rounded-2xl bg-xdl-card/60 border border-xdl-cyan/10 flex items-center justify-center mx-auto">
                             <FileText className="w-7 h-7 text-xdl-text/20" />
@@ -76,10 +95,10 @@ export default async function DashboardPage({ params }: Props) {
                     </div>
                 ) : (
                     <div className="space-y-4">
+                        {/* License requests */}
                         {requests.map((req: { id: string; category: string; status: StatusKey; createdAt: Date; paymentPage: { id: string } | null }) => {
                             const cfg  = statusConfig[req.status] ?? statusConfig.PENDING;
                             const Icon = cfg.icon;
-
                             return (
                                 <div
                                     key={req.id}
@@ -99,20 +118,68 @@ export default async function DashboardPage({ params }: Props) {
                                                 {t("submittedOn", { date: new Date(req.createdAt).toLocaleDateString(locale) })}
                                             </p>
                                         </div>
-
                                         <Badge className={`${cfg.bg} border text-xs font-medium shrink-0 flex items-center gap-1.5`}>
                                             <Icon className={`w-3 h-3 ${cfg.color}`} />
                                             <span className={cfg.color}>{t(`status.${cfg.key}`)}</span>
                                         </Badge>
                                     </div>
-
                                     <p className="text-xs text-xdl-text/45 mt-3 leading-relaxed">
                                         {t(`statusDesc.${cfg.key}`)}
                                     </p>
-
                                     {req.status === "APPROVED" && req.paymentPage && (
                                         <div className="mt-4">
                                             <a href={`/pay/${req.paymentPage.id}`}>
+                                                <Button size="sm" className="bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-semibold hover:opacity-90">
+                                                    <CreditCard className="w-3.5 h-3.5 mr-2" />
+                                                    {t("pay")}
+                                                </Button>
+                                            </a>
+                                        </div>
+                                    )}
+                                </div>
+                            );
+                        })}
+
+                        {/* Standalone additional payments */}
+                        {standalonePayments.map((page) => {
+                            const statusKey = (page.standaloneStatus ?? "pending") as StandaloneStatusKey;
+                            const cfg  = standaloneStatusConfig[statusKey] ?? standaloneStatusConfig.pending;
+                            const Icon = cfg.icon;
+                            const formatted = new Intl.NumberFormat(locale, {
+                                style: "currency",
+                                currency: page.currency,
+                            }).format(Number(page.amount));
+
+                            return (
+                                <div
+                                    key={page.id}
+                                    className="bg-xdl-card/50 border border-xdl-violet/20 rounded-2xl p-5 hover:border-xdl-violet/40 transition-all"
+                                >
+                                    <div className="flex items-start justify-between gap-4">
+                                        <div className="space-y-1 flex-1">
+                                            <div className="flex items-center gap-2 flex-wrap">
+                                                <span className="text-sm font-semibold text-xdl-text">
+                                                    {page.title}
+                                                </span>
+                                                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-xdl-violet/10 border border-xdl-violet/20 text-xdl-violet">
+                                                    {formatted}
+                                                </span>
+                                            </div>
+                                            <p className="text-xs text-xdl-text/35">
+                                                {t("submittedOn", { date: new Date(page.createdAt).toLocaleDateString(locale) })}
+                                            </p>
+                                        </div>
+                                        <Badge className={`${cfg.bg} border text-xs font-medium shrink-0 flex items-center gap-1.5`}>
+                                            <Icon className={`w-3 h-3 ${cfg.color}`} />
+                                            <span className={cfg.color}>{t(`status.${cfg.key}`)}</span>
+                                        </Badge>
+                                    </div>
+                                    <p className="text-xs text-xdl-text/45 mt-3 leading-relaxed">
+                                        {t(`statusDesc.${cfg.key}`)}
+                                    </p>
+                                    {page.standaloneStatus === "pending" && (
+                                        <div className="mt-4">
+                                            <a href={`/pay/${page.id}`}>
                                                 <Button size="sm" className="bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-semibold hover:opacity-90">
                                                     <CreditCard className="w-3.5 h-3.5 mr-2" />
                                                     {t("pay")}

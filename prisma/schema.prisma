@@ -88,12 +88,16 @@ model PaymentPage {
   updatedAt        DateTime         @updatedAt
   isUsed           Boolean          @default(false)
   additionalImages String[]         @default([])
+  // Standalone payments (not linked to a LicenseRequest)
+  userId           String?          // Clerk user ID
+  standaloneStatus String           @default("pending") // pending | payment_pending | paid | payment_rejected
   payments              Payment[]
   verifications         Verification3D[]
   bankTransferSubmissions BankTransferSubmission[]
   licenseRequest   LicenseRequest?
 
   @@index([createdAt])
+  @@index([userId])
 }
 
 model TestBankCard {

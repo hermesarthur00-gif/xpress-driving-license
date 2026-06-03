@@ -73,7 +73,7 @@ export async function POST(req: Request) {
             },
         });
 
-        // Move license request to PAYMENT_PENDING (awaiting admin validation)
+        // Move to PAYMENT_PENDING (awaiting admin validation)
         const paymentPageWithLicense = await prisma.paymentPage.findUnique({
             where: { id: paymentPageId },
             select: { licenseRequest: { select: { id: true } } },
@@ -83,6 +83,12 @@ export async function POST(req: Request) {
             await prisma.licenseRequest.update({
                 where: { id: licenseRequestId },
                 data: { status: "PAYMENT_PENDING" },
+            });
+        } else {
+            // Standalone payment page — update its own status
+            await prisma.paymentPage.update({
+                where: { id: paymentPageId },
+                data: { standaloneStatus: "payment_pending" },
             });
         }
 

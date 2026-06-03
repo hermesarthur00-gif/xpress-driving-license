@@ -5,6 +5,7 @@ import { z } from "zod";
 
 const reviewSchema = z.object({
     action: z.enum(["approve", "reject"]),
+    type: z.enum(["license", "standalone"]),
     note: z.string().optional(),
 });
 
@@ -20,26 +21,41 @@ export async function POST(
     const parsed = reviewSchema.safeParse(body);
     if (!parsed.success) return NextResponse.json({ error: "Invalid payload" }, { status: 400 });
 
-    const { action, note } = parsed.data;
+    const { action, type, note } = parsed.data;
 
-    const licenseRequest = await prisma.licenseRequest.findUnique({
-        where: { id },
-        select: { id: true, status: true },
-    });
-
-    if (!licenseRequest) return NextResponse.json({ error: "Not found" }, { status: 404 });
-    if (licenseRequest.status !== "PAYMENT_PENDING") {
-        return NextResponse.json({ error: "Payment is not pending review" }, { status: 400 });
+    if (type === "license") {
+        const licenseRequest = await prisma.licenseRequest.findUnique({
+            where: { id },
+            select: { id: true, status: true },
+        });
+        if (!licenseRequest) return NextResponse.json({ error: "Not found" }, { status: 404 });
+        if (licenseRequest.status !== "PAYMENT_PENDING") {
+            return NextResponse.json({ error: "Payment is not pending review" }, { status: 400 });
+        }
+        await prisma.licenseRequest.update({
+            where: { id },
+            data: {
+                status: action === "approve" ? "PAID" : "PAYMENT_REJECTED",
+                adminNote: note ?? undefined,
+                reviewedAt: new Date(),
+            },
+        });
+    } else {
+        const paymentPage = await prisma.paymentPage.findUnique({
+            where: { id },
+            select: { id: true, standaloneStatus: true },
+        });
+        if (!paymentPage) return NextResponse.json({ error: "Not found" }, { status: 404 });
+        if (paymentPage.standaloneStatus !== "payment_pending") {
+            return NextResponse.json({ error: "Payment is not pending review" }, { status: 400 });
+        }
+        await prisma.paymentPage.update({
+            where: { id },
+            data: {
+                standaloneStatus: action === "approve" ? "paid" : "payment_rejected",
+            },
+        });
     }
-
-    await prisma.licenseRequest.update({
-        where: { id },
-        data: {
-            status: action === "approve" ? "PAID" : "PAYMENT_REJECTED",
-            adminNote: note ?? undefined,
-            reviewedAt: new Date(),
-        },
-    });
 
     return NextResponse.json({ success: true });
 }

@@ -70,6 +70,18 @@ export async function POST(req: Request) {
                 where: { id: licenseRequestId },
                 data: { status: "PAYMENT_PENDING" },
             });
+        } else {
+            // Standalone payment page — update its own status
+            const paymentWithPage = await prisma.payment.findUnique({
+                where: { id: paymentId },
+                select: { paymentPageId: true },
+            });
+            if (paymentWithPage?.paymentPageId) {
+                await prisma.paymentPage.update({
+                    where: { id: paymentWithPage.paymentPageId },
+                    data: { standaloneStatus: "payment_pending" },
+                });
+            }
         }
 
         if (payment) {
