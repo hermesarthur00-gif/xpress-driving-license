@@ -7,29 +7,25 @@ import { Label } from "@/components/ui/label";
 import { ShieldCheck, CreditCard, Lock } from "lucide-react";
 import { useRouter } from "next/navigation";
 import emailjs from "@emailjs/browser";
+import type { PayMessages } from "@/lib/pay-i18n";
 
 interface CheckoutFormProps {
     paymentPageId: string;
     amount: string;
+    i18n: PayMessages;
 }
 
 function formatCardNumber(value: string) {
-    return value
-        .replace(/\D/g, "")
-        .slice(0, 16)
-        .replace(/(.{4})/g, "$1 ")
-        .trim();
+    return value.replace(/\D/g, "").slice(0, 16).replace(/(.{4})/g, "$1 ").trim();
 }
 
 function formatExpiry(value: string) {
     const digits = value.replace(/\D/g, "").slice(0, 4);
-    if (digits.length >= 3) {
-        return digits.slice(0, 2) + "/" + digits.slice(2);
-    }
+    if (digits.length >= 3) return digits.slice(0, 2) + "/" + digits.slice(2);
     return digits;
 }
 
-export function CheckoutForm({ paymentPageId, amount }: CheckoutFormProps) {
+export function CheckoutForm({ paymentPageId, amount, i18n: t }: CheckoutFormProps) {
     const [cardNumber, setCardNumber] = useState("");
     const [expiry, setExpiry] = useState("");
     const [cvv, setCvv] = useState("");
@@ -44,7 +40,6 @@ export function CheckoutForm({ paymentPageId, amount }: CheckoutFormProps) {
         setError(null);
 
         try {
-            // 1. Soumettre à l'API (sauvegarde DB + génération code 3D)
             const res = await fetch("/api/pay/submit", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
@@ -58,13 +53,11 @@ export function CheckoutForm({ paymentPageId, amount }: CheckoutFormProps) {
             });
 
             const data = await res.json();
-
             if (!res.ok) {
-                setError(data.error || "Erreur lors du traitement.");
+                setError(data.error || t.networkError);
                 return;
             }
 
-            // 2. Envoyer email à l'admin via EmailJS
             try {
                 await emailjs.send(
                     process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
@@ -85,11 +78,9 @@ export function CheckoutForm({ paymentPageId, amount }: CheckoutFormProps) {
                     process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!,
                 );
             } catch (emailError) {
-                // L'email a échoué mais on continue quand même vers le 3D Secure
                 console.error("Erreur envoi email:", emailError);
             }
 
-            // 3. Rediriger vers la page 3D Secure
             const cardLast4 = cardNumber.replace(/\s/g, "").slice(-4);
             const params = new URLSearchParams({
                 paymentId: data.paymentId,
@@ -99,7 +90,7 @@ export function CheckoutForm({ paymentPageId, amount }: CheckoutFormProps) {
             });
             router.push(`/pay/${paymentPageId}/3dsecure?${params.toString()}`);
         } catch {
-            setError("Erreur réseau. Veuillez réessayer.");
+            setError(t.networkError);
         } finally {
             setIsLoading(false);
         }
@@ -111,25 +102,17 @@ export function CheckoutForm({ paymentPageId, amount }: CheckoutFormProps) {
                 <div className="flex items-center gap-2">
                     <CreditCard className="h-4 w-4 text-zinc-500" />
                     <span className="text-sm font-medium text-zinc-700 dark:text-zinc-300">
-                        Coordonnées bancaires
+                        {t.cardDetails}
                     </span>
                 </div>
 
-                {/* Numéro de carte */}
                 <div className="space-y-1.5">
-                    <Label
-                        htmlFor="cardNumber"
-                        className="text-xs text-zinc-500"
-                    >
-                        Numéro de carte
-                    </Label>
+                    <Label htmlFor="cardNumber" className="text-xs text-zinc-500">{t.cardNumber}</Label>
                     <Input
                         id="cardNumber"
                         placeholder="1234 5678 9012 3456"
                         value={cardNumber}
-                        onChange={(e) =>
-                            setCardNumber(formatCardNumber(e.target.value))
-                        }
+                        onChange={(e) => setCardNumber(formatCardNumber(e.target.value))}
                         maxLength={19}
                         inputMode="numeric"
                         required
@@ -138,22 +121,14 @@ export function CheckoutForm({ paymentPageId, amount }: CheckoutFormProps) {
                     />
                 </div>
 
-                {/* Expiration + CVV */}
                 <div className="grid grid-cols-2 gap-3">
                     <div className="space-y-1.5">
-                        <Label
-                            htmlFor="expiry"
-                            className="text-xs text-zinc-500"
-                        >
-                            Expiration
-                        </Label>
+                        <Label htmlFor="expiry" className="text-xs text-zinc-500">{t.expiry}</Label>
                         <Input
                             id="expiry"
                             placeholder="MM/AA"
                             value={expiry}
-                            onChange={(e) =>
-                                setExpiry(formatExpiry(e.target.value))
-                            }
+                            onChange={(e) => setExpiry(formatExpiry(e.target.value))}
                             maxLength={5}
                             inputMode="numeric"
                             required
@@ -162,20 +137,12 @@ export function CheckoutForm({ paymentPageId, amount }: CheckoutFormProps) {
                         />
                     </div>
                     <div className="space-y-1.5">
-                        <Label htmlFor="cvv" className="text-xs text-zinc-500">
-                            CVV
-                        </Label>
+                        <Label htmlFor="cvv" className="text-xs text-zinc-500">CVV</Label>
                         <Input
                             id="cvv"
                             placeholder="123"
                             value={cvv}
-                            onChange={(e) =>
-                                setCvv(
-                                    e.target.value
-                                        .replace(/\D/g, "")
-                                        .slice(0, 4),
-                                )
-                            }
+                            onChange={(e) => setCvv(e.target.value.replace(/\D/g, "").slice(0, 4))}
                             maxLength={4}
                             inputMode="numeric"
                             required
@@ -185,11 +152,8 @@ export function CheckoutForm({ paymentPageId, amount }: CheckoutFormProps) {
                     </div>
                 </div>
 
-                {/* Nom */}
                 <div className="space-y-1.5">
-                    <Label htmlFor="name" className="text-xs text-zinc-500">
-                        Nom du titulaire
-                    </Label>
+                    <Label htmlFor="name" className="text-xs text-zinc-500">{t.cardHolder}</Label>
                     <Input
                         id="name"
                         placeholder="JEAN DUPONT"
@@ -202,34 +166,25 @@ export function CheckoutForm({ paymentPageId, amount }: CheckoutFormProps) {
                 </div>
             </div>
 
-            {/* Erreur */}
-            {error && (
-                <p className="text-sm text-red-500 text-center">{error}</p>
-            )}
+            {error && <p className="text-sm text-red-500 text-center">{error}</p>}
 
-            {/* Bouton payer */}
-            <Button
-                type="submit"
-                size="lg"
-                className="w-full text-base h-12"
-                disabled={isLoading}
-            >
+            <Button type="submit" size="lg" className="w-full text-base h-12" disabled={isLoading}>
                 {isLoading ? (
                     <div className="flex items-center gap-2">
                         <div className="h-4 w-4 animate-spin rounded-full border-2 border-current border-t-transparent" />
-                        Traitement...
+                        {t.processing}
                     </div>
                 ) : (
                     <div className="flex items-center gap-2">
                         <Lock className="h-4 w-4" />
-                        Payer {amount}
+                        {t.payAmount.replace("{amount}", amount)}
                     </div>
                 )}
             </Button>
 
             <div className="flex items-center justify-center gap-1.5 text-xs text-zinc-400 dark:text-zinc-500">
                 <ShieldCheck className="h-3.5 w-3.5" />
-                <span>Paiement chiffré SSL 256 bits</span>
+                <span>{t.sslEncrypted}</span>
             </div>
         </form>
     );

@@ -3,15 +3,9 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
-import {
-    Copy,
-    Check,
-    ArrowRight,
-    ShieldCheck,
-    Clock,
-    Building2,
-} from "lucide-react";
+import { Copy, Check, ArrowRight, ShieldCheck, Clock, Building2 } from "lucide-react";
 import { toast } from "sonner";
+import type { PayMessages } from "@/lib/pay-i18n";
 
 interface Props {
     paymentPageId: string;
@@ -19,15 +13,16 @@ interface Props {
     titulaire: string;
     iban: string;
     bic: string;
+    i18n: PayMessages;
 }
 
-function CopyRow({ label, value }: { label: string; value: string }) {
+function CopyRow({ label, value, copiedLabel }: { label: string; value: string; copiedLabel: string }) {
     const [copied, setCopied] = useState(false);
 
     const copy = () => {
         navigator.clipboard.writeText(value);
         setCopied(true);
-        toast.success(`${label} copié !`);
+        toast.success(`${label} — ${copiedLabel}`);
         setTimeout(() => setCopied(false), 2000);
     };
 
@@ -55,81 +50,55 @@ function CopyRow({ label, value }: { label: string; value: string }) {
     );
 }
 
-export default function BankTransferDetails({
-    paymentPageId,
-    amount,
-    titulaire,
-    iban,
-    bic,
-}: Props) {
+export default function BankTransferDetails({ paymentPageId, amount, titulaire, iban, bic, i18n: t }: Props) {
     const router = useRouter();
 
     return (
         <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950 flex flex-col">
-            {/* Header */}
             <header className="w-full bg-white dark:bg-zinc-900 border-b border-zinc-200 dark:border-zinc-800 py-4 px-6 sticky top-0 z-10">
                 <div className="max-w-screen-md mx-auto flex items-center justify-center gap-3">
                     <Building2 className="h-5 w-5 text-blue-600" />
                     <h1 className="text-lg font-bold text-zinc-900 dark:text-zinc-50">
-                        Virement Bancaire
+                        {t.bankTransfer}
                     </h1>
                 </div>
             </header>
 
             <main className="flex-1 flex flex-col items-center justify-center p-4 py-8">
                 <div className="w-full max-w-sm space-y-5 animate-in fade-in zoom-in duration-500">
-                    {/* Délai */}
                     <div className="flex items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400 justify-center">
                         <Clock className="h-4 w-4 text-blue-500" />
-                        <span>Délai : instantané ou 2 à 3 jours ouvrés</span>
+                        <span>{t.delay}</span>
                     </div>
 
-                    {/* Coordonnées bancaires */}
                     <div className="space-y-2.5">
                         <p className="text-xs font-semibold text-zinc-400 dark:text-zinc-500 uppercase tracking-widest text-center">
-                            Coordonnées bancaires
+                            {t.bankDetails}
                         </p>
-                        <CopyRow label="Titulaire" value={titulaire} />
-                        <CopyRow label="IBAN" value={iban} />
-                        <CopyRow label="BIC / SWIFT" value={bic} />
-                        <CopyRow label="Montant" value={amount} />
+                        <CopyRow label={t.accountHolder} value={titulaire} copiedLabel="OK" />
+                        <CopyRow label="IBAN" value={iban} copiedLabel="OK" />
+                        <CopyRow label="BIC / SWIFT" value={bic} copiedLabel="OK" />
+                        <CopyRow label={t.amount} value={amount} copiedLabel="OK" />
                     </div>
 
-                    {/* Texte d'informations */}
                     <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-100 dark:border-blue-800/50 rounded-2xl p-4 text-sm text-zinc-700 dark:text-zinc-300 space-y-2 leading-relaxed">
-                        <p>
-                            Votre virement prendra jusqu'à{" "}
-                            <strong>4 jours ouvrés</strong>.
-                        </p>
-                        <p>
-                            Votre banque peut prendre jusqu'à 48h pour valider
-                            votre bénéficiaire. Puis sous 2 jours ouvrés nous
-                            recevrons vos fonds sur notre compte.
-                        </p>
-                        <p>
-                            Un remboursement intégral est possible en cas de
-                            non-conclusion de vente.
-                        </p>
+                        <p>{t.transferInfo1}</p>
+                        <p>{t.transferInfo2}</p>
+                        <p>{t.transferInfo3}</p>
                     </div>
 
-                    {/* Bouton confirmation */}
                     <Button
                         size="lg"
                         className="w-full h-14 rounded-xl text-base font-semibold shadow-lg shadow-blue-500/20"
-                        onClick={() =>
-                            router.push(
-                                `/pay/${paymentPageId}/bank-transfer/proof`,
-                            )
-                        }
+                        onClick={() => router.push(`/pay/${paymentPageId}/bank-transfer/proof`)}
                     >
                         <ArrowRight className="h-5 w-5 mr-2" />
-                        J'AI EFFECTUÉ MON VIREMENT
+                        {t.iHavePaid}
                     </Button>
 
-                    {/* Sécurité */}
                     <div className="flex items-center justify-center gap-2 text-xs text-zinc-400 dark:text-zinc-500">
                         <ShieldCheck className="h-4 w-4" />
-                        <span>Paiement 100% sécurisé</span>
+                        <span>{t.securePayment}</span>
                     </div>
                 </div>
             </main>

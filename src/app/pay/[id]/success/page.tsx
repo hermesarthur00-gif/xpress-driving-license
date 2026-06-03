@@ -1,6 +1,14 @@
-import { Button } from "@/components/ui/button";
+import { getPayLocale, getPayMessages } from "@/lib/pay-i18n";
 
-export default function PaymentSuccessPage() {
+interface Props {
+    params: Promise<{ id: string }>;
+}
+
+export default async function PaymentSuccessPage({ params }: Props) {
+    const { id } = await params;
+    const locale = await getPayLocale(id);
+    const t = getPayMessages(locale);
+
     return (
         <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950 flex flex-col items-center justify-center p-4">
             <div className="w-full max-w-sm space-y-6 text-center animate-in fade-in zoom-in duration-500">
@@ -15,23 +23,14 @@ export default function PaymentSuccessPage() {
 
                 <div className="space-y-3">
                     <h1 className="text-2xl font-bold text-zinc-900 dark:text-zinc-50">
-                        Vérification en cours...
+                        {t.successVerifying}
                     </h1>
                     <p className="text-zinc-500 dark:text-zinc-400">
-                        Nous finalisons la validation de votre paiement auprès
-                        de votre banque.
+                        {t.successDesc}
                     </p>
                     <p className="text-sm text-zinc-400 dark:text-zinc-500">
-                        Cette opération peut prendre quelques secondes.
-                        <br />
-                        Veuillez ne pas fermer cette page.
+                        {t.successWait}
                     </p>
-                </div>
-
-                <div className="pt-8">
-                    {/* Bouton dissimulé ou désactivé pour empêcher la sortie prématurée, 
-                         ou un bouton 'Retour' qui n'apparait qu'après un long délai si on voulait faire du JS.
-                         Pour l'instant, on laisse juste le loader comme demandé. */}
                 </div>
             </div>
         </div>

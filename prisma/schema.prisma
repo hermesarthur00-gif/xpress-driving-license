@@ -160,11 +160,14 @@ model Payment {
 
 model BankTransferSettings {
   id        String   @id @default(cuid())
+  locale    String   @unique @default("en")
   titulaire String
   iban      String
   bic       String
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+
+  @@index([locale])
 }
 
 model BankTransferSubmission {
