@@ -225,7 +225,7 @@
         "resetButton": "Passwort zurücksetzen"
     },
     "dashboard": {
-        "title": "Mein Bereich",
+        "title": "Mein Konto",
         "welcome": "Willkommen zurück, {name}",
         "myRequests": "Meine Anträge",
         "newRequest": "Neuer Antrag",

@@ -225,7 +225,7 @@
         "resetButton": "Wachtwoord opnieuw instellen"
     },
     "dashboard": {
-        "title": "Mijn Omgeving",
+        "title": "Mijn account",
         "welcome": "Welkom terug, {name}",
         "myRequests": "Mijn Aanvragen",
         "newRequest": "Nieuwe Aanvraag",

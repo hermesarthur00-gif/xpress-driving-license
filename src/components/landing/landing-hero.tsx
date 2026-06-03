@@ -272,6 +272,18 @@ export default function LandingHero() {
 
     return (
         <section className="relative min-h-screen flex items-center pt-20 pb-20 px-4 md:px-6 bg-xdl-dark overflow-hidden">
+            {/* Background image */}
+            <Image
+                src="/about1.jpg"
+                alt=""
+                fill
+                className="object-cover object-center opacity-[0.07] mix-blend-luminosity"
+                priority
+                aria-hidden
+            />
+            {/* Gradient overlay */}
+            <div className="absolute inset-0 bg-linear-to-b from-xdl-dark/70 via-xdl-dark/50 to-xdl-dark/85 pointer-events-none" />
+
             {/* Background glows */}
             <div className="absolute top-1/4 -left-32 w-125 h-125 bg-xdl-violet/10 rounded-full blur-[120px] pointer-events-none" />
             <div className="absolute bottom-0 -right-32 w-150 h-150 bg-xdl-cyan/6 rounded-full blur-[140px] pointer-events-none" />
