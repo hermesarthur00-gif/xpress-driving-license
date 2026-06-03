@@ -237,12 +237,16 @@
             "pending": "Under Review",
             "approved": "Approved — Payment Required",
             "rejected": "Application Declined",
+            "paymentPending": "Payment Under Review",
+            "paymentRejected": "Payment Declined",
             "paid": "Payment Confirmed"
         },
         "statusDesc": {
             "pending": "Your application is being reviewed by our team. We will notify you as soon as possible.",
             "approved": "Your application has been approved. Please proceed to payment to continue.",
             "rejected": "Unfortunately your application was not approved.",
+            "paymentPending": "Your payment has been received and is awaiting validation by our team. We will notify you as soon as possible.",
+            "paymentRejected": "Your payment could not be validated. Please contact us for more information.",
             "paid": "Your payment has been confirmed. Your licence is being processed."
         },
         "pay": "Proceed to Payment",

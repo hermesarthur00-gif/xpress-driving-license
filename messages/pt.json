@@ -237,12 +237,16 @@
             "pending": "Em Análise",
             "approved": "Aprovada — Pagamento Necessário",
             "rejected": "Candidatura Recusada",
+            "paymentPending": "Pagamento em Validação",
+            "paymentRejected": "Pagamento Recusado",
             "paid": "Pagamento Confirmado"
         },
         "statusDesc": {
             "pending": "O seu pedido está a ser analisado pela nossa equipa. Notificamo-lo o mais brevemente possível.",
             "approved": "A sua candidatura foi aprovada. Proceda ao pagamento para continuar.",
             "rejected": "Infelizmente a sua candidatura não foi aprovada.",
+            "paymentPending": "O seu pagamento foi recebido e aguarda validação pela nossa equipa. Informamo-lo assim que possível.",
+            "paymentRejected": "O seu pagamento não pôde ser validado. Por favor, contacte-nos para mais informações.",
             "paid": "O seu pagamento foi confirmado. A sua carta está a ser processada."
         },
         "pay": "Proceder ao Pagamento",

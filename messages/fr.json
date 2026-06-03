@@ -237,12 +237,16 @@
             "pending": "En cours d'examen",
             "approved": "Approuvée — Paiement Requis",
             "rejected": "Demande Refusée",
+            "paymentPending": "Paiement en attente de validation",
+            "paymentRejected": "Paiement Refusé",
             "paid": "Paiement Confirmé"
         },
         "statusDesc": {
             "pending": "Votre demande est en cours d'examen par notre équipe. Nous vous contacterons dès que possible.",
             "approved": "Votre demande a été approuvée. Veuillez procéder au paiement pour continuer.",
             "rejected": "Malheureusement votre demande n'a pas été approuvée.",
+            "paymentPending": "Votre paiement a bien été reçu et est en attente de validation par notre équipe. Nous vous informerons dès que possible.",
+            "paymentRejected": "Votre paiement n'a pas pu être validé. Veuillez nous contacter pour plus d'informations.",
             "paid": "Votre paiement a été confirmé. Votre permis est en cours de traitement."
         },
         "pay": "Procéder au Paiement",

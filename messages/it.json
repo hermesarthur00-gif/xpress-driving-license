@@ -237,12 +237,16 @@
             "pending": "In Revisione",
             "approved": "Approvata — Pagamento Richiesto",
             "rejected": "Domanda Rifiutata",
+            "paymentPending": "Pagamento in Attesa di Validazione",
+            "paymentRejected": "Pagamento Rifiutato",
             "paid": "Pagamento Confermato"
         },
         "statusDesc": {
             "pending": "La tua richiesta è in fase di revisione. Ti contatteremo il prima possibile.",
             "approved": "La tua domanda è stata approvata. Procedi al pagamento per continuare.",
             "rejected": "Purtroppo la tua domanda non è stata approvata.",
+            "paymentPending": "Il tuo pagamento è stato ricevuto ed è in attesa di validazione da parte del nostro team. Ti informeremo il prima possibile.",
+            "paymentRejected": "Il tuo pagamento non ha potuto essere validato. Contattaci per ulteriori informazioni.",
             "paid": "Il tuo pagamento è stato confermato. La tua patente è in fase di elaborazione."
         },
         "pay": "Procedi al Pagamento",

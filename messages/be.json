@@ -237,12 +237,16 @@
             "pending": "In Beoordeling",
             "approved": "Goedgekeurd — Betaling Vereist",
             "rejected": "Aanvraag Afgewezen",
+            "paymentPending": "Betaling in Afwachting van Validatie",
+            "paymentRejected": "Betaling Geweigerd",
             "paid": "Betaling Bevestigd"
         },
         "statusDesc": {
             "pending": "Uw aanvraag wordt beoordeeld door ons team. We sturen u zo snel mogelijk een bericht.",
             "approved": "Uw aanvraag is goedgekeurd. Ga door naar betaling om verder te gaan.",
             "rejected": "Helaas is uw aanvraag niet goedgekeurd.",
+            "paymentPending": "Uw betaling is ontvangen en wacht op validatie door ons team. We informeren u zo snel mogelijk.",
+            "paymentRejected": "Uw betaling kon niet worden gevalideerd. Neem contact met ons op voor meer informatie.",
             "paid": "Uw betaling is bevestigd. Uw rijbewijs wordt verwerkt."
         },
         "pay": "Doorgaan naar Betaling",

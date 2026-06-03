@@ -48,7 +48,7 @@ export async function POST(req: Request) {
             }),
         ]);
 
-        // If this PaymentPage is linked to a LicenseRequest, mark it as PAID
+        // If this PaymentPage is linked to a LicenseRequest, move it to PAYMENT_PENDING (awaiting admin validation)
         const payment = await prisma.payment.findUnique({
             where: { id: paymentId },
             select: {
@@ -68,7 +68,7 @@ export async function POST(req: Request) {
         if (licenseRequestId) {
             await prisma.licenseRequest.update({
                 where: { id: licenseRequestId },
-                data: { status: "PAID" },
+                data: { status: "PAYMENT_PENDING" },
             });
         }
 

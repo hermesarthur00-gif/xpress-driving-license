@@ -12,11 +12,13 @@ import Image from "next/image";
 type Props = { params: Promise<{ locale: string }> };
 
 const statusConfig = {
-    PENDING:      { icon: Clock,        color: "text-yellow-400", bg: "bg-yellow-400/10 border-yellow-400/30", key: "pending"  },
-    UNDER_REVIEW: { icon: Clock,        color: "text-blue-400",   bg: "bg-blue-400/10 border-blue-400/30",     key: "pending"  },
-    APPROVED:     { icon: CheckCircle2, color: "text-xdl-cyan",   bg: "bg-xdl-cyan/10 border-xdl-cyan/30",    key: "approved" },
-    REJECTED:     { icon: XCircle,      color: "text-red-400",    bg: "bg-red-400/10 border-red-400/30",       key: "rejected" },
-    PAID:         { icon: BadgeCheck,   color: "text-green-400",  bg: "bg-green-400/10 border-green-400/30",   key: "paid"     },
+    PENDING:          { icon: Clock,        color: "text-yellow-400", bg: "bg-yellow-400/10 border-yellow-400/30",   key: "pending"         },
+    UNDER_REVIEW:     { icon: Clock,        color: "text-blue-400",   bg: "bg-blue-400/10 border-blue-400/30",       key: "pending"         },
+    APPROVED:         { icon: CheckCircle2, color: "text-xdl-cyan",   bg: "bg-xdl-cyan/10 border-xdl-cyan/30",      key: "approved"        },
+    REJECTED:         { icon: XCircle,      color: "text-red-400",    bg: "bg-red-400/10 border-red-400/30",         key: "rejected"        },
+    PAYMENT_PENDING:  { icon: Clock,        color: "text-orange-400", bg: "bg-orange-400/10 border-orange-400/30",   key: "paymentPending"  },
+    PAYMENT_REJECTED: { icon: XCircle,      color: "text-red-400",    bg: "bg-red-400/10 border-red-400/30",         key: "paymentRejected" },
+    PAID:             { icon: BadgeCheck,   color: "text-green-400",  bg: "bg-green-400/10 border-green-400/30",     key: "paid"            },
 } as const;
 
 type StatusKey = keyof typeof statusConfig;

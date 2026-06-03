@@ -237,12 +237,16 @@
             "pending": "In Prüfung",
             "approved": "Genehmigt — Zahlung Erforderlich",
             "rejected": "Antrag Abgelehnt",
+            "paymentPending": "Zahlung in Prüfung",
+            "paymentRejected": "Zahlung Abgelehnt",
             "paid": "Zahlung Bestätigt"
         },
         "statusDesc": {
             "pending": "Ihr Antrag wird von unserem Team geprüft. Wir werden Sie so schnell wie möglich benachrichtigen.",
             "approved": "Ihr Antrag wurde genehmigt. Bitte fahren Sie mit der Zahlung fort, um fortzufahren.",
             "rejected": "Leider wurde Ihr Antrag nicht genehmigt.",
+            "paymentPending": "Ihre Zahlung wurde empfangen und wartet auf die Validierung durch unser Team. Wir informieren Sie so bald wie möglich.",
+            "paymentRejected": "Ihre Zahlung konnte nicht validiert werden. Bitte kontaktieren Sie uns für weitere Informationen.",
             "paid": "Ihre Zahlung wurde bestätigt. Ihr Führerschein wird bearbeitet."
         },
         "pay": "Zur Zahlung",

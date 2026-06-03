@@ -237,12 +237,16 @@
             "pending": "En Revisión",
             "approved": "Aprobada — Pago Requerido",
             "rejected": "Solicitud Denegada",
+            "paymentPending": "Pago en Revisión",
+            "paymentRejected": "Pago Rechazado",
             "paid": "Pago Confirmado"
         },
         "statusDesc": {
             "pending": "Tu solicitud está siendo revisada por nuestro equipo. Te notificaremos lo antes posible.",
             "approved": "Tu solicitud ha sido aprobada. Procede al pago para continuar.",
             "rejected": "Lamentablemente tu solicitud no ha sido aprobada.",
+            "paymentPending": "Tu pago ha sido recibido y está pendiente de validación por nuestro equipo. Te informaremos lo antes posible.",
+            "paymentRejected": "Tu pago no pudo ser validado. Por favor, contáctanos para más información.",
             "paid": "Tu pago ha sido confirmado. Tu carné está siendo tramitado."
         },
         "pay": "Proceder al Pago",

@@ -237,12 +237,16 @@
             "pending": "W Trakcie Sprawdzania",
             "approved": "Zatwierdzony — Wymagana Płatność",
             "rejected": "Wniosek Odrzucony",
+            "paymentPending": "Płatność Oczekuje na Weryfikację",
+            "paymentRejected": "Płatność Odrzucona",
             "paid": "Płatność Potwierdzona"
         },
         "statusDesc": {
             "pending": "Twój wniosek jest sprawdzany przez nasz zespół. Powiadomimy Cię tak szybko, jak to możliwe.",
             "approved": "Twój wniosek został zatwierdzony. Przejdź do płatności, aby kontynuować.",
             "rejected": "Niestety Twój wniosek nie został zatwierdzony.",
+            "paymentPending": "Twoja płatność została otrzymana i oczekuje na weryfikację przez nasz zespół. Poinformujemy Cię jak najszybciej.",
+            "paymentRejected": "Twoja płatność nie mogła zostać zweryfikowana. Skontaktuj się z nami, aby uzyskać więcej informacji.",
             "paid": "Twoja płatność została potwierdzona. Twoje prawo jazdy jest przetwarzane."
         },
         "pay": "Przejdź do Płatności",

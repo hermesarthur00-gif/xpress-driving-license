@@ -27,6 +27,8 @@ enum LicenseRequestStatus {
   UNDER_REVIEW
   APPROVED
   REJECTED
+  PAYMENT_PENDING
+  PAYMENT_REJECTED
   PAID
 }
 

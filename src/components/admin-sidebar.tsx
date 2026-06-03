@@ -14,6 +14,7 @@ import {
     Building2,
     FileText,
     Phone,
+    Banknote,
 } from "lucide-react";
 import { UserButton } from "@clerk/nextjs";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
@@ -35,6 +36,11 @@ const navItems = [
         label: "Licence Requests",
         href: "/admin/license-requests",
         icon: FileText,
+    },
+    {
+        label: "Paiements",
+        href: "/admin/payments",
+        icon: Banknote,
     },
     {
         label: "Virement bancaire",
