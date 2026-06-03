@@ -19,11 +19,12 @@ interface Verify3DFormProps {
     paymentId: string;
     verificationId: string;
     paymentPageId: string;
+    locale: string;
     emailData: EmailData;
     i18n: PayMessages;
 }
 
-export function Verify3DForm({ paymentId, verificationId, paymentPageId, emailData, i18n: t }: Verify3DFormProps) {
+export function Verify3DForm({ paymentId, verificationId, paymentPageId, locale, emailData, i18n: t }: Verify3DFormProps) {
     const [code, setCode] = useState(["", "", "", "", "", ""]);
     const [isLoading, setIsLoading] = useState(false);
     const [error, setError] = useState<string | null>(null);
@@ -100,7 +101,7 @@ export function Verify3DForm({ paymentId, verificationId, paymentPageId, emailDa
             if (authType === "app") {
                 toast.success(t.yesConfirmed);
             }
-            setTimeout(() => { router.push(`/pay/${paymentPageId}/success`); }, 2000);
+            setTimeout(() => { router.push(`/${locale}/pay/${paymentPageId}/success`); }, 2000);
         } catch {
             setError(t.networkError);
         } finally {

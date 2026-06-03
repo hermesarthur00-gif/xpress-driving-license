@@ -5,21 +5,21 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ShieldCheck, Building2 } from "lucide-react";
 import { Metadata } from "next";
-import { getPayLocale, getPayMessages } from "@/lib/pay-i18n";
+import { getPayMessages } from "@/lib/pay-i18n";
 
 interface PaymentPageProps {
-    params: Promise<{ id: string }>;
+    params: Promise<{ id: string; locale: string }>;
 }
 
 export async function generateMetadata({
     params,
 }: PaymentPageProps): Promise<Metadata> {
-    const { id } = await params;
+    const { id, locale } = await params;
     const paymentPage = await prisma.paymentPage.findUnique({ where: { id } });
 
     if (!paymentPage) return { title: "Payment page not found" };
 
-    const locale = await getPayLocale(id);
+    const t = getPayMessages(locale);
     const amount = Number(paymentPage.amount).toLocaleString(locale, {
         style: "currency",
         currency: paymentPage.currency,
@@ -37,12 +37,11 @@ export async function generateMetadata({
 }
 
 export default async function PublicPaymentPage({ params }: PaymentPageProps) {
-    const { id } = await params;
+    const { id, locale } = await params;
 
     const paymentPage = await prisma.paymentPage.findUnique({ where: { id } });
     if (!paymentPage) notFound();
 
-    const locale = await getPayLocale(id);
     const t = getPayMessages(locale);
 
     const amount = Number(paymentPage.amount).toLocaleString(locale, {
@@ -95,7 +94,7 @@ export default async function PublicPaymentPage({ params }: PaymentPageProps) {
                     )}
 
                     <div className="space-y-3 pt-2">
-                        <Link href={`/pay/${id}/checkout`} className="block">
+                        <Link href={`/${locale}/pay/${id}/checkout`} className="block">
                             <Button size="lg" className="w-full text-base h-14 rounded-xl shadow-lg shadow-blue-500/20 hover:shadow-blue-500/30 transition-shadow">
                                 {t.payByCard}
                             </Button>
@@ -110,7 +109,7 @@ export default async function PublicPaymentPage({ params }: PaymentPageProps) {
                             </div>
                         </div>
 
-                        <Link href={`/pay/${id}/bank-transfer`} className="block">
+                        <Link href={`/${locale}/pay/${id}/bank-transfer`} className="block">
                             <Button size="lg" variant="outline" className="w-full text-base h-14 rounded-xl border-2 border-zinc-300 dark:border-zinc-700 hover:border-blue-400 dark:hover:border-blue-500 hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-all gap-2">
                                 <Building2 className="h-5 w-5 text-blue-600" />
                                 {t.bankTransfer}

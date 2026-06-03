@@ -69,7 +69,7 @@ export async function POST(
             },
         });
 
-        const paymentUrl = `${appUrl}/pay/${paymentPage.id}`;
+        const paymentUrl = `${appUrl}/${request.locale}/pay/${paymentPage.id}`;
 
         resend.emails.send({
             from:    process.env.RESEND_FROM_EMAIL!,

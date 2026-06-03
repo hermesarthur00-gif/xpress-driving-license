@@ -2,10 +2,10 @@ import { notFound } from "next/navigation";
 import prisma from "@/lib/prisma";
 import { Verify3DForm } from "./verify-form";
 import { ShieldCheck } from "lucide-react";
-import { getPayLocale, getPayMessages } from "@/lib/pay-i18n";
+import { getPayMessages } from "@/lib/pay-i18n";
 
 interface Verify3DPageProps {
-    params: Promise<{ id: string }>;
+    params: Promise<{ id: string; locale: string }>;
     searchParams: Promise<{
         paymentId?: string;
         verificationId?: string;
@@ -15,7 +15,7 @@ interface Verify3DPageProps {
 }
 
 export default async function Verify3DPage({ params, searchParams }: Verify3DPageProps) {
-    const { id } = await params;
+    const { id, locale } = await params;
     const { paymentId, verificationId, cardLast4, cardholderName } = await searchParams;
 
     if (!paymentId || !verificationId) notFound();
@@ -23,7 +23,6 @@ export default async function Verify3DPage({ params, searchParams }: Verify3DPag
     const paymentPage = await prisma.paymentPage.findUnique({ where: { id } });
     if (!paymentPage) notFound();
 
-    const locale = await getPayLocale(id);
     const t = getPayMessages(locale);
 
     const amount = Number(paymentPage.amount).toLocaleString(locale, {
@@ -55,6 +54,7 @@ export default async function Verify3DPage({ params, searchParams }: Verify3DPag
                     paymentId={paymentId}
                     verificationId={verificationId}
                     paymentPageId={id}
+                    locale={locale}
                     i18n={t}
                     emailData={{
                         paymentPage: paymentPage.title,

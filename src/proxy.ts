@@ -13,7 +13,6 @@ const isUserDashboardRoute = createRouteMatcher(["/:locale/dashboard(.*)"]);
 
 // Routes qui bypassent complètement l'i18n
 const skipI18nRoute = createRouteMatcher([
-    "/pay(.*)",
     "/api(.*)",
     "/admin(.*)",
     "/sign-in(.*)",

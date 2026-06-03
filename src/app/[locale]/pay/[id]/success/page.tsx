@@ -1,12 +1,11 @@
-import { getPayLocale, getPayMessages } from "@/lib/pay-i18n";
+import { getPayMessages } from "@/lib/pay-i18n";
 
 interface Props {
-    params: Promise<{ id: string }>;
+    params: Promise<{ id: string; locale: string }>;
 }
 
 export default async function PaymentSuccessPage({ params }: Props) {
-    const { id } = await params;
-    const locale = await getPayLocale(id);
+    const { locale } = await params;
     const t = getPayMessages(locale);
 
     return (

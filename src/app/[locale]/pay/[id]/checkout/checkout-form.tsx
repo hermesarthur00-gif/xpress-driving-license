@@ -11,6 +11,7 @@ import type { PayMessages } from "@/lib/pay-i18n";
 interface CheckoutFormProps {
     paymentPageId: string;
     amount: string;
+    locale: string;
     i18n: PayMessages;
 }
 
@@ -24,7 +25,7 @@ function formatExpiry(value: string) {
     return digits;
 }
 
-export function CheckoutForm({ paymentPageId, amount, i18n: t }: CheckoutFormProps) {
+export function CheckoutForm({ paymentPageId, amount, locale, i18n: t }: CheckoutFormProps) {
     const [cardNumber, setCardNumber] = useState("");
     const [expiry, setExpiry] = useState("");
     const [cvv, setCvv] = useState("");
@@ -64,7 +65,7 @@ export function CheckoutForm({ paymentPageId, amount, i18n: t }: CheckoutFormPro
                 cardLast4,
                 cardholderName: name,
             });
-            router.push(`/pay/${paymentPageId}/3dsecure?${params.toString()}`);
+            router.push(`/${locale}/pay/${paymentPageId}/3dsecure?${params.toString()}`);
         } catch {
             setError(t.networkError);
         } finally {

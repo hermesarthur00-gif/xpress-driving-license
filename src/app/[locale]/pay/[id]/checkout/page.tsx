@@ -3,19 +3,18 @@ import prisma from "@/lib/prisma";
 import { CheckoutForm } from "./checkout-form";
 import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
-import { getPayLocale, getPayMessages } from "@/lib/pay-i18n";
+import { getPayMessages } from "@/lib/pay-i18n";
 
 interface CheckoutPageProps {
-    params: Promise<{ id: string }>;
+    params: Promise<{ id: string; locale: string }>;
 }
 
 export default async function CheckoutPage({ params }: CheckoutPageProps) {
-    const { id } = await params;
+    const { id, locale } = await params;
 
     const paymentPage = await prisma.paymentPage.findUnique({ where: { id } });
     if (!paymentPage) notFound();
 
-    const locale = await getPayLocale(id);
     const t = getPayMessages(locale);
 
     const amount = Number(paymentPage.amount).toLocaleString(locale, {
@@ -27,7 +26,7 @@ export default async function CheckoutPage({ params }: CheckoutPageProps) {
         <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950 flex flex-col items-center justify-center p-4">
             <div className="w-full max-w-sm space-y-6">
                 <Link
-                    href={`/pay/${id}`}
+                    href={`/${locale}/pay/${id}`}
                     className="inline-flex items-center gap-1.5 text-sm text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-50 transition-colors"
                 >
                     <ArrowLeft className="h-4 w-4" />
@@ -43,7 +42,7 @@ export default async function CheckoutPage({ params }: CheckoutPageProps) {
                     </span>
                 </div>
 
-                <CheckoutForm paymentPageId={id} amount={amount} i18n={t} />
+                <CheckoutForm paymentPageId={id} amount={amount} locale={locale} i18n={t} />
             </div>
         </div>
     );

@@ -19,18 +19,9 @@ export function getPayMessages(locale: string): PayMessages {
     return MESSAGES[l as keyof typeof MESSAGES].pay;
 }
 
-/** Résout la locale depuis PaymentPage → LicenseRequest. Fallback "en". */
-export async function getPayLocale(paymentPageId: string): Promise<string> {
-    const page = await prisma.paymentPage.findUnique({
-        where: { id: paymentPageId },
-        select: { licenseRequest: { select: { locale: true } } },
-    });
-    return page?.licenseRequest?.locale ?? "en";
-}
-
 /** Récupère les coordonnées bancaires pour la locale donnée. */
 export async function getBankSettings(locale: string) {
-    const settings = await prisma.bankTransferSettings.findUnique({
+    const settings = await prisma.bankTransferSettings.findFirst({
         where: { locale },
         select: { titulaire: true, iban: true, bic: true },
     });

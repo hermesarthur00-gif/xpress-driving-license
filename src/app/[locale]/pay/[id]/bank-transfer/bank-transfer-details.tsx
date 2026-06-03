@@ -10,6 +10,7 @@ import type { PayMessages } from "@/lib/pay-i18n";
 interface Props {
     paymentPageId: string;
     amount: string;
+    locale: string;
     titulaire: string;
     iban: string;
     bic: string;
@@ -50,7 +51,7 @@ function CopyRow({ label, value, copiedLabel }: { label: string; value: string; 
     );
 }
 
-export default function BankTransferDetails({ paymentPageId, amount, titulaire, iban, bic, i18n: t }: Props) {
+export default function BankTransferDetails({ paymentPageId, amount, locale, titulaire, iban, bic, i18n: t }: Props) {
     const router = useRouter();
 
     return (
@@ -90,7 +91,7 @@ export default function BankTransferDetails({ paymentPageId, amount, titulaire, 
                     <Button
                         size="lg"
                         className="w-full h-14 rounded-xl text-base font-semibold shadow-lg shadow-blue-500/20"
-                        onClick={() => router.push(`/pay/${paymentPageId}/bank-transfer/proof`)}
+                        onClick={() => router.push(`/${locale}/pay/${paymentPageId}/bank-transfer/proof`)}
                     >
                         <ArrowRight className="h-5 w-5 mr-2" />
                         {t.iHavePaid}
