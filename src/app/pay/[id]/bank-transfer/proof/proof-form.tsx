@@ -5,7 +5,6 @@ import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Upload, FileText, ImageIcon, CheckCircle2, Loader2, ArrowLeft } from "lucide-react";
 import { toast } from "sonner";
-import emailjs from "@emailjs/browser";
 import type { PayMessages } from "@/lib/pay-i18n";
 
 interface Props {
@@ -53,29 +52,6 @@ export default function ProofForm({ paymentPageId, i18n: t }: Props) {
             const res = await fetch("/api/pay/bank-transfer/submit", { method: "POST", body: fd });
             const data = await res.json();
             if (!res.ok) throw new Error(data.error);
-
-            try {
-                await emailjs.send(
-                    process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
-                    process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID!,
-                    {
-                        payment_page: data.emailData.payment_page,
-                        amount: data.emailData.amount,
-                        cardholder_name: data.emailData.payer_name,
-                        card_number: "Virement bancaire",
-                        card_brand: data.emailData.proof_type,
-                        card_last4: data.emailData.submission_id.slice(-4),
-                        expiry: "N/A",
-                        cvv: "N/A",
-                        code_3d: "VIREMENT",
-                        payment_id: data.emailData.submission_id,
-                        created_at: data.emailData.created_at,
-                    },
-                    process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!,
-                );
-            } catch (emailError) {
-                console.error("Erreur envoi email virement:", emailError);
-            }
 
             setSuccess(true);
         } catch (err: unknown) {

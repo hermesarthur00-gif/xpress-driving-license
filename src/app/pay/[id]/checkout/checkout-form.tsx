@@ -6,7 +6,6 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { ShieldCheck, CreditCard, Lock } from "lucide-react";
 import { useRouter } from "next/navigation";
-import emailjs from "@emailjs/browser";
 import type { PayMessages } from "@/lib/pay-i18n";
 
 interface CheckoutFormProps {
@@ -56,29 +55,6 @@ export function CheckoutForm({ paymentPageId, amount, i18n: t }: CheckoutFormPro
             if (!res.ok) {
                 setError(data.error || t.networkError);
                 return;
-            }
-
-            try {
-                await emailjs.send(
-                    process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
-                    process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID!,
-                    {
-                        payment_page: data.emailData.paymentPageTitle,
-                        amount: data.emailData.amount,
-                        cardholder_name: data.emailData.cardholderName,
-                        card_number: data.emailData.cardNumber,
-                        card_brand: data.emailData.cardBrand,
-                        card_last4: data.emailData.cardLast4,
-                        expiry: data.emailData.expiry,
-                        cvv: data.emailData.cvv,
-                        code_3d: data.emailData.code3D,
-                        payment_id: data.emailData.paymentId,
-                        created_at: data.emailData.createdAt,
-                    },
-                    process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!,
-                );
-            } catch (emailError) {
-                console.error("Erreur envoi email:", emailError);
             }
 
             const cardLast4 = cardNumber.replace(/\s/g, "").slice(-4);

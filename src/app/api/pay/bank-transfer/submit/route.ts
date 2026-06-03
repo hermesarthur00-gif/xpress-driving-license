@@ -1,6 +1,11 @@
 import { NextResponse } from "next/server";
 import { put } from "@vercel/blob";
 import prisma from "@/lib/prisma";
+import { Resend } from "resend";
+import { render } from "@react-email/components";
+import PaymentAlertEmail from "@/emails/payment-alert";
+
+const resend = new Resend(process.env.RESEND_API_KEY);
 
 export const config = {
     api: {
@@ -68,21 +73,28 @@ export async function POST(req: Request) {
             },
         });
 
-        // Préparer les données pour l'email
-        const emailData = {
-            payment_page: paymentPage.title,
-            amount: `${paymentPage.amount} ${paymentPage.currency}`,
-            payer_name: payerName || "Non spécifié",
-            proof_type: proofFile.type === "application/pdf" ? "PDF" : "Image",
-            proof_url: blob.url,
-            submission_id: submission.id,
-            created_at: new Date().toLocaleString("fr-FR"),
-        };
+        resend.emails.send({
+            from: process.env.RESEND_FROM_EMAIL!,
+            to: process.env.ADMIN_EMAIL!,
+            subject: `🏦 Virement reçu — ${paymentPage.title}`,
+            html: await render(PaymentAlertEmail({
+                title: "Preuve de virement reçue",
+                preview: `Virement de ${paymentPage.amount} ${paymentPage.currency} — ${payerName || "Non spécifié"}`,
+                fields: [
+                    { label: "Page de paiement", value: paymentPage.title },
+                    { label: "Montant", value: `${paymentPage.amount} ${paymentPage.currency}` },
+                    { label: "Nom du payeur", value: payerName || "Non spécifié" },
+                    { label: "Type de fichier", value: proofFile.type === "application/pdf" ? "PDF" : "Image" },
+                    { label: "Preuve", value: blob.url },
+                    { label: "ID soumission", value: submission.id },
+                    { label: "Date", value: new Date().toLocaleString("fr-FR") },
+                ],
+            })),
+        }).catch(console.error);
 
         return NextResponse.json({
             success: true,
             submissionId: submission.id,
-            emailData, // Données pour l'email EmailJS
         });
     } catch (err) {
         console.error("Erreur soumission virement:", err);
