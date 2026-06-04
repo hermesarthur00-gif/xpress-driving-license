@@ -117,6 +117,33 @@ export default async function PublicPaymentPage({ params }: PaymentPageProps) {
                         </Link>
                     </div>
 
+                    {/* Payment method logos */}
+                    <div className="flex items-center justify-center gap-3 flex-wrap">
+                        {[
+                            { src: "/payments-method/visa.png",        alt: "Visa",        w: 44, h: 28 },
+                            { src: "/payments-method/mastercard.svg",  alt: "Mastercard",  w: 36, h: 28 },
+                            { src: "/payments-method/apple-pay.png",   alt: "Apple Pay",   w: 46, h: 28 },
+                            { src: "/payments-method/google-pay.png",  alt: "Google Pay",  w: 46, h: 28 },
+                            { src: "/payments-method/link.jpg",        alt: "Link",        w: 36, h: 28 },
+                            { src: "/payments-method/mollie.png",      alt: "Mollie",      w: 46, h: 28 },
+                        ].map((logo) => (
+                            <div
+                                key={logo.alt}
+                                className="flex items-center justify-center bg-white dark:bg-zinc-800 rounded-md px-2 py-1 border border-zinc-200 dark:border-zinc-700"
+                                style={{ minWidth: logo.w }}
+                            >
+                                <Image
+                                    src={logo.src}
+                                    alt={logo.alt}
+                                    width={logo.w}
+                                    height={logo.h}
+                                    className="object-contain"
+                                    style={{ maxHeight: logo.h }}
+                                />
+                            </div>
+                        ))}
+                    </div>
+
                     <div className="flex items-center justify-center gap-2 text-xs text-zinc-400 dark:text-zinc-500">
                         <ShieldCheck className="h-4 w-4" />
                         <span>{t.securePayment}</span>
