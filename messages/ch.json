@@ -143,6 +143,36 @@
                     "location": "Mailand, Italien",
                     "text": "Schnell, zuverlässig und transparent. Das Team hat mich bei jedem Schritt auf dem Laufenden gehalten. Mein Führerschein kam in einwandfreiem Zustand an. 5 Sterne!",
                     "rating": 5
+                },
+                "4": {
+                    "name": "Anna Müller",
+                    "location": "Bern, Schweiz",
+                    "text": "Schnell, effizient und professionell. Das Team hat mich Schritt für Schritt begleitet. Mein Führerschein kam in perfektem Zustand an. Wirklich beeindruckend!",
+                    "rating": 5
+                },
+                "5": {
+                    "name": "Isabelle Favre",
+                    "location": "Genève, Suisse",
+                    "text": "Rapide, efficace et professionnel. L'équipe m'a guidée à chaque étape. Mon permis est arrivé en parfait état. Vraiment impressionnant !",
+                    "rating": 5
+                },
+                "6": {
+                    "name": "Marco Bernasconi",
+                    "location": "Lugano, Svizzera",
+                    "text": "Servizio eccezionale dall'inizio alla fine. Ho fatto domanda online e ricevuto la patente prima del previsto. Altamente raccomandato!",
+                    "rating": 5
+                },
+                "7": {
+                    "name": "Sandra Keller",
+                    "location": "Basel, Schweiz",
+                    "text": "Ausgezeichneter Service. Alles wurde online abgewickelt ohne jeglichen Aufwand. Ich werde das auf jeden Fall Freunden und Familie empfehlen.",
+                    "rating": 5
+                },
+                "8": {
+                    "name": "James Mitchell",
+                    "location": "London, Vereinigtes Königreich",
+                    "text": "Ich war skeptisch, aber der Prozess war unglaublich reibungslos. Absolut toller Service!",
+                    "rating": 5
                 }
             }
         },

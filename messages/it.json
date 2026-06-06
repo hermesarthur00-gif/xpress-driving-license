@@ -143,6 +143,36 @@
                     "location": "Milano, Italia",
                     "text": "Veloce, affidabile e trasparente. Il team mi ha tenuto aggiornato ad ogni passaggio. La mia patente è arrivata in perfette condizioni. 5 stelle!",
                     "rating": 5
+                },
+                "4": {
+                    "name": "Giulia Romano",
+                    "location": "Torino, Italia",
+                    "text": "Veloce, efficiente e professionale. Il team mi ha guidato passo dopo passo. La mia patente è arrivata in perfette condizioni. Davvero impressionante!",
+                    "rating": 5
+                },
+                "5": {
+                    "name": "Antonio Conti",
+                    "location": "Napoli, Italia",
+                    "text": "Servizio eccezionale dall'inizio alla fine. Ho fatto domanda online e ricevuto la patente prima del previsto. Altamente raccomandato!",
+                    "rating": 5
+                },
+                "6": {
+                    "name": "Sofia Ricci",
+                    "location": "Firenze, Italia",
+                    "text": "Temevo la burocrazia, ma Express Driving Licence ha semplificato tutto. Ottima comunicazione e risultato impeccabile!",
+                    "rating": 5
+                },
+                "7": {
+                    "name": "Francesco Esposito",
+                    "location": "Bologna, Italia",
+                    "text": "Servizio eccellente. Tutto è stato gestito online senza alcun problema. Lo consiglierò sicuramente ad amici e familiari.",
+                    "rating": 5
+                },
+                "8": {
+                    "name": "Klaus Weber",
+                    "location": "Berlino, Germania",
+                    "text": "Processo online semplice e team sempre disponibile. Risultato eccellente in tempi brevissimi!",
+                    "rating": 5
                 }
             }
         },

@@ -143,6 +143,36 @@
                     "location": "Milaan, Italië",
                     "text": "Snel, betrouwbaar en transparant. Het team hield me bij elke stap op de hoogte. Mijn rijbewijs arriveerde in perfecte staat. 5 sterren!",
                     "rating": 5
+                },
+                "4": {
+                    "name": "Emma de Vries",
+                    "location": "Rotterdam, Nederland",
+                    "text": "Snel, efficiënt en professioneel. Het team begeleidde me bij elke stap. Mijn rijbewijs arriveerde in perfecte staat. Echt indrukwekkend!",
+                    "rating": 5
+                },
+                "5": {
+                    "name": "Pieter Jansen",
+                    "location": "Utrecht, Nederland",
+                    "text": "Uitstekende service van begin tot eind. Ik heb online aangevraagd en mijn rijbewijs eerder dan verwacht ontvangen. Sterk aanbevolen!",
+                    "rating": 5
+                },
+                "6": {
+                    "name": "Lisa Bakker",
+                    "location": "Den Haag, Nederland",
+                    "text": "Ik maakte me zorgen over het papierwerk, maar Express Driving Licence maakte alles eenvoudig. Uitstekende communicatie en een vlekkeloos resultaat!",
+                    "rating": 5
+                },
+                "7": {
+                    "name": "Mark Visser",
+                    "location": "Eindhoven, Nederland",
+                    "text": "Uitstekende service. Alles werd online afgehandeld zonder enige gedoe. Ik zal dit zeker aanraden aan vrienden en familie.",
+                    "rating": 5
+                },
+                "8": {
+                    "name": "Jean-Pierre Martin",
+                    "location": "Parijs, Frankrijk",
+                    "text": "Als Franse inwoner was dit precies wat ik nodig had. Professioneel, discreet en zeer snel. Dank u!",
+                    "rating": 5
                 }
             }
         },

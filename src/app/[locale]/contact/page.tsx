@@ -2,17 +2,14 @@ import { setRequestLocale, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
 import prisma from "@/lib/prisma";
+
+export const dynamic = "force-dynamic";
 import LandingHeader from "@/components/landing/landing-header";
 import LandingFooter from "@/components/landing/landing-footer";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
-import {
-    Mail,
-    MessageCircle,
-    ArrowRight,
-    Phone,
-} from "lucide-react";
+import { Mail, MessageCircle, ArrowRight, Phone } from "lucide-react";
 import {
     IconBrandTiktok,
     IconBrandFacebook,
@@ -75,7 +72,10 @@ export default async function ContactPage({ params }: Props) {
         instagram: null,
     };
 
-    const meta = LOCALE_META[locale] ?? { flag: "🌍", country: locale.toUpperCase() };
+    const meta = LOCALE_META[locale] ?? {
+        flag: "🌍",
+        country: locale.toUpperCase(),
+    };
 
     const socialLinks = [
         contact.facebook && {
@@ -113,7 +113,6 @@ export default async function ContactPage({ params }: Props) {
 
             <main className="flex-1 pt-28 pb-24 px-4 md:px-6">
                 <div className="max-w-4xl mx-auto space-y-20">
-
                     {/* Hero */}
                     <section className="text-center space-y-5">
                         <Badge
@@ -124,10 +123,7 @@ export default async function ContactPage({ params }: Props) {
                             {t("hero.badge")}
                         </Badge>
                         <h1 className="text-4xl md:text-5xl font-bold leading-tight tracking-tight text-xdl-text">
-                            {t("hero.title")}{" "}
-                            <span className="bg-linear-to-r from-xdl-cyan via-xdl-violet to-xdl-cyan bg-clip-text text-transparent xdl-gradient-animated">
-                                {meta.flag} {meta.country}
-                            </span>
+                            {t("hero.title")} {meta.flag} {meta.country}
                         </h1>
                         <p className="text-base md:text-lg text-xdl-text/55 leading-relaxed max-w-xl mx-auto">
                             {t("hero.subtitle")}
@@ -146,7 +142,10 @@ export default async function ContactPage({ params }: Props) {
                             >
                                 <div className="flex items-center gap-3">
                                     <div className="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center">
-                                        <IconBrandWhatsapp className="w-6 h-6 text-emerald-400" stroke={1.5} />
+                                        <IconBrandWhatsapp
+                                            className="w-6 h-6 text-emerald-400"
+                                            stroke={1.5}
+                                        />
                                     </div>
                                     <div>
                                         <p className="text-xs font-mono uppercase tracking-widest text-xdl-text/40">
@@ -199,18 +198,33 @@ export default async function ContactPage({ params }: Props) {
                                 </h2>
                             </div>
                             <div className="flex flex-wrap justify-center gap-4">
-                                {socialLinks.map(({ href, label, icon: Icon, color, bg }) => (
-                                    <a
-                                        key={label}
-                                        href={href}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className={`flex items-center gap-3 px-5 py-3 rounded-xl border transition-all duration-200 ${bg}`}
-                                    >
-                                        <Icon className={`w-5 h-5 ${color}`} stroke={1.5} />
-                                        <span className={`text-sm font-medium ${color}`}>{label}</span>
-                                    </a>
-                                ))}
+                                {socialLinks.map(
+                                    ({
+                                        href,
+                                        label,
+                                        icon: Icon,
+                                        color,
+                                        bg,
+                                    }) => (
+                                        <a
+                                            key={label}
+                                            href={href}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className={`flex items-center gap-3 px-5 py-3 rounded-xl border transition-all duration-200 ${bg}`}
+                                        >
+                                            <Icon
+                                                className={`w-5 h-5 ${color}`}
+                                                stroke={1.5}
+                                            />
+                                            <span
+                                                className={`text-sm font-medium ${color}`}
+                                            >
+                                                {label}
+                                            </span>
+                                        </a>
+                                    ),
+                                )}
                             </div>
                         </section>
                     )}

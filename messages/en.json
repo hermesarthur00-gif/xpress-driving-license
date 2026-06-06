@@ -143,6 +143,36 @@
                     "location": "Milan, Italy",
                     "text": "Fast, reliable and transparent. The team kept me updated at every step. My licence arrived in perfect condition. 5 stars!",
                     "rating": 5
+                },
+                "4": {
+                    "name": "Sarah Thompson",
+                    "location": "Manchester, United Kingdom",
+                    "text": "Fast, efficient and professional. The team guided me every step of the way. My licence arrived in perfect condition. Truly impressive!",
+                    "rating": 5
+                },
+                "5": {
+                    "name": "David Walsh",
+                    "location": "Birmingham, United Kingdom",
+                    "text": "Outstanding service from start to finish. I applied online and received my licence sooner than expected. Highly recommended!",
+                    "rating": 5
+                },
+                "6": {
+                    "name": "Emma Clarke",
+                    "location": "Edinburgh, United Kingdom",
+                    "text": "I was worried about the paperwork, but Express Driving Licence made everything simple. Great communication and superb results!",
+                    "rating": 5
+                },
+                "7": {
+                    "name": "Robert Jones",
+                    "location": "Cardiff, United Kingdom",
+                    "text": "Excellent service. Everything was handled online with no hassle. I will definitely recommend this to friends and family.",
+                    "rating": 5
+                },
+                "8": {
+                    "name": "Marie Laurent",
+                    "location": "Paris, France",
+                    "text": "As a French resident in the UK, this was exactly what I needed. Professional, discreet and very fast. Thank you!",
+                    "rating": 5
                 }
             }
         },

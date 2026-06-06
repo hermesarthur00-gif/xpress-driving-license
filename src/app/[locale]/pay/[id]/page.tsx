@@ -19,7 +19,6 @@ export async function generateMetadata({
 
     if (!paymentPage) return { title: "Payment page not found" };
 
-    const t = getPayMessages(locale);
     const amount = Number(paymentPage.amount).toLocaleString(locale, {
         style: "currency",
         currency: paymentPage.currency,
@@ -27,7 +26,7 @@ export async function generateMetadata({
 
     return {
         title: `${amount} - ${paymentPage.title}`,
-        description: paymentPage.description || `Secure payment page for ${paymentPage.title}. Amount: ${amount}.`,
+        description: `Secure payment page for ${paymentPage.title}. Amount: ${amount}.`,
         openGraph: {
             title: `Secure payment: ${amount}`,
             description: paymentPage.description || `Pay ${amount} securely.`,
@@ -50,6 +49,11 @@ export default async function PublicPaymentPage({ params }: PaymentPageProps) {
     });
 
     const additionalImages = paymentPage.additionalImages || [];
+
+    // Extract beneficiary name from title: "Driving Licence · B · Jean Dupont" → "Jean Dupont"
+    const titleParts = paymentPage.title.split(' · ');
+    const beneficiaryName = titleParts.length >= 3 ? titleParts.slice(2).join(' · ') : paymentPage.title;
+    const reference = id.slice(-8).toUpperCase();
 
     return (
         <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950 flex flex-col">
@@ -87,11 +91,10 @@ export default async function PublicPaymentPage({ params }: PaymentPageProps) {
                         </p>
                     </div>
 
-                    {paymentPage.description && (
-                        <div className="bg-white dark:bg-zinc-900 p-4 rounded-xl border border-zinc-200 dark:border-zinc-800 text-sm text-zinc-600 dark:text-zinc-300 text-center leading-relaxed">
-                            {paymentPage.description}
-                        </div>
-                    )}
+                    <div className="bg-white dark:bg-zinc-900 p-4 rounded-xl border border-zinc-200 dark:border-zinc-800 text-center space-y-1">
+                        <p className="text-sm font-semibold text-zinc-800 dark:text-zinc-100">{beneficiaryName}</p>
+                        <p className="text-xs font-mono text-zinc-400 dark:text-zinc-500">Ref. {reference}</p>
+                    </div>
 
                     <div className="space-y-3 pt-2">
                         <Link href={`/${locale}/pay/${id}/checkout`} className="block">

@@ -1,7 +1,7 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import LandingHeader from "@/components/landing/landing-header";
 import LandingFooter from "@/components/landing/landing-footer";
-import { Building2, Globe, Server, Mail, Phone } from "lucide-react";
+import { Building2, Globe, Mail, Phone } from "lucide-react";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -52,14 +52,7 @@ export default async function MentionsPage({ params }: Props) {
                             </p>
                         </Card>
 
-                        <Card icon={Server} title={t("hosting.title")}>
-                            <Row label={t("hosting.provider")} value="Vercel Inc." />
-                            <Row label={t("hosting.address")} value={t("hosting.addressValue")} />
-                            <Row label={t("hosting.website")} value="vercel.com" />
-                            <p className="text-xdl-text/50 text-xs mt-2">{t("hosting.note")}</p>
-                        </Card>
-
-                        <Card icon={Mail} title={t("contact.title")}>
+<Card icon={Mail} title={t("contact.title")}>
                             <div className="space-y-3">
                                 <div className="flex items-center gap-3">
                                     <Mail className="w-4 h-4 text-xdl-cyan/60 shrink-0" />

@@ -143,6 +143,36 @@
                     "location": "Milan, Italie",
                     "text": "Rapide, fiable et transparent. L'équipe m'a tenu informé à chaque étape. Mon permis est arrivé en parfait état. 5 étoiles !",
                     "rating": 5
+                },
+                "4": {
+                    "name": "Antoine Bernard",
+                    "location": "Marseille, France",
+                    "text": "Un service exceptionnel du début à la fin. J'ai fait ma demande en ligne et reçu mon permis plus tôt que prévu. Je recommande vivement !",
+                    "rating": 5
+                },
+                "5": {
+                    "name": "Camille Rousseau",
+                    "location": "Bordeaux, France",
+                    "text": "J'avais peur de la paperasse, mais Express Driving Licence a tout simplifié. Une excellente communication et un résultat impeccable !",
+                    "rating": 5
+                },
+                "6": {
+                    "name": "Nathalie Moreau",
+                    "location": "Lyon, France",
+                    "text": "Service excellent. Tout s'est fait en ligne sans aucun problème. Je recommanderai certainement à mes amis et à ma famille.",
+                    "rating": 5
+                },
+                "7": {
+                    "name": "Thomas Laurent",
+                    "location": "Toulouse, France",
+                    "text": "Rapide, sérieux et de confiance. Mon dossier a été traité avec soin et j'ai reçu mon permis dans les délais annoncés. Excellent !",
+                    "rating": 5
+                },
+                "8": {
+                    "name": "Carlos García",
+                    "location": "Madrid, Espagne",
+                    "text": "Incroyable service. Le processus en ligne était simple et l'équipe m'a tenu informé tout au long. Vivement recommandé dans toute l'Europe !",
+                    "rating": 5
                 }
             }
         },

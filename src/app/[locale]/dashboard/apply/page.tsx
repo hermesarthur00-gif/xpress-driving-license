@@ -201,6 +201,7 @@ export default function ApplyPage() {
         handleSubmit,
         setValue,
         watch,
+        trigger,
         formState: { errors },
     } = useForm<FormData>({
         resolver: zodResolver(schema),
@@ -214,7 +215,17 @@ export default function ApplyPage() {
 
     const hasPrevious = watch("hasPreviousLicense");
 
-    const nextStep = () => setStep((s) => Math.min(s + 1, 4));
+    const STEP_FIELDS: Record<number, Array<keyof FormData>> = {
+        1: ["firstName", "lastName", "dateOfBirth", "nationality", "email"],
+        2: ["phone", "address", "city", "postalCode", "country"],
+        3: ["category"],
+        4: ["proofOfIdentityUrl", "proofOfAddressUrl", "photoUrl"],
+    };
+
+    const nextStep = async () => {
+        const valid = await trigger(STEP_FIELDS[step]);
+        if (valid) setStep((s) => Math.min(s + 1, 4));
+    };
     const prevStep = () => setStep((s) => Math.max(s - 1, 1));
 
     const onSubmit = async (data: FormData) => {
@@ -343,7 +354,7 @@ export default function ApplyPage() {
                 </div>
 
                 {/* Form card */}
-                <form onSubmit={handleSubmit(onSubmit)}>
+                <form onSubmit={handleSubmit(onSubmit, () => toast.error(t("validation.required")))}>
                     <div className="bg-xdl-card/60 backdrop-blur-xl border border-xdl-cyan/15 rounded-2xl p-8 shadow-2xl shadow-black/40">
                         {/* Step 1 — Personal */}
                         {step === 1 && (

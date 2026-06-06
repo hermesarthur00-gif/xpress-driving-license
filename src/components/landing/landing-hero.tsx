@@ -272,18 +272,6 @@ export default function LandingHero() {
 
     return (
         <section className="relative min-h-screen flex items-center pt-20 pb-20 px-4 md:px-6 bg-xdl-dark overflow-hidden">
-            {/* Background image */}
-            <Image
-                src="/about1.jpg"
-                alt=""
-                fill
-                className="object-cover object-center opacity-[0.2] mix-blend-luminosity"
-                priority
-                aria-hidden
-            />
-            {/* Gradient overlay */}
-            <div className="absolute inset-0 bg-linear-to-b from-xdl-dark/70 via-xdl-dark/50 to-xdl-dark/85 pointer-events-none" />
-
             {/* Background glows */}
             <div className="absolute top-1/4 -left-32 w-125 h-125 bg-xdl-violet/10 rounded-full blur-[120px] pointer-events-none" />
             <div className="absolute bottom-0 -right-32 w-150 h-150 bg-xdl-cyan/6 rounded-full blur-[140px] pointer-events-none" />
@@ -292,21 +280,36 @@ export default function LandingHero() {
                 <div className="grid lg:grid-cols-2 gap-16 items-center">
                     {/* Left */}
                     <div className="space-y-8">
-                        <Badge
-                            variant="outline"
-                            className="border-xdl-cyan/40 text-xdl-cyan bg-xdl-cyan/5 text-[10px] px-3 py-1 w-fit"
-                        >
-                            <CheckCircle className="w-3 h-3 mr-1.5" />
-                            {t("badge")}
-                        </Badge>
+                        {/* Badge + H1 — image en arrière-plan horizontal, opacité 0.5 */}
+                        <div className="relative rounded-2xl overflow-hidden">
+                            <Image
+                                src="/about1.jpg"
+                                alt=""
+                                fill
+                                className="object-cover object-center opacity-50"
+                                priority
+                                aria-hidden
+                            />
+                            {/* Overlay horizontal */}
+                            <div className="absolute inset-0 bg-gradient-to-r from-xdl-dark/85 via-xdl-dark/60 to-xdl-dark/30 pointer-events-none" />
+                            <div className="relative z-10 px-6 py-8 space-y-4">
+                                <Badge
+                                    variant="outline"
+                                    className="border-xdl-cyan/40 text-xdl-cyan bg-xdl-cyan/5 text-[10px] px-3 py-1 w-fit"
+                                >
+                                    <CheckCircle className="w-3 h-3 mr-1.5" />
+                                    {t("badge")}
+                                </Badge>
+                                <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight tracking-tight text-xdl-text">
+                                    {t("title")}{" "}
+                                    <span className="bg-linear-to-r from-xdl-cyan via-xdl-violet to-xdl-cyan bg-clip-text text-transparent xdl-gradient-animated">
+                                        {t("titleHighlight")}
+                                    </span>
+                                </h1>
+                            </div>
+                        </div>
 
                         <div className="space-y-4">
-                            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight tracking-tight text-xdl-text">
-                                {t("title")}{" "}
-                                <span className="bg-linear-to-r from-xdl-cyan via-xdl-violet to-xdl-cyan bg-clip-text text-transparent xdl-gradient-animated">
-                                    {t("titleHighlight")}
-                                </span>
-                            </h1>
                             <p className="text-base md:text-lg text-xdl-text/55 leading-relaxed max-w-lg">
                                 {t("subtitle")}
                             </p>

@@ -143,6 +143,36 @@
                     "location": "Milán, Italia",
                     "text": "Rápido, fiable y transparente. El equipo me mantuvo informado en cada paso. Mi carné llegó en perfecto estado. ¡5 estrellas!",
                     "rating": 5
+                },
+                "4": {
+                    "name": "Ana García",
+                    "location": "Barcelona, España",
+                    "text": "Rápido, eficiente y profesional. El equipo me guió en cada paso. Mi carné llegó en perfectas condiciones. ¡Realmente impresionante!",
+                    "rating": 5
+                },
+                "5": {
+                    "name": "Miguel Fernández",
+                    "location": "Valencia, España",
+                    "text": "Servicio excepcional de principio a fin. Solicité en línea y recibí mi carné antes de lo esperado. ¡Muy recomendable!",
+                    "rating": 5
+                },
+                "6": {
+                    "name": "Laura López",
+                    "location": "Sevilla, España",
+                    "text": "Tenía miedo del papeleo, pero Express Driving Licence lo simplificó todo. ¡Excelente comunicación y un resultado impecable!",
+                    "rating": 5
+                },
+                "7": {
+                    "name": "José Martínez",
+                    "location": "Bilbao, España",
+                    "text": "Excelente servicio. Todo se hizo en línea sin ningún problema. Definitivamente lo recomendaré a amigos y familiares.",
+                    "rating": 5
+                },
+                "8": {
+                    "name": "Marie Laurent",
+                    "location": "París, Francia",
+                    "text": "Como residente francesa en España, esto era exactamente lo que necesitaba. ¡Profesional, discreto y muy rápido. Gracias!",
+                    "rating": 5
                 }
             }
         },

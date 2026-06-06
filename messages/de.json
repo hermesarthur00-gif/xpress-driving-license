@@ -143,6 +143,36 @@
                     "location": "Mailand, Italien",
                     "text": "Schnell, zuverlässig und transparent. Das Team hat mich bei jedem Schritt auf dem Laufenden gehalten. Mein Führerschein kam in einwandfreiem Zustand an. 5 Sterne!",
                     "rating": 5
+                },
+                "4": {
+                    "name": "Anna Müller",
+                    "location": "München, Deutschland",
+                    "text": "Schnell, effizient und professionell. Das Team hat mich Schritt für Schritt begleitet. Mein Führerschein kam in perfektem Zustand an. Wirklich beeindruckend!",
+                    "rating": 5
+                },
+                "5": {
+                    "name": "Thomas Schmidt",
+                    "location": "Hamburg, Deutschland",
+                    "text": "Hervorragender Service von Anfang bis Ende. Ich habe online beantragt und meinen Führerschein früher als erwartet erhalten. Sehr empfehlenswert!",
+                    "rating": 5
+                },
+                "6": {
+                    "name": "Julia Bauer",
+                    "location": "Frankfurt, Deutschland",
+                    "text": "Ich hatte Angst vor dem Papierkram, aber Express Driving Licence hat alles vereinfacht. Ausgezeichnete Kommunikation und ein tadelloses Ergebnis!",
+                    "rating": 5
+                },
+                "7": {
+                    "name": "Michael Fischer",
+                    "location": "Köln, Deutschland",
+                    "text": "Ausgezeichneter Service. Alles wurde online abgewickelt ohne jeglichen Aufwand. Ich werde das auf jeden Fall Freunden und Familie empfehlen.",
+                    "rating": 5
+                },
+                "8": {
+                    "name": "James Mitchell",
+                    "location": "London, Vereinigtes Königreich",
+                    "text": "Ich war skeptisch, aber der Prozess war unglaublich reibungslos. Absolut toller Service!",
+                    "rating": 5
                 }
             }
         },

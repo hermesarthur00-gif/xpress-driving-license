@@ -143,6 +143,36 @@
                     "location": "Mediolan, Włochy",
                     "text": "Szybko, niezawodnie i przejrzyście. Zespół informował mnie na bieżąco na każdym etapie. Moje prawo jazdy dotarło w idealnym stanie. 5 gwiazdek!",
                     "rating": 5
+                },
+                "4": {
+                    "name": "Anna Wiśniewska",
+                    "location": "Kraków, Polska",
+                    "text": "Szybko, sprawnie i profesjonalnie. Zespół prowadził mnie krok po kroku. Prawo jazdy dotarło w idealnym stanie. Naprawdę imponujące!",
+                    "rating": 5
+                },
+                "5": {
+                    "name": "Marek Nowak",
+                    "location": "Gdańsk, Polska",
+                    "text": "Doskonały serwis od początku do końca. Złożyłem wniosek online i otrzymałem prawo jazdy wcześniej niż oczekiwałem. Gorąco polecam!",
+                    "rating": 5
+                },
+                "6": {
+                    "name": "Katarzyna Wójcik",
+                    "location": "Wrocław, Polska",
+                    "text": "Obawiałam się formalności, ale Express Driving Licence wszystko uprościło. Doskonała komunikacja i nienaganny wynik!",
+                    "rating": 5
+                },
+                "7": {
+                    "name": "Piotr Kaczmarek",
+                    "location": "Poznań, Polska",
+                    "text": "Doskonały serwis. Wszystko załatwiono online bez żadnych problemów. Na pewno polecę to znajomym i rodzinie.",
+                    "rating": 5
+                },
+                "8": {
+                    "name": "Carlos García",
+                    "location": "Madryt, Hiszpania",
+                    "text": "Niesamowity serwis. Proces online był prosty, a zespół informował mnie na bieżąco. Gorąco polecam w całej Europie!",
+                    "rating": 5
                 }
             }
         },

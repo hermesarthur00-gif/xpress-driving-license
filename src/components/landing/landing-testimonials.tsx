@@ -23,12 +23,17 @@ function Stars({ count }: { count: number }) {
 const avatarGradients = [
     "from-xdl-cyan to-xdl-violet",
     "from-xdl-violet to-xdl-cyan",
+    "from-blue-500 to-cyan-400",
+    "from-violet-500 to-blue-500",
+    "from-emerald-500 to-teal-400",
+    "from-orange-400 to-red-500",
+    "from-pink-500 to-rose-400",
     "from-xdl-cyan to-xdl-violet",
 ];
 
 export default function LandingTestimonials() {
     const t = useTranslations("landing.testimonials");
-    const items = [1, 2, 3] as const;
+    const items = [1, 2, 3, 4, 5, 6, 7, 8] as const;
     return (
         <section id="testimonials" className="py-24 px-4 md:px-6 bg-xdl-dark">
             <div className="max-w-6xl mx-auto">

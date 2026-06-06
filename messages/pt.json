@@ -143,6 +143,36 @@
                     "location": "Milão, Itália",
                     "text": "Rápido, fiável e transparente. A equipa manteve-me informado em cada etapa. A minha carta chegou em perfeitas condições. 5 estrelas!",
                     "rating": 5
+                },
+                "4": {
+                    "name": "Ana Santos",
+                    "location": "Porto, Portugal",
+                    "text": "Rápido, eficiente e profissional. A equipa guiou-me em cada passo. A minha carta chegou em perfeitas condições. Realmente impressionante!",
+                    "rating": 5
+                },
+                "5": {
+                    "name": "João Costa",
+                    "location": "Braga, Portugal",
+                    "text": "Serviço excecional do início ao fim. Fiz a candidatura online e recebi a carta mais cedo do que esperado. Altamente recomendado!",
+                    "rating": 5
+                },
+                "6": {
+                    "name": "Marta Ferreira",
+                    "location": "Faro, Portugal",
+                    "text": "Tinha medo da burocracia, mas a Express Driving Licence simplificou tudo. Excelente comunicação e resultado impecável!",
+                    "rating": 5
+                },
+                "7": {
+                    "name": "Rui Oliveira",
+                    "location": "Coimbra, Portugal",
+                    "text": "Excelente serviço. Tudo foi tratado online sem qualquer problema. Definitivamente vou recomendar a amigos e familiares.",
+                    "rating": 5
+                },
+                "8": {
+                    "name": "Marie Laurent",
+                    "location": "Paris, França",
+                    "text": "Como residente francesa em Portugal, foi exactamente o que precisava. Profissional, discreto e muito rápido. Obrigada!",
+                    "rating": 5
                 }
             }
         },
