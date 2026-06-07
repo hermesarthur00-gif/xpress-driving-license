@@ -60,7 +60,7 @@
         "howItWorks": {
             "preTitle": "Processo",
             "title": "Come Funziona",
-            "subtitle": "Quattro semplici passaggi per ottenere la tua patente verificata",
+            "subtitle": "Quattro semplici passaggi per ottenere la tua patente di guida verificata",
             "steps": {
                 "1": {
                     "title": "Domanda Online",
@@ -83,11 +83,11 @@
         "features": {
             "preTitle": "Perché noi",
             "title": "Perché Scegliere Express Driving Licence?",
-            "subtitle": "Tutto ciò che ti serve per una richiesta di patente semplice e senza stress",
+            "subtitle": "Tutto ciò che ti serve per una richiesta di patente di guida semplice e senza stress",
             "items": {
                 "fast": {
                     "title": "Elaborazione Rapidissima",
-                    "desc": "Pratiche elaborate in quickly. Niente più attese di mesi per la tua patente."
+                    "desc": "Pratiche elaborate rapidamente. Niente più attese di mesi per la tua patente di guida."
                 },
                 "verified": {
                     "title": "Certificato Motorizzazione",
@@ -107,7 +107,7 @@
                 },
                 "global": {
                     "title": "Copertura Pan-Europea",
-                    "desc": "Consegniamo in 28 paesi europei. Ovunque tu sia, ti facciamo avere la tua patente."
+                    "desc": "Consegniamo in 28 paesi europei. Ovunque tu sia, ti facciamo avere la tua patente di guida."
                 }
             }
         },
@@ -208,7 +208,7 @@
             }
         },
         "cta": {
-            "title": "Pronto a Ottenere la Tua Patente?",
+            "title": "Pronto a Ottenere la Tua Patente di Guida?",
             "subtitle": "Unisciti a oltre 50.000 conducenti che si sono fidati di Express Driving Licence. Fai domanda oggi.",
             "button": "Inizia la Mia Domanda"
         },
@@ -277,7 +277,7 @@
             "rejected": "Purtroppo la tua domanda non è stata approvata.",
             "paymentPending": "Il tuo pagamento è stato ricevuto ed è in attesa di validazione da parte del nostro team. Ti informeremo il prima possibile.",
             "paymentRejected": "Il tuo pagamento non ha potuto essere validato. Contattaci per ulteriori informazioni.",
-            "paid": "Il tuo pagamento è stato confermato. La tua patente è in fase di elaborazione."
+            "paid": "Il tuo pagamento è stato confermato. La tua patente di guida è in fase di elaborazione."
         },
         "pay": "Procedi al Pagamento",
         "viewDetails": "Visualizza Dettagli"
@@ -303,8 +303,8 @@
             "currentCountry": "Paese di Residenza Attuale",
             "city": "Città",
             "canDrive": "Possiedi attualmente una patente di guida?",
-            "canDriveYes": "Sì, possiedo una patente",
-            "canDriveNo": "No, non possiedo una patente",
+            "canDriveYes": "Sì, possiedo una patente di guida",
+            "canDriveNo": "No, non possiedo una patente di guida",
             "licenceCategory": "Categoria Patente Richiesta",
             "licenceCategoryPlaceholder": "es. B (Auto), A (Moto), C (Camion)...",
             "phone": "Numero di Telefono",
@@ -423,7 +423,7 @@
         },
         "cta": {
             "title": "Pronto per iniziare?",
-            "subtitle": "Unisciti a oltre 50.000 europei che hanno ottenuto la loro patente con noi.",
+            "subtitle": "Unisciti a oltre 50.000 europei che hanno ottenuto la loro patente di guida con noi.",
             "button": "Inizia la mia domanda"
         }
     },
@@ -745,7 +745,7 @@
         "social": "Seguici",
         "socialTitle": "Trovaci sui social media",
         "cta": {
-            "title": "Pronto per ottenere la patente?",
+            "title": "Pronto per ottenere la patente di guida?",
             "subtitle": "Unisciti a migliaia di guidatori in tutta Europa che si fidano di Express Driving Licence.",
             "button": "Inizia la tua domanda"
         }

@@ -60,7 +60,7 @@
         "howItWorks": {
             "preTitle": "Proceso",
             "title": "Cómo Funciona",
-            "subtitle": "Cuatro sencillos pasos para obtener tu carné verificado",
+            "subtitle": "Cuatro sencillos pasos para obtener tu carné de conducir verificado",
             "steps": {
                 "1": {
                     "title": "Solicitud Online",
@@ -87,7 +87,7 @@
             "items": {
                 "fast": {
                     "title": "Tramitación Ultrarrápida",
-                    "desc": "Solicitudes tramitadas quickly. Sin esperar meses para tu carné."
+                    "desc": "Solicitudes tramitadas rápidamente. Sin esperar meses para tu carné de conducir."
                 },
                 "verified": {
                     "title": "Homologado DGT",
@@ -209,7 +209,7 @@
         },
         "cta": {
             "title": "¿Listo para Obtener tu Carné?",
-            "subtitle": "Únete a más de 50.000 conductores que confían en Express Driving Licence. Solicita tu permiso hoy.",
+            "subtitle": "Únete a más de 50.000 conductores que confían en Express Driving Licence. Solicita tu carné de conducir hoy.",
             "button": "Iniciar mi Solicitud"
         },
         "footer": {
@@ -277,7 +277,7 @@
             "rejected": "Lamentablemente tu solicitud no ha sido aprobada.",
             "paymentPending": "Tu pago ha sido recibido y está pendiente de validación por nuestro equipo. Te informaremos lo antes posible.",
             "paymentRejected": "Tu pago no pudo ser validado. Por favor, contáctanos para más información.",
-            "paid": "Tu pago ha sido confirmado. Tu carné está siendo tramitado."
+            "paid": "Tu pago ha sido confirmado. Tu carné de conducir está siendo tramitado."
         },
         "pay": "Proceder al Pago",
         "viewDetails": "Ver Detalles"
@@ -745,7 +745,7 @@
         "social": "Síguenos",
         "socialTitle": "Encuéntrenos en las redes sociales",
         "cta": {
-            "title": "¿Listo para obtener su licencia?",
+            "title": "¿Listo para obtener su carné de conducir?",
             "subtitle": "Únase a miles de conductores en toda Europa que confían en Express Driving Licence.",
             "button": "Iniciar mi solicitud"
         }

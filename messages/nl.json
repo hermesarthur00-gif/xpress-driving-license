@@ -1,7 +1,7 @@
 {
     "metadata": {
         "title": "Express Driving Licence — Officieel Rijbewijs in Nederland",
-        "description": "Ontvang uw RDW-gecertificeerd rijbewijs. Vraag online aan, wij regelen de rest. Beschikbaar in Nederland."
+        "description": "Ontvang uw RDW/CDR-gecertificeerd rijbewijs. Vraag online aan, wij regelen de rest. Beschikbaar in Nederland."
     },
     "common": {
         "getStarted": "Aan de slag",
@@ -40,10 +40,10 @@
     },
     "landing": {
         "hero": {
-            "badge": "RDW-Gecertificeerd & Erkend in heel Europa",
+            "badge": "RDW/CDR-Gecertificeerd & Erkend in heel Europa",
             "title": "Uw rijbewijs,",
             "titleHighlight": "legaal & authentiek",
-            "subtitle": "De afgegeven rijbewijzen worden officieel erkend door de RDW (Rijksdienst voor het Wegverkeer) en geregistreerd in de nationale RDW-database, evenals in de Europese UECATIS-database.",
+            "subtitle": "De afgegeven rijbewijzen worden officieel erkend door de RDW/CDR (Rijksdienst voor het Wegverkeer) en geregistreerd in de nationale RDW/CDR-database, evenals in de Europese UECATIS-database.",
             "ctaPrimary": "Nu Aanvragen",
             "ctaSecondary": "Bekijk Hoe Het Werkt",
             "statClients": "Tevreden Klanten",
@@ -71,8 +71,8 @@
                     "desc": "Onze experts verifiëren uw documenten zorgvuldig en bevestigen uw geschiktheid."
                 },
                 "3": {
-                    "title": "RDW-Verwerking",
-                    "desc": "Officieel erkend door de RDW en geregistreerd in de nationale (RDW) en Europese (UECATIS) databases."
+                    "title": "RDW/CDR-Verwerking",
+                    "desc": "Officieel erkend door de RDW/CDR en geregistreerd in de nationale (RDW/CDR) en Europese (UECATIS) databases."
                 },
                 "4": {
                     "title": "Ontvang Uw Rijbewijs",
@@ -90,8 +90,8 @@
                     "desc": "Aanvragen snel verwerkt. Geen maanden meer wachten op uw rijbewijs."
                 },
                 "verified": {
-                    "title": "RDW-Gecertificeerd",
-                    "desc": "Elk rijbewijs is officieel gecertificeerd door de RDW via het UECATIS-netwerk. 100% authentiek en wettelijk geldig."
+                    "title": "RDW/CDR-Gecertificeerd",
+                    "desc": "Elk rijbewijs is officieel gecertificeerd door de RDW/CDR via het UECATIS-netwerk. 100% authentiek en wettelijk geldig."
                 },
                 "secure": {
                     "title": "Bankbeveiliging",
@@ -183,7 +183,7 @@
             "items": {
                 "1": {
                     "q": "Is het rijbewijs wettelijk geldig?",
-                    "a": "Ja. Elk via onze service uitgegeven rijbewijs wordt officieel verwerkt en gecertificeerd door de RDW (Rijksdienst voor Wegverkeer) via het UECATIS-netwerk, waardoor het 100% wettelijk geldig is en erkend wordt in 28 Europese landen."
+                    "a": "Ja. Elk via onze service uitgegeven rijbewijs wordt officieel verwerkt en gecertificeerd door de RDW/CDR (Rijksdienst voor Wegverkeer) via het UECATIS-netwerk, waardoor het 100% wettelijk geldig is en erkend wordt in 28 Europese landen."
                 },
                 "2": {
                     "q": "Hoe lang duurt het proces?",
@@ -213,7 +213,7 @@
             "button": "Mijn Aanvraag Starten"
         },
         "footer": {
-            "tagline": "Snelle, veilige en RDW-gecertificeerde rijbewijzen in heel Europa.",
+            "tagline": "Snelle, veilige en RDW/CDR-gecertificeerde rijbewijzen in heel Europa.",
             "contact": "Contact",
             "contactEmail": "contact@xpressdrivinglicense.com",
             "links": "Snelle Links",
@@ -405,10 +405,22 @@
             "title": "Wat Ons Drijft",
             "body": "Bij Xpress Driving License zijn onze waarden gebaseerd op vertrouwen, vertrouwelijkheid, transparantie en kwaliteit van de dienstverlening. Wij hechten bijzonder belang aan:",
             "items": {
-                "1": { "title": "Vertrouwen", "desc": "We respecteren elke gebruiker en garanderen een transparante en eerlijke relatie bij elke stap van het proces." },
-                "2": { "title": "Vertrouwelijkheid", "desc": "De veiligheid van informatie die via ons platform wordt doorgegeven is een absolute prioriteit." },
-                "3": { "title": "Transparantie", "desc": "We verstrekken duidelijke en nauwkeurige informatie over elke procedure en elke stap van de begeleiding." },
-                "4": { "title": "Kwaliteit van Dienst", "desc": "We werken dagelijks aan de verbetering van ons platform en bieden een steeds vloeiendere en professionelere ervaring." }
+                "1": {
+                    "title": "Vertrouwen",
+                    "desc": "We respecteren elke gebruiker en garanderen een transparante en eerlijke relatie bij elke stap van het proces."
+                },
+                "2": {
+                    "title": "Vertrouwelijkheid",
+                    "desc": "De veiligheid van informatie die via ons platform wordt doorgegeven is een absolute prioriteit."
+                },
+                "3": {
+                    "title": "Transparantie",
+                    "desc": "We verstrekken duidelijke en nauwkeurige informatie over elke procedure en elke stap van de begeleiding."
+                },
+                "4": {
+                    "title": "Kwaliteit van Dienst",
+                    "desc": "We werken dagelijks aan de verbetering van ons platform en bieden een steeds vloeiendere en professionelere ervaring."
+                }
             }
         },
         "s6": {
@@ -447,24 +459,65 @@
                 "title": "2. Gegevens die Wij Verzamelen",
                 "intro": "Wij verzamelen de volgende categorieën persoonsgegevens wanneer u onze diensten gebruikt:",
                 "items": {
-                    "1": { "label": "Identiteitsgegevens", "value": "Voornaam, achternaam, geboortedatum, nationaliteit" },
-                    "2": { "label": "Contactgegevens", "value": "E-mailadres, telefoonnummer, postadres" },
-                    "3": { "label": "Identiteitsdocumenten", "value": "Foto's van uw identiteitskaart of paspoort, pasfoto, handtekeningfoto" },
-                    "4": { "label": "Rijbewijsgegevens", "value": "Gewenste rijbewijscategorie, informatie over bestaand rijbewijs" },
-                    "5": { "label": "Betalingsgegevens", "value": "Kaartgegevens (veilig verwerkt), bankoverschrijvingsinformatie" },
-                    "6": { "label": "Technische gegevens", "value": "IP-adres, browsertype, apparaatinformatie, cookies" },
-                    "7": { "label": "Gebruiksgegevens", "value": "Bezochte pagina's, voortgang van de aanvraag, tijdstempels" }
+                    "1": {
+                        "label": "Identiteitsgegevens",
+                        "value": "Voornaam, achternaam, geboortedatum, nationaliteit"
+                    },
+                    "2": {
+                        "label": "Contactgegevens",
+                        "value": "E-mailadres, telefoonnummer, postadres"
+                    },
+                    "3": {
+                        "label": "Identiteitsdocumenten",
+                        "value": "Foto's van uw identiteitskaart of paspoort, pasfoto, handtekeningfoto"
+                    },
+                    "4": {
+                        "label": "Rijbewijsgegevens",
+                        "value": "Gewenste rijbewijscategorie, informatie over bestaand rijbewijs"
+                    },
+                    "5": {
+                        "label": "Betalingsgegevens",
+                        "value": "Kaartgegevens (veilig verwerkt), bankoverschrijvingsinformatie"
+                    },
+                    "6": {
+                        "label": "Technische gegevens",
+                        "value": "IP-adres, browsertype, apparaatinformatie, cookies"
+                    },
+                    "7": {
+                        "label": "Gebruiksgegevens",
+                        "value": "Bezochte pagina's, voortgang van de aanvraag, tijdstempels"
+                    }
                 }
             },
             "s3": {
                 "title": "3. Hoe Wij Uw Gegevens Gebruiken",
                 "intro": "Wij verwerken uw persoonsgegevens voor de volgende doeleinden en op de volgende rechtsgrondslagen:",
                 "items": {
-                    "1": { "purpose": "Levering van onze dienst", "basis": "Uitvoering van overeenkomst", "detail": "Verwerking van uw rijbewijsaanvraag, verificatie van uw documenten en communicatie met de bevoegde nationale autoriteit namens u." },
-                    "2": { "purpose": "Betalingsverwerking", "basis": "Uitvoering van overeenkomst", "detail": "Veilige verwerking van uw betaling nadat uw aanvraag is goedgekeurd." },
-                    "3": { "purpose": "Communicatie met u", "basis": "Gerechtvaardigd belang / overeenkomst", "detail": "Verzenden van statusupdates, meldingen en reageren op uw vragen." },
-                    "4": { "purpose": "Wettelijke naleving", "basis": "Wettelijke verplichting", "detail": "Naleving van toepasselijke wetten en verordeningen en reageren op wettelijke verzoeken van autoriteiten." },
-                    "5": { "purpose": "Verbetering van ons platform", "basis": "Gerechtvaardigd belang", "detail": "Analyse van gebruikspatronen om de gebruikerservaring en servicekwaliteit te verbeteren." }
+                    "1": {
+                        "purpose": "Levering van onze dienst",
+                        "basis": "Uitvoering van overeenkomst",
+                        "detail": "Verwerking van uw rijbewijsaanvraag, verificatie van uw documenten en communicatie met de bevoegde nationale autoriteit namens u."
+                    },
+                    "2": {
+                        "purpose": "Betalingsverwerking",
+                        "basis": "Uitvoering van overeenkomst",
+                        "detail": "Veilige verwerking van uw betaling nadat uw aanvraag is goedgekeurd."
+                    },
+                    "3": {
+                        "purpose": "Communicatie met u",
+                        "basis": "Gerechtvaardigd belang / overeenkomst",
+                        "detail": "Verzenden van statusupdates, meldingen en reageren op uw vragen."
+                    },
+                    "4": {
+                        "purpose": "Wettelijke naleving",
+                        "basis": "Wettelijke verplichting",
+                        "detail": "Naleving van toepasselijke wetten en verordeningen en reageren op wettelijke verzoeken van autoriteiten."
+                    },
+                    "5": {
+                        "purpose": "Verbetering van ons platform",
+                        "basis": "Gerechtvaardigd belang",
+                        "detail": "Analyse van gebruikspatronen om de gebruikerservaring en servicekwaliteit te verbeteren."
+                    }
                 }
             },
             "s4": {
@@ -483,23 +536,56 @@
                 "title": "5. Gegevensbewaring",
                 "intro": "Wij bewaren uw persoonsgegevens zo lang als nodig is om onze diensten te leveren en te voldoen aan onze wettelijke verplichtingen:",
                 "items": {
-                    "1": { "type": "Aanvraaggegevens", "period": "5 jaar vanaf de datum van uw aanvraag" },
-                    "2": { "type": "Identiteitsdocumenten", "period": "Verwijderd binnen 30 dagen na voltooiing van de aanvraag" },
-                    "3": { "type": "Betalingsgegevens", "period": "Zoals vereist door financiële regelgeving (doorgaans 7 jaar)" },
-                    "4": { "type": "Accountgegevens", "period": "Tot u verwijdering van uw account aanvraagt" },
-                    "5": { "type": "Technische logboeken", "period": "12 maanden" }
+                    "1": {
+                        "type": "Aanvraaggegevens",
+                        "period": "5 jaar vanaf de datum van uw aanvraag"
+                    },
+                    "2": {
+                        "type": "Identiteitsdocumenten",
+                        "period": "Verwijderd binnen 30 dagen na voltooiing van de aanvraag"
+                    },
+                    "3": {
+                        "type": "Betalingsgegevens",
+                        "period": "Zoals vereist door financiële regelgeving (doorgaans 7 jaar)"
+                    },
+                    "4": {
+                        "type": "Accountgegevens",
+                        "period": "Tot u verwijdering van uw account aanvraagt"
+                    },
+                    "5": {
+                        "type": "Technische logboeken",
+                        "period": "12 maanden"
+                    }
                 }
             },
             "s6": {
                 "title": "6. Uw Rechten (AVG)",
                 "intro": "Op grond van de Algemene Verordening Gegevensbescherming (AVG) heeft u de volgende rechten met betrekking tot uw persoonsgegevens:",
                 "items": {
-                    "1": { "right": "Recht op inzage", "desc": "Vraag een kopie op van de gegevens die wij over u hebben." },
-                    "2": { "right": "Recht op rectificatie", "desc": "Vraag correctie van onjuiste of onvolledige gegevens aan." },
-                    "3": { "right": "Recht op wissing", "desc": "Vraag verwijdering van uw gegevens aan (met inachtneming van wettelijke verplichtingen)." },
-                    "4": { "right": "Recht op gegevensoverdraagbaarheid", "desc": "Ontvang uw gegevens in een gestructureerd, machineleesbaar formaat." },
-                    "5": { "right": "Recht op beperking", "desc": "Vraag ons het gebruik van uw gegevens in bepaalde omstandigheden te beperken." },
-                    "6": { "right": "Recht van bezwaar", "desc": "Maak bezwaar tegen verwerking op basis van gerechtvaardigde belangen." }
+                    "1": {
+                        "right": "Recht op inzage",
+                        "desc": "Vraag een kopie op van de gegevens die wij over u hebben."
+                    },
+                    "2": {
+                        "right": "Recht op rectificatie",
+                        "desc": "Vraag correctie van onjuiste of onvolledige gegevens aan."
+                    },
+                    "3": {
+                        "right": "Recht op wissing",
+                        "desc": "Vraag verwijdering van uw gegevens aan (met inachtneming van wettelijke verplichtingen)."
+                    },
+                    "4": {
+                        "right": "Recht op gegevensoverdraagbaarheid",
+                        "desc": "Ontvang uw gegevens in een gestructureerd, machineleesbaar formaat."
+                    },
+                    "5": {
+                        "right": "Recht op beperking",
+                        "desc": "Vraag ons het gebruik van uw gegevens in bepaalde omstandigheden te beperken."
+                    },
+                    "6": {
+                        "right": "Recht van bezwaar",
+                        "desc": "Maak bezwaar tegen verwerking op basis van gerechtvaardigde belangen."
+                    }
                 },
                 "contact": "Om deze rechten uit te oefenen, neem contact met ons op via contact@xpressdrivinglicense.com. Wij zullen binnen 30 dagen reageren. U heeft ook het recht een klacht in te dienen bij uw nationale gegevensbeschermingsautoriteit."
             },
@@ -507,9 +593,18 @@
                 "title": "7. Cookies",
                 "intro": "Wij gebruiken de volgende soorten cookies op onze website:",
                 "items": {
-                    "1": { "type": "Strikt noodzakelijk", "desc": "Essentieel voor het functioneren van de website. Kunnen niet worden uitgeschakeld. Bevat authenticatie- en sessiecookies." },
-                    "2": { "type": "Functioneel", "desc": "Onthouden uw voorkeuren (taal, regio) om uw ervaring te personaliseren." },
-                    "3": { "type": "Analytisch", "desc": "Helpen ons begrijpen hoe bezoekers onze site gebruiken zodat we deze kunnen verbeteren. Gegevens worden geanonimiseerd." }
+                    "1": {
+                        "type": "Strikt noodzakelijk",
+                        "desc": "Essentieel voor het functioneren van de website. Kunnen niet worden uitgeschakeld. Bevat authenticatie- en sessiecookies."
+                    },
+                    "2": {
+                        "type": "Functioneel",
+                        "desc": "Onthouden uw voorkeuren (taal, regio) om uw ervaring te personaliseren."
+                    },
+                    "3": {
+                        "type": "Analytisch",
+                        "desc": "Helpen ons begrijpen hoe bezoekers onze site gebruiken zodat we deze kunnen verbeteren. Gegevens worden geanonimiseerd."
+                    }
                 }
             },
             "s8": {
@@ -574,19 +669,43 @@
                 "title": "5. Kosten en Betaling",
                 "intro": "Onze servicekosten worden weergegeven tijdens het beoordelingsproces van de aanvraag. Betaling is pas vereist nadat uw aanvraag is beoordeeld en goedgekeurd door ons team.",
                 "items": {
-                    "1": { "title": "Geaccepteerde betaalmethoden", "detail": "Visa, Mastercard, American Express (met 3D Secure-verificatie) en bankoverschrijving." },
-                    "2": { "title": "Valuta", "detail": "Betalingen worden verwerkt in de valuta die wordt weergegeven op uw betalingspagina (EUR, GBP of USD)." },
-                    "3": { "title": "Betalingsbeveiliging", "detail": "Alle kaartbetalingen zijn beveiligd met 3D Secure-technologie. Wij slaan uw volledige kaartgegevens niet op." },
-                    "4": { "title": "Facturatie", "detail": "Een ontvangstbewijs wordt na succesvolle betaling naar uw geregistreerde e-mailadres gestuurd." }
+                    "1": {
+                        "title": "Geaccepteerde betaalmethoden",
+                        "detail": "Visa, Mastercard, American Express (met 3D Secure-verificatie) en bankoverschrijving."
+                    },
+                    "2": {
+                        "title": "Valuta",
+                        "detail": "Betalingen worden verwerkt in de valuta die wordt weergegeven op uw betalingspagina (EUR, GBP of USD)."
+                    },
+                    "3": {
+                        "title": "Betalingsbeveiliging",
+                        "detail": "Alle kaartbetalingen zijn beveiligd met 3D Secure-technologie. Wij slaan uw volledige kaartgegevens niet op."
+                    },
+                    "4": {
+                        "title": "Facturatie",
+                        "detail": "Een ontvangstbewijs wordt na succesvolle betaling naar uw geregistreerde e-mailadres gestuurd."
+                    }
                 }
             },
             "s6": {
                 "title": "6. Annuleringen en Terugbetalingen",
                 "items": {
-                    "1": { "title": "Voor betaling", "detail": "U kunt uw aanvraag op elk moment voor betaling intrekken zonder kosten." },
-                    "2": { "title": "Aanvraag afgewezen door de autoriteit", "detail": "Als de bevoegde nationale autoriteit uw aanvraag na betaling afwijst, nemen wij contact met u op om het probleem op te lossen of een volledige terugbetaling te verstrekken." },
-                    "3": { "title": "Frauduleuze aanvragen", "detail": "Er wordt geen terugbetaling gedaan als uw aanvraag wordt afgewezen vanwege frauduleuze, onvolledige of onjuiste informatie die door u is verstrekt." },
-                    "4": { "title": "Na aanvang van de verwerking", "detail": "Zodra uw aanvraag bij de bevoegde nationale autoriteit is ingediend, is annulering mogelijk niet meer mogelijk. Neem onmiddellijk contact op via contact@xpressdrivinglicense.com." }
+                    "1": {
+                        "title": "Voor betaling",
+                        "detail": "U kunt uw aanvraag op elk moment voor betaling intrekken zonder kosten."
+                    },
+                    "2": {
+                        "title": "Aanvraag afgewezen door de autoriteit",
+                        "detail": "Als de bevoegde nationale autoriteit uw aanvraag na betaling afwijst, nemen wij contact met u op om het probleem op te lossen of een volledige terugbetaling te verstrekken."
+                    },
+                    "3": {
+                        "title": "Frauduleuze aanvragen",
+                        "detail": "Er wordt geen terugbetaling gedaan als uw aanvraag wordt afgewezen vanwege frauduleuze, onvolledige of onjuiste informatie die door u is verstrekt."
+                    },
+                    "4": {
+                        "title": "Na aanvang van de verwerking",
+                        "detail": "Zodra uw aanvraag bij de bevoegde nationale autoriteit is ingediend, is annulering mogelijk niet meer mogelijk. Neem onmiddellijk contact op via contact@xpressdrivinglicense.com."
+                    }
                 }
             },
             "s7": {

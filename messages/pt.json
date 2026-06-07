@@ -60,7 +60,7 @@
         "howItWorks": {
             "preTitle": "Processo",
             "title": "Como Funciona",
-            "subtitle": "Quatro passos simples para obter a sua carta verificada",
+            "subtitle": "Quatro passos simples para obter a sua carta de condução verificada",
             "steps": {
                 "1": {
                     "title": "Candidatura Online",
@@ -87,7 +87,7 @@
             "items": {
                 "fast": {
                     "title": "Processamento Ultrarrápido",
-                    "desc": "Candidaturas processadas quickly. Sem esperar meses pela sua carta."
+                    "desc": "Candidaturas processadas rapidamente. Sem esperar meses pela sua carta de condução."
                 },
                 "verified": {
                     "title": "Certificado pelo IMT",
@@ -107,7 +107,7 @@
                 },
                 "global": {
                     "title": "Cobertura Pan-Europeia",
-                    "desc": "Entregamos em 28 países europeus. Onde quer que esteja, fazemos chegar a sua carta."
+                    "desc": "Entregamos em 28 países europeus. Onde quer que esteja, fazemos chegar a sua carta de condução."
                 }
             }
         },
@@ -208,7 +208,7 @@
             }
         },
         "cta": {
-            "title": "Pronto para Obter a Sua Carta?",
+            "title": "Pronto para Obter a Sua Carta de Condução?",
             "subtitle": "Junte-se a mais de 50.000 condutores que confiam na Express Driving Licence. Candidate-se hoje.",
             "button": "Iniciar a Minha Candidatura"
         },
@@ -277,7 +277,7 @@
             "rejected": "Infelizmente a sua candidatura não foi aprovada.",
             "paymentPending": "O seu pagamento foi recebido e aguarda validação pela nossa equipa. Informamo-lo assim que possível.",
             "paymentRejected": "O seu pagamento não pôde ser validado. Por favor, contacte-nos para mais informações.",
-            "paid": "O seu pagamento foi confirmado. A sua carta está a ser processada."
+            "paid": "O seu pagamento foi confirmado. A sua carta de condução está a ser processada."
         },
         "pay": "Proceder ao Pagamento",
         "viewDetails": "Ver Detalhes"
@@ -745,7 +745,7 @@
         "social": "Siga-nos",
         "socialTitle": "Encontre-nos nas redes sociais",
         "cta": {
-            "title": "Pronto para obter a sua carta?",
+            "title": "Pronto para obter a sua carta de condução?",
             "subtitle": "Junte-se a milhares de condutores em toda a Europa que confiam na Express Driving Licence.",
             "button": "Iniciar a minha candidatura"
         }
