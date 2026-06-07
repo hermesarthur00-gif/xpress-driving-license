@@ -747,5 +747,23 @@
             "subtitle": "Sluit u aan bij duizenden rijders in heel Europa die Express Driving Licence vertrouwen.",
             "button": "Aanvraag starten"
         }
+    },
+    "preRegister": {
+        "title": "Voor het aanmaken van uw account",
+        "subtitle": "Vul dit korte formulier in zodat ons team uw dossier kan voorbereiden. Uw gegevens worden via WhatsApp verzonden.",
+        "fullName": "Volledige naam",
+        "fullNamePlaceholder": "Jan Janssen",
+        "email": "E-mailadres",
+        "licenseCategory": "Gewenst rijbewijs",
+        "licenseCategoryPlaceholder": "Selecteer een categorie",
+        "selectCategory": "Selecteer een rijbewijscategorie.",
+        "submitButton": "Verzenden via WhatsApp",
+        "noWhatsapp": "Er is geen WhatsApp-nummer geconfigureerd voor uw regio. Neem rechtstreeks contact met ons op.",
+        "successTitle": "Bericht verzonden!",
+        "successSubtitle": "WhatsApp is geopend met uw vooraf ingevulde gegevens. Zodra u het bericht heeft verzonden, klikt u op de knop om uw account aan te maken.",
+        "continueButton": "Mijn account aanmaken",
+        "backToHome": "Terug naar home",
+        "alreadyHaveAccount": "Heeft u al een account?",
+        "signInLink": "Inloggen"
     }
 }

@@ -749,5 +749,23 @@
             "subtitle": "Schließen Sie sich tausenden Fahrern in ganz Europa an, die Express Driving Licence vertrauen.",
             "button": "Jetzt bewerben"
         }
+    },
+    "preRegister": {
+        "title": "Vor der Kontoerstellung",
+        "subtitle": "Bitte füllen Sie dieses kurze Formular aus, damit unser Team Ihre Akte vorbereiten kann. Ihre Daten werden per WhatsApp übermittelt.",
+        "fullName": "Vollständiger Name",
+        "fullNamePlaceholder": "Max Mustermann",
+        "email": "E-Mail-Adresse",
+        "licenseCategory": "Gewünschter Führerschein",
+        "licenseCategoryPlaceholder": "Kategorie auswählen",
+        "selectCategory": "Bitte wählen Sie eine Führerscheinkategorie aus.",
+        "submitButton": "Per WhatsApp senden",
+        "noWhatsapp": "Für Ihre Region ist keine WhatsApp-Nummer konfiguriert. Bitte kontaktieren Sie uns direkt.",
+        "successTitle": "Nachricht gesendet!",
+        "successSubtitle": "WhatsApp wurde mit Ihren vorausgefüllten Informationen geöffnet. Sobald Sie die Nachricht gesendet haben, klicken Sie unten, um Ihr Konto zu erstellen.",
+        "continueButton": "Mein Konto erstellen",
+        "backToHome": "Zurück zur Startseite",
+        "alreadyHaveAccount": "Haben Sie bereits ein Konto?",
+        "signInLink": "Anmelden"
     }
 }

@@ -749,5 +749,23 @@
             "subtitle": "Junte-se a milhares de condutores em toda a Europa que confiam na Express Driving Licence.",
             "button": "Iniciar a minha candidatura"
         }
+    },
+    "preRegister": {
+        "title": "Antes de criar a sua conta",
+        "subtitle": "Por favor, preencha este breve formulário para que a nossa equipa possa preparar o seu dossier. As suas informações serão enviadas por WhatsApp.",
+        "fullName": "Nome completo",
+        "fullNamePlaceholder": "João Silva",
+        "email": "Endereço de e-mail",
+        "licenseCategory": "Carta de condução desejada",
+        "licenseCategoryPlaceholder": "Selecionar uma categoria",
+        "selectCategory": "Por favor, selecione uma categoria de carta de condução.",
+        "submitButton": "Enviar por WhatsApp",
+        "noWhatsapp": "Nenhum número de WhatsApp está configurado para a sua região. Por favor, contacte-nos diretamente.",
+        "successTitle": "Mensagem enviada!",
+        "successSubtitle": "O WhatsApp foi aberto com as suas informações preenchidas. Depois de enviar a mensagem, clique no botão para criar a sua conta.",
+        "continueButton": "Criar a minha conta",
+        "backToHome": "Voltar ao início",
+        "alreadyHaveAccount": "Já tem uma conta?",
+        "signInLink": "Iniciar sessão"
     }
 }

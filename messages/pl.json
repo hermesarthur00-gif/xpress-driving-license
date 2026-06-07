@@ -749,5 +749,23 @@
             "subtitle": "Dołącz do tysięcy kierowców w całej Europie, którzy ufają Express Driving Licence.",
             "button": "Rozpocznij wniosek"
         }
+    },
+    "preRegister": {
+        "title": "Przed założeniem konta",
+        "subtitle": "Prosimy o wypełnienie tego krótkiego formularza, aby nasz zespół mógł przygotować Twoje dokumenty. Informacje zostaną wysłane przez WhatsApp.",
+        "fullName": "Imię i nazwisko",
+        "fullNamePlaceholder": "Jan Kowalski",
+        "email": "Adres e-mail",
+        "licenseCategory": "Żądana kategoria prawa jazdy",
+        "licenseCategoryPlaceholder": "Wybierz kategorię",
+        "selectCategory": "Wybierz kategorię prawa jazdy.",
+        "submitButton": "Wyślij przez WhatsApp",
+        "noWhatsapp": "Brak skonfigurowanego numeru WhatsApp dla Twojego regionu. Skontaktuj się z nami bezpośrednio.",
+        "successTitle": "Wiadomość wysłana!",
+        "successSubtitle": "WhatsApp został otwarty z wstępnie wypełnionymi informacjami. Po wysłaniu wiadomości kliknij przycisk, aby założyć konto.",
+        "continueButton": "Utwórz moje konto",
+        "backToHome": "Powrót do strony głównej",
+        "alreadyHaveAccount": "Masz już konto?",
+        "signInLink": "Zaloguj się"
     }
 }

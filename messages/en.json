@@ -747,5 +747,23 @@
             "subtitle": "Join thousands of drivers across Europe who trust Express Driving Licence.",
             "button": "Start Application"
         }
+    },
+    "preRegister": {
+        "title": "Before Creating Your Account",
+        "subtitle": "Please fill in this short form so our team can prepare your file. Your information will be sent via WhatsApp.",
+        "fullName": "Full Name",
+        "fullNamePlaceholder": "John Smith",
+        "email": "Email Address",
+        "licenseCategory": "Desired Licence Category",
+        "licenseCategoryPlaceholder": "Select a category",
+        "selectCategory": "Please select a licence category.",
+        "submitButton": "Send via WhatsApp",
+        "noWhatsapp": "No WhatsApp number is configured for your region. Please contact us directly.",
+        "successTitle": "Message Sent!",
+        "successSubtitle": "WhatsApp has been opened with your information pre-filled. Once you have sent the message, click the button below to create your account.",
+        "continueButton": "Create My Account",
+        "backToHome": "Back to Home",
+        "alreadyHaveAccount": "Already have an account?",
+        "signInLink": "Sign in"
     }
 }

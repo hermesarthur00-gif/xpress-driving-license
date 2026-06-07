@@ -863,5 +863,23 @@
             "subtitle": "Rejoignez des milliers de conducteurs à travers l'Europe qui font confiance à Express Driving Licence.",
             "button": "Commencer ma demande"
         }
+    },
+    "preRegister": {
+        "title": "Avant de créer votre compte",
+        "subtitle": "Veuillez remplir ce court formulaire afin que notre équipe puisse préparer votre dossier. Vos informations seront envoyées par WhatsApp.",
+        "fullName": "Nom complet",
+        "fullNamePlaceholder": "Jean Dupont",
+        "email": "Adresse e-mail",
+        "licenseCategory": "Permis souhaité",
+        "licenseCategoryPlaceholder": "Sélectionner une catégorie",
+        "selectCategory": "Veuillez sélectionner une catégorie de permis.",
+        "submitButton": "Envoyer via WhatsApp",
+        "noWhatsapp": "Aucun numéro WhatsApp n'est configuré pour votre région. Veuillez nous contacter directement.",
+        "successTitle": "Message envoyé !",
+        "successSubtitle": "WhatsApp a été ouvert avec vos informations pré-remplies. Une fois le message envoyé, cliquez sur le bouton ci-dessous pour créer votre compte.",
+        "continueButton": "Créer mon compte",
+        "backToHome": "Retour à l'accueil",
+        "alreadyHaveAccount": "Vous avez déjà un compte ?",
+        "signInLink": "Se connecter"
     }
 }

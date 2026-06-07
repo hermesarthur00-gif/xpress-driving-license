@@ -749,5 +749,23 @@
             "subtitle": "Unisciti a migliaia di guidatori in tutta Europa che si fidano di Express Driving Licence.",
             "button": "Inizia la tua domanda"
         }
+    },
+    "preRegister": {
+        "title": "Prima di creare il tuo account",
+        "subtitle": "Compila questo breve modulo in modo che il nostro team possa preparare il tuo fascicolo. Le tue informazioni verranno inviate tramite WhatsApp.",
+        "fullName": "Nome completo",
+        "fullNamePlaceholder": "Mario Rossi",
+        "email": "Indirizzo e-mail",
+        "licenseCategory": "Patente desiderata",
+        "licenseCategoryPlaceholder": "Seleziona una categoria",
+        "selectCategory": "Seleziona una categoria di patente.",
+        "submitButton": "Invia via WhatsApp",
+        "noWhatsapp": "Nessun numero WhatsApp è configurato per la tua regione. Contattaci direttamente.",
+        "successTitle": "Messaggio inviato!",
+        "successSubtitle": "WhatsApp è stato aperto con le tue informazioni precompilate. Una volta inviato il messaggio, clicca sul pulsante per creare il tuo account.",
+        "continueButton": "Crea il mio account",
+        "backToHome": "Torna alla home",
+        "alreadyHaveAccount": "Hai già un account?",
+        "signInLink": "Accedi"
     }
 }
