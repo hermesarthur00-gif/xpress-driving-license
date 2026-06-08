@@ -51,12 +51,7 @@ export default function PreRegisterPage() {
         setIsSubmitting(true);
 
         const categoryLabel = `${licenseCategory} — ${tApply(licenseCategory as typeof LICENSE_CATEGORIES[number])}`;
-        const message =
-            `Hello, I would like to register on Express Driving Licence.\n\n` +
-            `Full Name: ${fullName}\n` +
-            `Email: ${email}\n` +
-            `Desired Licence: ${categoryLabel}\n\n` +
-            `Please confirm my registration.`;
+        const message = t("whatsappMessage", { fullName, email, categoryLabel });
 
         const phone = (whatsappNumber ?? "").replace(/\D/g, "");
         const waUrl = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;

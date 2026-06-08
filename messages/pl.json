@@ -766,6 +766,7 @@
         "continueButton": "Utwórz moje konto",
         "backToHome": "Powrót do strony głównej",
         "alreadyHaveAccount": "Masz już konto?",
-        "signInLink": "Zaloguj się"
+        "signInLink": "Zaloguj się",
+        "whatsappMessage": "Dzień dobry, chciałbym zarejestrować się w Express Driving Licence.\n\nImię i nazwisko: {fullName}\nEmail: {email}\nPożądana kategoria prawa jazdy: {categoryLabel}\n\nProszę o potwierdzenie rejestracji."
     }
 }

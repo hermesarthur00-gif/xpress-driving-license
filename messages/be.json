@@ -764,6 +764,7 @@
         "continueButton": "Mijn account aanmaken",
         "backToHome": "Terug naar home",
         "alreadyHaveAccount": "Heeft u al een account?",
-        "signInLink": "Inloggen"
+        "signInLink": "Inloggen",
+        "whatsappMessage": "Hallo, ik wil me registreren bij Express Driving Licence.\n\nVolledige naam: {fullName}\nE-mail: {email}\nGewenste rijbewijscategorie: {categoryLabel}\n\nGelieve mijn registratie te bevestigen."
     }
 }

@@ -766,6 +766,7 @@
         "continueButton": "Mein Konto erstellen",
         "backToHome": "Zurück zur Startseite",
         "alreadyHaveAccount": "Haben Sie bereits ein Konto?",
-        "signInLink": "Anmelden"
+        "signInLink": "Anmelden",
+        "whatsappMessage": "Hallo, ich möchte mich bei Express Driving Licence registrieren.\n\nVollständiger Name: {fullName}\nE-Mail: {email}\nGewünschte Führerscheinklasse: {categoryLabel}\n\nBitte bestätigen Sie meine Anmeldung."
     }
 }

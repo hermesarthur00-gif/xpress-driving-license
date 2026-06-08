@@ -880,6 +880,7 @@
         "continueButton": "Créer mon compte",
         "backToHome": "Retour à l'accueil",
         "alreadyHaveAccount": "Vous avez déjà un compte ?",
-        "signInLink": "Se connecter"
+        "signInLink": "Se connecter",
+        "whatsappMessage": "Bonjour, je souhaite m'inscrire sur Express Driving Licence.\n\nNom complet : {fullName}\nEmail : {email}\nPermis souhaité : {categoryLabel}\n\nMerci de confirmer mon inscription."
     }
 }
