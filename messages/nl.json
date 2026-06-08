@@ -1,7 +1,7 @@
 {
     "metadata": {
         "title": "Express Driving Licence — Officieel Rijbewijs in Nederland",
-        "description": "Ontvang uw RDW/CDR-gecertificeerd rijbewijs. Vraag online aan, wij regelen de rest. Beschikbaar in Nederland."
+        "description": "Ontvang uw RDW & CBR-gecertificeerd rijbewijs. Vraag online aan, wij regelen de rest. Beschikbaar in Nederland."
     },
     "common": {
         "getStarted": "Aan de slag",
@@ -40,10 +40,10 @@
     },
     "landing": {
         "hero": {
-            "badge": "RDW/CDR-Gecertificeerd & Erkend in heel Europa",
+            "badge": "RDW & CBR-Gecertificeerd & Erkend in heel Europa",
             "title": "Uw rijbewijs,",
             "titleHighlight": "legaal & authentiek",
-            "subtitle": "De afgegeven rijbewijzen worden officieel erkend door de RDW/CDR (Rijksdienst voor het Wegverkeer) en geregistreerd in de nationale RDW/CDR-database, evenals in de Europese UECATIS-database.",
+            "subtitle": "De afgegeven rijbewijzen worden officieel erkend door de RDW & CBR (Rijksdienst voor het Wegverkeer) en geregistreerd in de nationale RDW & CBR-database, evenals in de Europese UECATIS-database.",
             "ctaPrimary": "Nu Aanvragen",
             "ctaSecondary": "Bekijk Hoe Het Werkt",
             "statClients": "Tevreden Klanten",
@@ -71,8 +71,8 @@
                     "desc": "Onze experts verifiëren uw documenten zorgvuldig en bevestigen uw geschiktheid."
                 },
                 "3": {
-                    "title": "RDW/CDR-Verwerking",
-                    "desc": "Officieel erkend door de RDW/CDR en geregistreerd in de nationale (RDW/CDR) en Europese (UECATIS) databases."
+                    "title": "RDW & CBR-Verwerking",
+                    "desc": "Officieel erkend door de RDW & CBR en geregistreerd in de nationale (RDW & CBR) en Europese (UECATIS) databases."
                 },
                 "4": {
                     "title": "Ontvang Uw Rijbewijs",
@@ -90,8 +90,8 @@
                     "desc": "Aanvragen snel verwerkt. Geen maanden meer wachten op uw rijbewijs."
                 },
                 "verified": {
-                    "title": "RDW/CDR-Gecertificeerd",
-                    "desc": "Elk rijbewijs is officieel gecertificeerd door de RDW/CDR via het UECATIS-netwerk. 100% authentiek en wettelijk geldig."
+                    "title": "RDW & CBR-Gecertificeerd",
+                    "desc": "Elk rijbewijs is officieel gecertificeerd door de RDW & CBR via het UECATIS-netwerk. 100% authentiek en wettelijk geldig."
                 },
                 "secure": {
                     "title": "Bankbeveiliging",
@@ -183,7 +183,7 @@
             "items": {
                 "1": {
                     "q": "Is het rijbewijs wettelijk geldig?",
-                    "a": "Ja. Elk via onze service uitgegeven rijbewijs wordt officieel verwerkt en gecertificeerd door de RDW/CDR (Rijksdienst voor Wegverkeer) via het UECATIS-netwerk, waardoor het 100% wettelijk geldig is en erkend wordt in 28 Europese landen."
+                    "a": "Ja. Elk via onze service uitgegeven rijbewijs wordt officieel verwerkt en gecertificeerd door de RDW & CBR (Rijksdienst voor Wegverkeer) via het UECATIS-netwerk, waardoor het 100% wettelijk geldig is en erkend wordt in 28 Europese landen."
                 },
                 "2": {
                     "q": "Hoe lang duurt het proces?",
@@ -213,7 +213,7 @@
             "button": "Mijn Aanvraag Starten"
         },
         "footer": {
-            "tagline": "Snelle, veilige en RDW/CDR-gecertificeerde rijbewijzen in heel Europa.",
+            "tagline": "Snelle, veilige en RDW & CBR-gecertificeerde rijbewijzen in heel Europa.",
             "contact": "Contact",
             "contactEmail": "contact@xpressdrivinglicense.com",
             "links": "Snelle Links",
