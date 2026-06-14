@@ -2,7 +2,7 @@
 
 import { useState, useRef, useMemo } from "react";
 import { useTranslations, useLocale } from "next-intl";
-import { useAuth } from "@clerk/nextjs";
+import { authClient } from "@/lib/auth-client";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -159,7 +159,7 @@ function FileUpload({
 export default function ApplyPage() {
     const t = useTranslations("apply");
     const locale = useLocale();
-    const { userId } = useAuth();
+    const { data: session } = authClient.useSession();
 
     const schema = useMemo(
         () =>
@@ -229,7 +229,7 @@ export default function ApplyPage() {
     const prevStep = () => setStep((s) => Math.max(s - 1, 1));
 
     const onSubmit = async (data: FormData) => {
-        if (!userId) return;
+        if (!session) return;
         setSubmitting(true);
         try {
             const res = await fetch("/api/license-request", {

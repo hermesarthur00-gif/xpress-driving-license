@@ -1,0 +1,106 @@
+diff a/src/app/[locale]/sign-up/page.tsx b/src/app/[locale]/sign-up/page.tsx	(rejected hunks)
+@@ -15,20 +15,25 @@ import { cn } from "@/lib/utils";
+ 
+ export default function SignUpPage() {
+     const t = useTranslations("auth");
+-    const { isLoaded, signUp, setActive } = useSignUp();
+-    const { isSignedIn } = useAuth();
+     const router = useRouter();
++    const { data: session, isPending } = authClient.useSession();
+ 
+     const [firstName, setFirstName] = useState("");
+-    const [lastName, setLastName]   = useState("");
+-    const [email, setEmail]         = useState("");
+-    const [password, setPassword]   = useState("");
+-    const [code, setCode]           = useState("");
++    const [lastName, setLastName] = useState("");
++    const [email, setEmail] = useState("");
++    const [password, setPassword] = useState("");
++    const [code, setCode] = useState("");
+     const [showPassword, setShowPassword] = useState(false);
+-    const [step, setStep]     = useState<"form" | "otp">("form");
++    const [step, setStep] = useState<"form" | "otp">("form");
+     const [isLoading, setIsLoading] = useState(false);
+ 
+-    if (!isLoaded) {
++    useEffect(() => {
++        if (!isPending && session) {
++            router.replace("/dashboard");
++        }
++    }, [isPending, session, router]);
++
++    if (isPending || session) {
+         return (
+             <div className="min-h-screen bg-gmdl-dark flex items-center justify-center">
+                 <div className="w-6 h-6 rounded-full border-2 border-gmdl-cyan border-t-transparent animate-spin" />
+@@ -77,7 +99,6 @@ export default function SignUpPage() {
+             <div className="absolute bottom-0 -right-32 w-96 h-96 bg-gmdl-cyan/8 rounded-full blur-[120px] pointer-events-none" />
+ 
+             <div className="w-full max-w-md relative z-10">
+-                {/* Logo */}
+                 <Link href="/" className="flex items-center justify-center gap-2 mb-8 w-fit mx-auto">
+                     <Image src="/logo.jpg" alt="Get My Driving License" width={36} height={36} className="rounded-xl object-cover" />
+                     <span className="font-bold text-base bg-linear-to-r from-gmdl-cyan to-gmdl-violet bg-clip-text text-transparent">
+@@ -85,7 +106,6 @@ export default function SignUpPage() {
+                     </span>
+                 </Link>
+ 
+-                {/* Card */}
+                 <div className="bg-gmdl-card/60 backdrop-blur-xl border border-gmdl-cyan/15 rounded-2xl p-8 shadow-2xl shadow-black/40">
+                     {step === "form" ? (
+                         <>
+@@ -97,9 +117,7 @@ export default function SignUpPage() {
+                             <form onSubmit={handleSignUp} className="space-y-4">
+                                 <div className="grid grid-cols-2 gap-3">
+                                     <div className="space-y-1.5">
+-                                        <Label htmlFor="firstName" className="text-gmdl-text/70 text-sm">
+-                                            {t("firstName")}
+-                                        </Label>
++                                        <Label htmlFor="firstName" className="text-gmdl-text/70 text-sm">{t("firstName")}</Label>
+                                         <Input
+                                             id="firstName"
+                                             value={firstName}
+@@ -110,9 +128,7 @@ export default function SignUpPage() {
+                                         />
+                                     </div>
+                                     <div className="space-y-1.5">
+-                                        <Label htmlFor="lastName" className="text-gmdl-text/70 text-sm">
+-                                            {t("lastName")}
+-                                        </Label>
++                                        <Label htmlFor="lastName" className="text-gmdl-text/70 text-sm">{t("lastName")}</Label>
+                                         <Input
+                                             id="lastName"
+                                             value={lastName}
+@@ -125,9 +141,7 @@ export default function SignUpPage() {
+                                 </div>
+ 
+                                 <div className="space-y-1.5">
+-                                    <Label htmlFor="email" className="text-gmdl-text/70 text-sm">
+-                                        {t("email")}
+-                                    </Label>
++                                    <Label htmlFor="email" className="text-gmdl-text/70 text-sm">{t("email")}</Label>
+                                     <Input
+                                         id="email"
+                                         type="email"
+@@ -140,9 +154,7 @@ export default function SignUpPage() {
+                                 </div>
+ 
+                                 <div className="space-y-1.5">
+-                                    <Label htmlFor="password" className="text-gmdl-text/70 text-sm">
+-                                        {t("password")}
+-                                    </Label>
++                                    <Label htmlFor="password" className="text-gmdl-text/70 text-sm">{t("password")}</Label>
+                                     <div className="relative">
+                                         <Input
+                                             id="password"
+@@ -195,9 +207,7 @@ export default function SignUpPage() {
+                                     <Mail className="w-5 h-5 text-gmdl-cyan" />
+                                 </div>
+                                 <h1 className="text-2xl font-bold text-gmdl-text">{t("verifyTitle")}</h1>
+-                                <p className="text-sm text-gmdl-text/50 mt-1">
+-                                    {t("verifySubtitle", { email })}
+-                                </p>
++                                <p className="text-sm text-gmdl-text/50 mt-1">{t("verifySubtitle", { email })}</p>
+                             </div>
+ 
+                             <form onSubmit={handleVerify} className="space-y-5">

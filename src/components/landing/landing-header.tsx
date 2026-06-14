@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { SignedIn, SignedOut } from "@clerk/nextjs";
+import { authClient } from "@/lib/auth-client";
 import UserMenu from "@/components/user-menu";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
@@ -12,6 +12,7 @@ import Image from "next/image";
 
 export default function LandingHeader() {
     const t = useTranslations();
+    const { data: session } = authClient.useSession();
     const [open, setOpen] = useState(false);
 
     const navLinks = [
@@ -68,38 +69,40 @@ export default function LandingHeader() {
 
                 {/* Right actions */}
                 <div className="flex items-center gap-2 shrink-0">
-                    <SignedOut>
-                        <Link href="/sign-in">
-                            <Button
-                                variant="ghost"
-                                size="sm"
-                                className="text-xdl-text/70 hover:text-xdl-text hover:bg-white/5 hidden sm:flex"
-                            >
-                                {t("common.signIn")}
-                            </Button>
-                        </Link>
-                        <Link href="/sign-up">
-                            <Button
-                                size="sm"
-                                className="bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-semibold hover:opacity-90 transition-opacity"
-                            >
-                                {t("nav.apply")}
-                            </Button>
-                        </Link>
-                    </SignedOut>
-
-                    <SignedIn>
-                        <Link href="/dashboard">
-                            <Button
-                                variant="ghost"
-                                size="sm"
-                                className="text-xdl-text/70 hover:text-xdl-text hover:bg-white/5 hidden sm:flex"
-                            >
-                                {t("nav.dashboard")}
-                            </Button>
-                        </Link>
-                        <UserMenu />
-                    </SignedIn>
+                    {!session ? (
+                        <>
+                            <Link href="/sign-in">
+                                <Button
+                                    variant="ghost"
+                                    size="sm"
+                                    className="text-xdl-text/70 hover:text-xdl-text hover:bg-white/5 hidden sm:flex"
+                                >
+                                    {t("common.signIn")}
+                                </Button>
+                            </Link>
+                            <Link href="/sign-up">
+                                <Button
+                                    size="sm"
+                                    className="bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-semibold hover:opacity-90 transition-opacity"
+                                >
+                                    {t("nav.apply")}
+                                </Button>
+                            </Link>
+                        </>
+                    ) : (
+                        <>
+                            <Link href="/dashboard">
+                                <Button
+                                    variant="ghost"
+                                    size="sm"
+                                    className="text-xdl-text/70 hover:text-xdl-text hover:bg-white/5 hidden sm:flex"
+                                >
+                                    {t("nav.dashboard")}
+                                </Button>
+                            </Link>
+                            <UserMenu />
+                        </>
+                    )}
 
                     {/* Mobile menu */}
                     <Sheet open={open} onOpenChange={setOpen}>
@@ -153,40 +156,26 @@ export default function LandingHeader() {
                                     )}
                                 </nav>
                                 <div className="flex flex-col gap-2 pt-2 border-t border-xdl-cyan/10">
-                                    <SignedOut>
-                                        <Link
-                                            href="/sign-in"
-                                            onClick={() => setOpen(false)}
-                                        >
-                                            <Button
-                                                variant="ghost"
-                                                className="w-full justify-start text-xdl-text/70"
-                                            >
-                                                {t("common.signIn")}
-                                            </Button>
-                                        </Link>
-                                        <Link
-                                            href="/sign-up"
-                                            onClick={() => setOpen(false)}
-                                        >
-                                            <Button className="w-full bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-semibold">
-                                                {t("nav.apply")}
-                                            </Button>
-                                        </Link>
-                                    </SignedOut>
-                                    <SignedIn>
-                                        <Link
-                                            href="/dashboard"
-                                            onClick={() => setOpen(false)}
-                                        >
-                                            <Button
-                                                variant="ghost"
-                                                className="w-full justify-start text-xdl-text/70"
-                                            >
+                                    {!session ? (
+                                        <>
+                                            <Link href="/sign-in" onClick={() => setOpen(false)}>
+                                                <Button variant="ghost" className="w-full justify-start text-xdl-text/70">
+                                                    {t("common.signIn")}
+                                                </Button>
+                                            </Link>
+                                            <Link href="/sign-up" onClick={() => setOpen(false)}>
+                                                <Button className="w-full bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-semibold">
+                                                    {t("nav.apply")}
+                                                </Button>
+                                            </Link>
+                                        </>
+                                    ) : (
+                                        <Link href="/dashboard" onClick={() => setOpen(false)}>
+                                            <Button variant="ghost" className="w-full justify-start text-xdl-text/70">
                                                 {t("nav.dashboard")}
                                             </Button>
                                         </Link>
-                                    </SignedIn>
+                                    )}
                                 </div>
                             </div>
                         </SheetContent>

@@ -7,7 +7,8 @@
         "build": "next build",
         "start": "next start",
         "lint": "eslint",
-        "postinstall": "prisma generate"
+        "postinstall": "prisma generate",
+        "seed": "tsx prisma/seed.ts"
     },
     "dependencies": {
         "@base-ui/react": "^1.2.0",
@@ -18,6 +19,7 @@
         "@react-email/components": "^1.0.12",
         "@tabler/icons-react": "^3.44.0",
         "@vercel/blob": "^2.2.0",
+        "better-auth": "^1.6.18",
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
         "date-fns": "^4.1.0",

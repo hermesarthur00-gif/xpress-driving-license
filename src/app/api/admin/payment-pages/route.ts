@@ -12,14 +12,6 @@ const paymentPageSchema = z.object({
     description: z.string().min(1, "La description est requise"),
 });
 
-export const config = {
-    api: {
-        bodyParser: {
-            sizeLimit: "4.5mb",
-        },
-    },
-};
-
 // POST - Créer une page de paiement
 export async function POST(req: Request) {
     try {

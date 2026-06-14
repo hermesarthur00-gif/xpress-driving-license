@@ -1,4 +1,4 @@
-import { auth } from "@clerk/nextjs/server";
+import { auth } from "@/lib/auth";
 import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 import { render } from "@react-email/components";
@@ -6,6 +6,7 @@ import prisma from "@/lib/prisma";
 import UserConfirmationEmail from "@/emails/user-confirmation";
 import AdminNotificationEmail from "@/emails/admin-notification";
 import { z } from "zod";
+import { headers } from "next/headers";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
@@ -30,8 +31,8 @@ const schema = z.object({
 });
 
 export async function POST(req: NextRequest) {
-    const { userId } = await auth();
-    if (!userId) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    const session = await auth.api.getSession({ headers: await headers() });
+    if (!session) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
     const body = await req.json();
     const parsed = schema.safeParse(body);
@@ -43,7 +44,7 @@ export async function POST(req: NextRequest) {
 
     const request = await prisma.licenseRequest.create({
         data: {
-            userId,
+            userId:                 session.user.id,
             locale:                 data.locale,
             firstName:              data.firstName,
             lastName:               data.lastName,

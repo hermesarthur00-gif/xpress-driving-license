@@ -1,4 +1,5 @@
-import { auth } from "@clerk/nextjs/server";
+import { auth } from "@/lib/auth";
+import { headers } from "next/headers";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { notFound } from "next/navigation";
@@ -37,8 +38,10 @@ export default async function DashboardPage({ params }: Props) {
     setRequestLocale(locale);
 
     const t = await getTranslations("dashboard");
-    const { userId } = await auth();
-    if (!userId) notFound();
+    const session = await auth.api.getSession({ headers: await headers() });
+    if (!session) notFound();
+
+    const userId = session.user.id;
 
     const [requests, standalonePayments] = await Promise.all([
         prisma.licenseRequest.findMany({
@@ -95,7 +98,6 @@ export default async function DashboardPage({ params }: Props) {
                     </div>
                 ) : (
                     <div className="space-y-4">
-                        {/* License requests */}
                         {requests.map((req: { id: string; category: string; status: StatusKey; createdAt: Date; paymentPage: { id: string } | null }) => {
                             const cfg  = statusConfig[req.status] ?? statusConfig.PENDING;
                             const Icon = cfg.icon;
@@ -140,7 +142,6 @@ export default async function DashboardPage({ params }: Props) {
                             );
                         })}
 
-                        {/* Standalone additional payments */}
                         {standalonePayments.map((page) => {
                             const statusKey = (page.standaloneStatus ?? "pending") as StandaloneStatusKey;
                             const cfg  = standaloneStatusConfig[statusKey] ?? standaloneStatusConfig.pending;

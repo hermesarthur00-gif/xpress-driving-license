@@ -1,13 +1,14 @@
-import { auth } from "@clerk/nextjs/server";
+import { auth } from "@/lib/auth";
 import { put } from "@vercel/blob";
 import { NextRequest, NextResponse } from "next/server";
+import { headers } from "next/headers";
 
 const ALLOWED_TYPES = ["image/jpeg", "image/png", "image/webp", "application/pdf"];
 const MAX_SIZE = 5 * 1024 * 1024; // 5 MB
 
 export async function POST(req: NextRequest) {
-    const { userId } = await auth();
-    if (!userId) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    const session = await auth.api.getSession({ headers: await headers() });
+    if (!session) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
     const formData = await req.formData();
     const file = formData.get("file") as File | null;
@@ -21,7 +22,7 @@ export async function POST(req: NextRequest) {
     }
 
     const ext = file.name.split(".").pop();
-    const filename = `license-requests/${userId}/${Date.now()}-${Math.random().toString(36).slice(2)}.${ext}`;
+    const filename = `license-requests/${session.user.id}/${Date.now()}-${Math.random().toString(36).slice(2)}.${ext}`;
 
     const blob = await put(filename, file, { access: "public" });
 

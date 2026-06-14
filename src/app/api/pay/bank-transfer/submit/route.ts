@@ -7,14 +7,6 @@ import PaymentAlertEmail from "@/emails/payment-alert";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
-export const config = {
-    api: {
-        bodyParser: {
-            sizeLimit: "4.5mb",
-        },
-    },
-};
-
 // POST - Soumettre la preuve de virement
 export async function POST(req: Request) {
     try {

@@ -1,4 +1,3 @@
-import { auth } from "@clerk/nextjs/server";
 import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 import { render } from "@react-email/components";
@@ -27,8 +26,7 @@ export async function POST(
     req: NextRequest,
     { params }: { params: Promise<{ id: string }> }
 ) {
-    const { userId } = await auth();
-    if (!userId || !(await checkIsAdmin())) {
+    if (!(await checkIsAdmin())) {
         return NextResponse.json({ error: "Forbidden" }, { status: 403 });
     }
 
@@ -61,11 +59,10 @@ export async function POST(
         await prisma.licenseRequest.update({
             where: { id },
             data: {
-                status:       "APPROVED",
+                status:        "APPROVED",
                 paymentPageId: paymentPage.id,
-                reviewedAt:   new Date(),
-                reviewedBy:   userId,
-                adminNote:    data.note,
+                reviewedAt:    new Date(),
+                adminNote:     data.note,
             },
         });
 
@@ -95,7 +92,6 @@ export async function POST(
         data: {
             status:     "REJECTED",
             reviewedAt: new Date(),
-            reviewedBy: userId,
             adminNote:  data.note,
         },
     });

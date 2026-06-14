@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
-import { useSignUp, useAuth } from "@clerk/nextjs";
+import { useState, useEffect } from "react";
 import { useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
+import { authClient } from "@/lib/auth-client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -15,20 +15,25 @@ import { cn } from "@/lib/utils";
 
 export default function SignUpPage() {
     const t = useTranslations("auth");
-    const { isLoaded, signUp, setActive } = useSignUp();
-    const { isSignedIn } = useAuth();
     const router = useRouter();
+    const { data: session, isPending } = authClient.useSession();
 
     const [firstName, setFirstName] = useState("");
-    const [lastName, setLastName]   = useState("");
-    const [email, setEmail]         = useState("");
-    const [password, setPassword]   = useState("");
-    const [code, setCode]           = useState("");
+    const [lastName, setLastName] = useState("");
+    const [email, setEmail] = useState("");
+    const [password, setPassword] = useState("");
+    const [code, setCode] = useState("");
     const [showPassword, setShowPassword] = useState(false);
-    const [step, setStep]     = useState<"form" | "otp">("form");
+    const [step, setStep] = useState<"form" | "otp">("form");
     const [isLoading, setIsLoading] = useState(false);
 
-    if (!isLoaded) {
+    useEffect(() => {
+        if (!isPending && session) {
+            router.replace("/dashboard");
+        }
+    }, [isPending, session, router]);
+
+    if (isPending || session) {
         return (
             <div className="min-h-screen bg-xdl-dark flex items-center justify-center">
                 <div className="w-6 h-6 rounded-full border-2 border-xdl-cyan border-t-transparent animate-spin" />
@@ -36,38 +41,55 @@ export default function SignUpPage() {
         );
     }
 
-    if (isSignedIn) {
-        router.replace("/dashboard");
-        return null;
-    }
-
-    const handleSignUp = async (e: React.FormEvent) => {
+    const handleSignUp = async (e: { preventDefault(): void }) => {
         e.preventDefault();
         setIsLoading(true);
-        try {
-            await signUp.create({ firstName, lastName, emailAddress: email, password });
-            await signUp.prepareEmailAddressVerification({ strategy: "email_code" });
-            setStep("otp");
-        } catch (err: any) {
-            toast.error(err.errors?.[0]?.longMessage ?? err.errors?.[0]?.message ?? "Error");
-        } finally {
+
+        const { error } = await authClient.signUp.email({
+            name: `${firstName} ${lastName}`.trim(),
+            email,
+            password,
+        });
+
+        if (error) {
+            toast.error(error.message ?? "Sign up failed");
             setIsLoading(false);
+            return;
+        }
+
+        // Send OTP for email verification
+        const { error: otpError } = await authClient.emailOtp.sendVerificationOtp({
+            email,
+            type: "email-verification",
+        });
+
+        setIsLoading(false);
+        if (otpError) {
+            toast.error(otpError.message ?? "Failed to send verification code");
+        } else {
+            setStep("otp");
         }
     };
 
-    const handleVerify = async (e: React.FormEvent) => {
+    const handleVerify = async (e: { preventDefault(): void }) => {
         e.preventDefault();
         setIsLoading(true);
-        try {
-            const result = await signUp.attemptEmailAddressVerification({ code });
-            if (result.status === "complete") {
-                await setActive({ session: result.createdSessionId });
-                router.push("/dashboard");
-            }
-        } catch (err: any) {
-            toast.error(err.errors?.[0]?.longMessage ?? err.errors?.[0]?.message ?? "Error");
-        } finally {
+
+        const { error } = await authClient.emailOtp.verifyEmail({ email, otp: code });
+
+        if (error) {
+            toast.error(error.message ?? "Verification failed");
             setIsLoading(false);
+            return;
+        }
+
+        // Sign in after verification (session not auto-created after verifyEmail)
+        const { error: signInError } = await authClient.signIn.email({ email, password });
+        setIsLoading(false);
+        if (signInError) {
+            toast.error(signInError.message ?? "Sign in failed");
+        } else {
+            router.push("/dashboard");
         }
     };
 
@@ -206,7 +228,7 @@ export default function SignUpPage() {
                                     <div className="flex justify-center">
                                         <InputOTP maxLength={6} value={code} onChange={setCode} disabled={isLoading}>
                                             <InputOTPGroup>
-                                                {[0,1,2,3,4,5].map((i) => (
+                                                {[0, 1, 2, 3, 4, 5].map((i) => (
                                                     <InputOTPSlot
                                                         key={i}
                                                         index={i}

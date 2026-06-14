@@ -1,15 +1,14 @@
-import { auth } from "@clerk/nextjs/server";
+import { auth } from "@/lib/auth";
+import { headers } from "next/headers";
 import { redirect } from "next/navigation";
-import SignInPage from "./sign-in/[[...sign-in]]/page";
+import AdminSignInPage from "./sign-in/[[...sign-in]]/page";
 
 export default async function Home() {
-    const { userId } = await auth();
+    const session = await auth.api.getSession({ headers: await headers() });
 
-    // Si l'utilisateur est connecté, rediriger vers /admin
-    if (userId) {
+    if (session?.user?.role === "admin") {
         redirect("/admin");
     }
 
-    // Sinon, afficher la page de connexion
-    return <SignInPage />;
+    return <AdminSignInPage />;
 }

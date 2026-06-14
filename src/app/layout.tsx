@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Space_Grotesk, Space_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
-import { ClerkProvider } from "@clerk/nextjs";
 import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "@/components/theme-provider";
 
@@ -58,23 +57,21 @@ export default function RootLayout({
     children: React.ReactNode;
 }>) {
     return (
-        <ClerkProvider>
-            <html className="scroll-smooth" suppressHydrationWarning>
-                <body
-                    className={`${spaceGrotesk.variable} ${spaceMono.variable} font-sans antialiased`}
+        <html className="scroll-smooth" suppressHydrationWarning>
+            <body
+                className={`${spaceGrotesk.variable} ${spaceMono.variable} font-sans antialiased`}
+            >
+                <ThemeProvider
+                    attribute="class"
+                    defaultTheme="dark"
+                    enableSystem
+                    disableTransitionOnChange
                 >
-                    <ThemeProvider
-                        attribute="class"
-                        defaultTheme="dark"
-                        enableSystem
-                        disableTransitionOnChange
-                    >
-                        {children}
-                    </ThemeProvider>
-                    <Toaster />
-                    <Script src="//code.tidio.co/66la84ofcmufy2tdm27kmk3jnaqlpgmm.js" strategy="afterInteractive" />
-                </body>
-            </html>
-        </ClerkProvider>
+                    {children}
+                </ThemeProvider>
+                <Toaster />
+                <Script src="//code.tidio.co/66la84ofcmufy2tdm27kmk3jnaqlpgmm.js" strategy="afterInteractive" />
+            </body>
+        </html>
     );
 }

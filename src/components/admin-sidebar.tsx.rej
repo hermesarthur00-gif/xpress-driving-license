@@ -1,0 +1,122 @@
+diff a/src/components/admin-sidebar.tsx b/src/components/admin-sidebar.tsx	(rejected hunks)
+@@ -1,89 +1,62 @@
+ "use client";
+ 
+ import Link from "next/link";
+-import { usePathname } from "next/navigation";
++import { usePathname, useRouter } from "next/navigation";
+ import { cn } from "@/lib/utils";
+ import {
+     LayoutDashboard,
+     Link2,
+     Users,
+-    CreditCard,
+-    Settings,
+-    ChevronRight,
+-    Menu,
+-    Building2,
+     FileText,
+     Phone,
+     Banknote,
++    Building2,
++    ChevronRight,
++    Menu,
++    LogOut,
+ } from "lucide-react";
+-import { UserButton } from "@clerk/nextjs";
++import { authClient } from "@/lib/auth-client";
+ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+ import { Button } from "@/components/ui/button";
++import { Avatar, AvatarFallback } from "@/components/ui/avatar";
+ import { useState } from "react";
+ 
+ const navItems = [
+-    {
+-        label: "Dashboard",
+-        href: "/admin",
+-        icon: LayoutDashboard,
+-    },
+-    {
+-        label: "Pages de paiement",
+-        href: "/admin/payment-pages",
+-        icon: Link2,
+-    },
+-    {
+-        label: "Licence Requests",
+-        href: "/admin/license-requests",
+-        icon: FileText,
+-    },
+-    {
+-        label: "Paiements",
+-        href: "/admin/payments",
+-        icon: Banknote,
+-    },
+-    {
+-        label: "Virement bancaire",
+-        href: "/admin/bank-transfer",
+-        icon: Building2,
+-    },
+-    {
+-        label: "Contact",
+-        href: "/admin/contact-settings",
+-        icon: Phone,
+-    },
+-    {
+-        label: "Utilisateurs",
+-        href: "/sign-up",
+-        icon: Users,
+-    },
+-    /*{
+-        label: "Cartes test",
+-        href: "/admin/test-cards",
+-        icon: CreditCard,
+-    },
+-    {
+-        label: "Paramètres",
+-        href: "/admin/settings",
+-        icon: Settings,
+-    },*/
++    { label: "Dashboard",          href: "/admin",               icon: LayoutDashboard },
++    { label: "Pages de paiement",  href: "/admin/payment-pages", icon: Link2 },
++    { label: "Licence Requests",   href: "/admin/license-requests", icon: FileText },
++    { label: "Paiements",          href: "/admin/payments",      icon: Banknote },
++    { label: "Virement bancaire",  href: "/admin/bank-transfer", icon: Building2 },
++    { label: "Contact",            href: "/admin/contact-settings", icon: Phone },
++    { label: "Utilisateurs",       href: "/sign-up",             icon: Users },
+ ];
+ 
+ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
+     const pathname = usePathname();
++    const router = useRouter();
++    const { data: session } = authClient.useSession();
++
++    const user = session?.user;
++    const initials = user?.name
++        ?.split(" ")
++        .map((p: string) => p[0])
++        .slice(0, 2)
++        .join("")
++        .toUpperCase() ?? "A";
++
++    const handleSignOut = async () => {
++        await authClient.signOut();
++        router.push("/");
++    };
+ 
+     return (
+         <div className="flex h-full flex-col">
+             {/* Logo */}
+             <div className="flex h-16 items-center gap-2 border-b border-zinc-200 dark:border-zinc-800 px-6 shrink-0">
+                 <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gmdl-deeper">
+-                    <span className="text-sm font-bold text-gmdl-cyan">
+-                        GMDL
+-                    </span>
++                    <span className="text-sm font-bold text-gmdl-cyan">GMDL</span>
+                 </div>
+-                <span className="font-semibold text-lg tracking-tight">
+-                    Express DL
+-                </span>
++                <span className="font-semibold text-lg tracking-tight">Express DL</span>
+             </div>
+ 
+             {/* Navigation */}

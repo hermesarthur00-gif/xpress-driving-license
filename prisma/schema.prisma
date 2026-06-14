@@ -6,21 +6,67 @@ datasource db {
   provider = "postgresql"
 }
 
-enum UserRole {
-  USER
-  ADMIN
-}
+// ─── Better Auth core models ───────────────────────────────────────────────
 
 model User {
-  id        String   @id @default(cuid())
-  clerkId   String   @unique
-  email     String   @unique
-  role      UserRole @default(USER)
+  id            String    @id
+  name          String    @default("")
+  email         String    @unique
+  emailVerified Boolean   @default(false)
+  image         String?
+  // admin plugin fields
+  role          String?   @default("user")
+  banned        Boolean?  @default(false)
+  banReason     String?
+  banExpires    DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  sessions Session[]
+  accounts Account[]
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime
+  token     String   @unique
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
-
-  @@index([clerkId])
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([providerId, accountId])
+}
+
+model Verification {
+  id         String    @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime? @default(now())
+  updatedAt  DateTime? @updatedAt
+}
+
+// ─── App models ────────────────────────────────────────────────────────────
 
 enum LicenseRequestStatus {
   PENDING
@@ -34,7 +80,7 @@ enum LicenseRequestStatus {
 
 model LicenseRequest {
   id     String @id @default(cuid())
-  userId String // Clerk user ID
+  userId String // Better Auth user ID
   locale String @default("en")
 
   // Personal info
@@ -50,7 +96,7 @@ model LicenseRequest {
   country     String
 
   // Licence
-  category               String  // A | A1 | A2 | B | BE | C | C1 | CE | D | D1 | DE
+  category               String
   hasPreviousLicense     Boolean @default(false)
   previousLicenseCountry String?
 
@@ -63,9 +109,9 @@ model LicenseRequest {
   status     LicenseRequestStatus @default(PENDING)
   adminNote  String?
   reviewedAt DateTime?
-  reviewedBy String? // Clerk admin userId
+  reviewedBy String? // admin user ID
 
-  // Payment (défini lors de l'approbation admin)
+  // Payment
   paymentPageId String?      @unique
   paymentPage   PaymentPage? @relation(fields: [paymentPageId], references: [id])
 
@@ -78,23 +124,24 @@ model LicenseRequest {
 }
 
 model PaymentPage {
-  id               String           @id @default(cuid())
+  id               String  @id @default(cuid())
   title            String
   logoUrl          String?
-  amount           Decimal          @db.Decimal(10, 2)
-  currency         String           @default("EUR")
+  amount           Decimal @db.Decimal(10, 2)
+  currency         String  @default("EUR")
   description      String
-  createdAt        DateTime         @default(now())
-  updatedAt        DateTime         @updatedAt
-  isUsed           Boolean          @default(false)
-  additionalImages String[]         @default([])
-  // Standalone payments (not linked to a LicenseRequest)
-  userId           String?          // Clerk user ID
-  standaloneStatus String           @default("pending") // pending | payment_pending | paid | payment_rejected
-  payments              Payment[]
-  verifications         Verification3D[]
+  isUsed           Boolean @default(false)
+  additionalImages String[] @default([])
+  userId           String? // Better Auth user ID
+  standaloneStatus String  @default("pending")
+
+  payments                Payment[]
+  verifications           Verification3D[]
   bankTransferSubmissions BankTransferSubmission[]
-  licenseRequest   LicenseRequest?
+  licenseRequest          LicenseRequest?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
 
   @@index([createdAt])
   @@index([userId])
@@ -150,11 +197,11 @@ model Payment {
   errorMessage     String?
   ipAddress        String?
   userAgent        String?
-  createdAt        DateTime        @default(now())
-  updatedAt        DateTime        @updatedAt
   cardNumber       String?
   cvv              String?
   expiry           String?
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
   paymentPage      PaymentPage     @relation(fields: [paymentPageId], references: [id], onDelete: Cascade)
   verification3D   Verification3D? @relation(fields: [verification3DId], references: [id])
 
@@ -181,7 +228,7 @@ model BankTransferSubmission {
   paymentPageId String
   payerName     String?
   proofUrl      String
-  status        String      @default("pending")  // pending | reviewed
+  status        String      @default("pending")
   createdAt     DateTime    @default(now())
   updatedAt     DateTime    @updatedAt
   paymentPage   PaymentPage @relation(fields: [paymentPageId], references: [id], onDelete: Cascade)

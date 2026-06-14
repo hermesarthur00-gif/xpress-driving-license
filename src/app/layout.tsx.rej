@@ -1,0 +1,46 @@
+diff a/src/app/layout.tsx b/src/app/layout.tsx	(rejected hunks)
+@@ -58,26 +57,24 @@ export default function RootLayout({
+     children: React.ReactNode;
+ }>) {
+     return (
+-        <ClerkProvider>
+-            <html className="scroll-smooth" suppressHydrationWarning>
+-                <body
+-                    className={`${spaceGrotesk.variable} ${spaceMono.variable} font-sans antialiased`}
++        <html className="scroll-smooth" suppressHydrationWarning>
++            <body
++                className={`${spaceGrotesk.variable} ${spaceMono.variable} font-sans antialiased`}
++            >
++                <ThemeProvider
++                    attribute="class"
++                    defaultTheme="dark"
++                    enableSystem
++                    disableTransitionOnChange
+                 >
+-                    <ThemeProvider
+-                        attribute="class"
+-                        defaultTheme="dark"
+-                        enableSystem
+-                        disableTransitionOnChange
+-                    >
+-                        {children}
+-                    </ThemeProvider>
+-                    <Toaster />
+-                    <Script
+-                        src="//code.tidio.co/1atalgufokbirkmairymajp9oefmywsy.js"
+-                        strategy="afterInteractive"
+-                    />
+-                </body>
+-            </html>
+-        </ClerkProvider>
++                    {children}
++                </ThemeProvider>
++                <Toaster />
++                <Script
++                    src="//code.tidio.co/1atalgufokbirkmairymajp9oefmywsy.js"
++                    strategy="afterInteractive"
++                />
++            </body>
++        </html>
+     );
+ }
