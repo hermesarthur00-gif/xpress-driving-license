@@ -35,7 +35,7 @@ export default async function LocaleLayout({ children, params }: Props) {
     const messages = await getMessages();
 
     return (
-        <NextIntlClientProvider messages={messages}>
+        <NextIntlClientProvider key={locale} messages={messages}>
             <LangSetter locale={locale} />
             {children}
         </NextIntlClientProvider>

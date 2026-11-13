@@ -4,6 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "@/components/theme-provider";
+import { TranslateSafe } from "@/components/translate-safe";
 
 const spaceGrotesk = Space_Grotesk({
     subsets: ["latin"],
@@ -61,6 +62,7 @@ export default function RootLayout({
             <body
                 className={`${spaceGrotesk.variable} ${spaceMono.variable} font-sans antialiased`}
             >
+                <TranslateSafe />
                 <ThemeProvider
                     attribute="class"
                     defaultTheme="dark"
