@@ -149,12 +149,12 @@ export function CheckoutForm({ paymentPageId, amount, locale, i18n: t }: Checkou
                 {isLoading ? (
                     <div className="flex items-center gap-2">
                         <div className="h-4 w-4 animate-spin rounded-full border-2 border-current border-t-transparent" />
-                        {t.processing}
+                        <span>{t.processing}</span>
                     </div>
                 ) : (
                     <div className="flex items-center gap-2">
                         <Lock className="h-4 w-4" />
-                        {t.payAmount.replace("{amount}", amount)}
+                        <span>{t.payAmount.replace("{amount}", amount)}</span>
                     </div>
                 )}
             </Button>

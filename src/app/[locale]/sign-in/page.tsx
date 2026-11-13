@@ -9,7 +9,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Eye, EyeOff, ArrowRight } from "lucide-react";
 import Image from "next/image";
-import { toast } from "sonner";
+import { toast } from "@/lib/safe-toast";
 
 export default function SignInPage() {
     const t = useTranslations("auth");
@@ -112,7 +112,7 @@ export default function SignInPage() {
                                 <span className="w-4 h-4 rounded-full border-2 border-black border-t-transparent animate-spin" />
                             ) : (
                                 <span className="flex items-center gap-2">
-                                    {t("signInButton")}
+                                    <span>{t("signInButton")}</span>
                                     <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                                 </span>
                             )}

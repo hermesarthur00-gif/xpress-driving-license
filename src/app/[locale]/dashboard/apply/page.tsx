@@ -16,7 +16,7 @@ import {
     SelectTrigger,
     SelectValue,
 } from "@/components/ui/select";
-import { toast } from "sonner";
+import { toast } from "@/lib/safe-toast";
 import {
     ArrowLeft,
     ArrowRight,
@@ -149,7 +149,7 @@ function FileUpload({
                     uploaded ? "text-xdl-cyan" : "text-xdl-text/40",
                 )}
             >
-                {uploaded ? uploadedLabel : label}
+                <span>{uploaded ? uploadedLabel : label}</span>
             </p>
             <p className="text-[10px] text-xdl-text/25 mt-1">{sizeHint}</p>
         </button>
@@ -534,9 +534,11 @@ export default function ApplyPage() {
                                                         : "border-xdl-cyan/20 text-xdl-text/50 hover:border-xdl-cyan/40",
                                                 )}
                                             >
-                                                {val
-                                                    ? t("fields.canDriveYes")
-                                                    : t("fields.canDriveNo")}
+                                                <span>
+                                                    {val
+                                                        ? t("fields.canDriveYes")
+                                                        : t("fields.canDriveNo")}
+                                                </span>
                                             </button>
                                         ))}
                                     </div>
@@ -679,7 +681,7 @@ export default function ApplyPage() {
                                 onClick={nextStep}
                                 className="bg-linear-to-r from-xdl-cyan to-xdl-violet text-black font-bold hover:opacity-90"
                             >
-                                {t("nav.next")}
+                                <span>{t("nav.next")}</span>
                                 <ArrowRight className="w-4 h-4 ml-2" />
                             </Button>
                         ) : (
@@ -691,10 +693,10 @@ export default function ApplyPage() {
                                 {submitting ? (
                                     <>
                                         <Loader2 className="w-4 h-4 mr-2 animate-spin" />
-                                        {t("submitting")}
+                                        <span>{t("submitting")}</span>
                                     </>
                                 ) : (
-                                    t("submit")
+                                    <span>{t("submit")}</span>
                                 )}
                             </Button>
                         )}

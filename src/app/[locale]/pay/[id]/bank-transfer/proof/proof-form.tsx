@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Upload, FileText, ImageIcon, CheckCircle2, Loader2, ArrowLeft } from "lucide-react";
-import { toast } from "sonner";
+import { toast } from "@/lib/safe-toast";
 import type { PayMessages } from "@/lib/pay-i18n";
 
 interface Props {
@@ -163,10 +163,10 @@ export default function ProofForm({ paymentPageId, i18n: t }: Props) {
                         {isLoading ? (
                             <span className="flex items-center gap-2">
                                 <Loader2 className="h-5 w-5 animate-spin" />
-                                {t.sending}
+                                <span>{t.sending}</span>
                             </span>
                         ) : (
-                            t.send
+                            <span>{t.send}</span>
                         )}
                     </Button>
                 </div>

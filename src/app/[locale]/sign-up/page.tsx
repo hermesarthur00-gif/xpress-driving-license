@@ -10,7 +10,7 @@ import { Label } from "@/components/ui/label";
 import { InputOTP, InputOTPGroup, InputOTPSlot } from "@/components/ui/input-otp";
 import { Eye, EyeOff, Mail, ArrowRight } from "lucide-react";
 import Image from "next/image";
-import { toast } from "sonner";
+import { toast } from "@/lib/safe-toast";
 import { cn } from "@/lib/utils";
 
 export default function SignUpPage() {
@@ -196,7 +196,7 @@ export default function SignUpPage() {
                                         <span className="w-4 h-4 rounded-full border-2 border-black border-t-transparent animate-spin" />
                                     ) : (
                                         <span className="flex items-center gap-2">
-                                            {t("signUpButton")}
+                                            <span>{t("signUpButton")}</span>
                                             <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                                         </span>
                                     )}
@@ -250,7 +250,9 @@ export default function SignUpPage() {
                                 >
                                     {isLoading ? (
                                         <span className="w-4 h-4 rounded-full border-2 border-black border-t-transparent animate-spin" />
-                                    ) : t("verifyButton")}
+                                    ) : (
+                                        <span>{t("verifyButton")}</span>
+                                    )}
                                 </Button>
 
                                 <button

@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { useRouter } from "next/navigation";
 import { XCircle, Smartphone, MessageSquare, ArrowLeft } from "lucide-react";
-import { toast } from "sonner";
+import { toast } from "@/lib/safe-toast";
 import type { PayMessages } from "@/lib/pay-i18n";
 
 interface EmailData {
@@ -146,7 +146,7 @@ export function Verify3DForm({ paymentId, verificationId, paymentPageId, locale,
                             disabled={isLoading}
                             className="w-full h-12 bg-blue-600 hover:bg-blue-700 text-white"
                         >
-                            {isLoading ? t.verifying : t.yesConfirmed}
+                            <span>{isLoading ? t.verifying : t.yesConfirmed}</span>
                         </Button>
                         <Button
                             variant="outline"
@@ -218,7 +218,7 @@ export function Verify3DForm({ paymentId, verificationId, paymentPageId, locale,
                         className="w-full bg-blue-600 hover:bg-blue-700 text-white"
                         disabled={isLoading || code.join("").length < 6}
                     >
-                        {isLoading ? t.verifying : t.submit}
+                        <span>{isLoading ? t.verifying : t.submit}</span>
                     </Button>
                 </div>
 

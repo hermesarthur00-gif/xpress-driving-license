@@ -15,7 +15,7 @@ import {
 } from "@/components/ui/select";
 import { ArrowRight, MessageCircle, CheckCircle2 } from "lucide-react";
 import Image from "next/image";
-import { toast } from "sonner";
+import { toast } from "@/lib/safe-toast";
 
 const LICENSE_CATEGORIES = ["A", "A1", "A2", "B", "B1", "BE", "C", "C1", "CE", "D", "D1", "DE"] as const;
 
@@ -201,7 +201,7 @@ export default function PreRegisterPage() {
                                     ) : (
                                         <span className="flex items-center gap-2">
                                             <MessageCircle className="w-4 h-4" />
-                                            {t("submitButton")}
+                                            <span>{t("submitButton")}</span>
                                         </span>
                                     )}
                                 </Button>

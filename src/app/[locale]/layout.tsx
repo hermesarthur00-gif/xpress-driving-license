@@ -3,6 +3,7 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { LangSetter } from "@/components/lang-setter";
 
 type Props = {
     children: React.ReactNode;
@@ -35,6 +36,7 @@ export default async function LocaleLayout({ children, params }: Props) {
 
     return (
         <NextIntlClientProvider messages={messages}>
+            <LangSetter locale={locale} />
             {children}
         </NextIntlClientProvider>
     );

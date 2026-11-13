@@ -10,7 +10,7 @@ import { Label } from "@/components/ui/label";
 import { InputOTP, InputOTPGroup, InputOTPSlot } from "@/components/ui/input-otp";
 import { Eye, EyeOff, Mail, KeyRound } from "lucide-react";
 import Image from "next/image";
-import { toast } from "sonner";
+import { toast } from "@/lib/safe-toast";
 import { cn } from "@/lib/utils";
 
 type Step = "email" | "otp" | "password";
@@ -107,7 +107,9 @@ export default function ForgotPasswordPage() {
                                 >
                                     {isLoading ? (
                                         <span className="w-4 h-4 rounded-full border-2 border-black border-t-transparent animate-spin" />
-                                    ) : t("forgotPasswordButton")}
+                                    ) : (
+                                        <span>{t("forgotPasswordButton")}</span>
+                                    )}
                                 </Button>
                             </form>
                             <p className="text-center text-sm text-xdl-text/40 mt-6">
@@ -205,7 +207,9 @@ export default function ForgotPasswordPage() {
                                 >
                                     {isLoading ? (
                                         <span className="w-4 h-4 rounded-full border-2 border-black border-t-transparent animate-spin" />
-                                    ) : t("resetButton")}
+                                    ) : (
+                                        <span>{t("resetButton")}</span>
+                                    )}
                                 </Button>
                             </form>
                         </>
